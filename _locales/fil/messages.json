@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Privacy: Lock, Blur Chat, Media"
+  },
+  "extDesc": {
+    "message": "Libreng tool sa privacy para sa WhatsApp Web. I-lock ang WhatsApp, i-blur ang chat at media, i-unblur sa pag-hover, at itago ang pagta-type."
+  },
+  "popupTitle": {
+    "message": "Mga Setting ng Privacy"
+  },
+  "madeWith": {
+    "message": "Ginawa nang may ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "Hindi Nakita ang WhatsApp"
+  },
+  "waNotFoundDesc": {
+    "message": "Buksan ang WhatsApp Web para gamitin ang extension na ito at kontrolin ang iyong privacy."
+  },
+  "openWaBtn": {
+    "message": "Buksan ang WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Privacy ng WA"
+  },
+  "lockWaTitle": {
+    "message": "I-lock ang WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Auto-Lock sa Kawalan ng Aktibidad"
+  },
+  "customTime": {
+    "message": "Pasadyang Oras"
+  },
+  "blurIntensityTitle": {
+    "message": "Lakas ng Blur"
+  },
+  "profilePicBlurTitle": {
+    "message": "I-blur ang Profile Pic"
+  },
+  "profilePicBlurDesc": {
+    "message": "I-blur ang Profile Picture sa Chat**"
+  },
+  "userNameBlurTitle": {
+    "message": "I-blur ang Pangalan/Grupo"
+  },
+  "blurLastMsgTitle": {
+    "message": "I-blur ang Huling Mensahe"
+  },
+  "chatsBlurTitle": {
+    "message": "I-blur ang Mga Chat"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "I-blur ang Preview ng Media"
+  },
+  "blurWholeWaTitle": {
+    "message": "I-blur ang Buong WA Kapag Idle"
+  },
+  "idleTimeText": {
+    "message": "Oras ng Idle (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "I-blur ang Text Input"
+  },
+  "reviewBtn": {
+    "message": "I-review Kami"
+  },
+  "supportBtn": {
+    "message": "Suportahan ang Pagpapaunlad❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Ilagay ang nais na oras ng idle (sa minuto):"
+  },
+  "errorValidNumber": {
+    "message": "Mangyaring maglagay ng valid na bilang ng minuto."
+  },
+  "lockInactivityBase": {
+    "message": "I-lock sa Kawalan ng Aktibidad"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Ilagay ang oras ng idle sa minuto (hal., 0.5 para sa 30s, 1 para sa 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Oras ng Idle"
+  },
+  "promptSetPass": {
+    "message": "Itakda ang iyong bagong password para sa WhatsApp Lock:"
+  },
+  "promptConfirmPass": {
+    "message": "Kumpirmahin ang iyong bagong password:"
+  },
+  "errorPassMismatch": {
+    "message": "Hindi tugma ang mga password! Hindi na-enable ang Lock."
+  },
+  "promptDisableLock": {
+    "message": "Ilagay ang iyong password para i-disable ang WhatsApp Lock:"
+  },
+  "errorWrongPass": {
+    "message": "Maling password!"
+  },
+  "promptDisableExt": {
+    "message": "Ilagay ang iyong password para i-disable ang extension:"
+  },
+  "lockScreenTitle": {
+    "message": "Naka-lock ang WhatsApp"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Ilagay ang Password"
+  },
+  "lockScreenBtn": {
+    "message": "I-unlock"
+  },
+  "lockScreenError": {
+    "message": "Maling Password!"
+  },
+  "reviewPromptTitle": {
+    "message": "Nasisiyahan sa WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Ang iyong mga rating ay nakakatulong sa amin na mapanatili ang extension na ito at makabuo ng mga bagong tool sa privacy. Wala pang isang minuto!"
+  },
+  "reviewNowBtn": {
+    "message": "Review Ngayon"
+  },
+  "reviewLaterBtn": {
+    "message": "Review Mamaya"
+  }
+}

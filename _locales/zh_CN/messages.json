@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp网页版隐私助手：聊天加锁、消息模糊、悬停显示"
+  },
+  "extDesc": {
+    "message": "100%免费无广告的WhatsApp网页版隐私工具。锁定WhatsApp，模糊消息和媒体，悬停显示，隐藏输入状态，界面简洁。"
+  },
+  "popupTitle": {
+    "message": "隐私设置"
+  },
+  "madeWith": {
+    "message": "用心制作 ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "未找到WhatsApp"
+  },
+  "waNotFoundDesc": {
+    "message": "请打开WhatsApp网页版，以使用此扩展并管理您的隐私。"
+  },
+  "openWaBtn": {
+    "message": "打开WhatsApp网页版"
+  },
+  "mainTitle": {
+    "message": "WA隐私"
+  },
+  "lockWaTitle": {
+    "message": "锁定WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "闲置后锁定"
+  },
+  "customTime": {
+    "message": "自定义时间"
+  },
+  "blurIntensityTitle": {
+    "message": "模糊强度"
+  },
+  "profilePicBlurTitle": {
+    "message": "头像模糊"
+  },
+  "profilePicBlurDesc": {
+    "message": "聊天中模糊头像**"
+  },
+  "userNameBlurTitle": {
+    "message": "用户名/群组模糊"
+  },
+  "blurLastMsgTitle": {
+    "message": "模糊最后消息"
+  },
+  "chatsBlurTitle": {
+    "message": "聊天列表模糊"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "媒体预览模糊"
+  },
+  "blurWholeWaTitle": {
+    "message": "闲置时模糊整个WA"
+  },
+  "idleTimeText": {
+    "message": "闲置时间 (5秒)"
+  },
+  "textInputBlurTitle": {
+    "message": "文本输入框模糊"
+  },
+  "reviewBtn": {
+    "message": "评价我们"
+  },
+  "supportBtn": {
+    "message": "支持开发❤️"
+  },
+  "promptCustomIdle": {
+    "message": "请输入您希望的闲置时间（分钟）："
+  },
+  "errorValidNumber": {
+    "message": "请输入有效的分钟数。"
+  },
+  "lockInactivityBase": {
+    "message": "闲置后锁定"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "请输入闲置时间（分钟，例如0.5代表30秒，1代表1分钟）："
+  },
+  "idleTimeBase": {
+    "message": "闲置时间"
+  },
+  "promptSetPass": {
+    "message": "设置您的WhatsApp锁定新密码："
+  },
+  "promptConfirmPass": {
+    "message": "确认您的新密码："
+  },
+  "errorPassMismatch": {
+    "message": "密码不匹配！锁定未启用。"
+  },
+  "promptDisableLock": {
+    "message": "请输入密码以禁用WhatsApp锁定："
+  },
+  "errorWrongPass": {
+    "message": "密码不正确！"
+  },
+  "promptDisableExt": {
+    "message": "请输入密码以禁用此扩展："
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp已锁定"
+  },
+  "lockScreenPlaceholder": {
+    "message": "输入密码"
+  },
+  "lockScreenBtn": {
+    "message": "解锁"
+  },
+  "lockScreenError": {
+    "message": "密码不正确！"
+  },
+  "reviewPromptTitle": {
+    "message": "喜欢 WA 隐私吗？"
+  },
+  "reviewPromptDesc": {
+    "message": "您的评分有助于我们维护此扩展并开发新隐私工具。只需不到一分钟！"
+  },
+  "reviewNowBtn": {
+    "message": "立即评价"
+  },
+  "reviewLaterBtn": {
+    "message": "稍后评价"
+  }
+}

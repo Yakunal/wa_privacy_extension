@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Privatliv: Lås & Slør Chats"
+  },
+  "extDesc": {
+    "message": "Gratis WhatsApp Web privatlivsværktøj. Lås WhatsApp, slør beskeder & medier, og skjul indtastning. Enkel brugerflade."
+  },
+  "popupTitle": {
+    "message": "Privatlivsindstillinger"
+  },
+  "madeWith": {
+    "message": "Lavet med ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp ikke fundet"
+  },
+  "waNotFoundDesc": {
+    "message": "Åbn WhatsApp Web for at bruge udvidelsen og styre dit privatliv."
+  },
+  "openWaBtn": {
+    "message": "Åbn WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Privatliv"
+  },
+  "lockWaTitle": {
+    "message": "Lås WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Lås efter inaktivitet"
+  },
+  "customTime": {
+    "message": "Brugerdefineret tid"
+  },
+  "blurIntensityTitle": {
+    "message": "Sløringsintensitet"
+  },
+  "profilePicBlurTitle": {
+    "message": "Slør profilbillede"
+  },
+  "profilePicBlurDesc": {
+    "message": "Slør profilbillede i chat**"
+  },
+  "userNameBlurTitle": {
+    "message": "Slør brugernavn/gruppe"
+  },
+  "blurLastMsgTitle": {
+    "message": "Slør sidste besked"
+  },
+  "chatsBlurTitle": {
+    "message": "Slør chats"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Slør medieforhåndsvisning"
+  },
+  "blurWholeWaTitle": {
+    "message": "Slør hele WA ved inaktivitet"
+  },
+  "idleTimeText": {
+    "message": "Inaktivitetstid (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Slør tekstinput"
+  },
+  "reviewBtn": {
+    "message": "Anmeld os"
+  },
+  "supportBtn": {
+    "message": "Støt udviklingen❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Indtast venligst din ønskede inaktivitetstid (i minutter):"
+  },
+  "errorValidNumber": {
+    "message": "Indtast venligst et gyldigt antal minutter."
+  },
+  "lockInactivityBase": {
+    "message": "Lås efter inaktivitet"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Indtast inaktivitetstid i minutter (f.eks. 0,5 for 30s, 1 for 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Inaktivitetstid"
+  },
+  "promptSetPass": {
+    "message": "Angiv din nye adgangskode til WhatsApp-lås:"
+  },
+  "promptConfirmPass": {
+    "message": "Bekræft din nye adgangskode:"
+  },
+  "errorPassMismatch": {
+    "message": "Adgangskoder stemmer ikke overens! Lås ikke aktiveret."
+  },
+  "promptDisableLock": {
+    "message": "Indtast din adgangskode for at deaktivere WhatsApp-lås:"
+  },
+  "errorWrongPass": {
+    "message": "Forkert adgangskode!"
+  },
+  "promptDisableExt": {
+    "message": "Indtast din adgangskode for at deaktivere udvidelsen:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp er låst"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Indtast adgangskode"
+  },
+  "lockScreenBtn": {
+    "message": "Lås op"
+  },
+  "lockScreenError": {
+    "message": "Forkert adgangskode!"
+  },
+  "reviewPromptTitle": {
+    "message": "Nyder du WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Dine bedømmelser hjælper os med at vedligeholde denne udvidelse og udvikle nye privatlivsværktøjer. Det tager mindre end et minut!"
+  },
+  "reviewNowBtn": {
+    "message": "Anmeld nu"
+  },
+  "reviewLaterBtn": {
+    "message": "Senere"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Kunci & Kabur WhatsApp Web: Privasi Sembang"
+  },
+  "extDesc": {
+    "message": "Alat privasi WhatsApp Web percuma, tanpa iklan. Kunci WhatsApp, kaburkan mesej & media, dedah dengan hover, sembunyi menaip. UI bersih."
+  },
+  "popupTitle": {
+    "message": "Tetapan Privasi"
+  },
+  "madeWith": {
+    "message": "Dibuat Dengan ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp Tidak Ditemui"
+  },
+  "waNotFoundDesc": {
+    "message": "Buka WhatsApp Web untuk guna sambungan ini dan kawal privasi anda."
+  },
+  "openWaBtn": {
+    "message": "Buka WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Privasi WA"
+  },
+  "lockWaTitle": {
+    "message": "Kunci WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Kunci Selepas Tidak Aktif"
+  },
+  "customTime": {
+    "message": "Masa Tersuai"
+  },
+  "blurIntensityTitle": {
+    "message": "Intensiti Kabur"
+  },
+  "profilePicBlurTitle": {
+    "message": "Kabur Gambar Profil"
+  },
+  "profilePicBlurDesc": {
+    "message": "Kaburkan Gambar Profil Dalam Sembang**"
+  },
+  "userNameBlurTitle": {
+    "message": "Kabur Nama Pengguna/Kumpulan"
+  },
+  "blurLastMsgTitle": {
+    "message": "Kabur Mesej Terakhir"
+  },
+  "chatsBlurTitle": {
+    "message": "Kabur Sembang"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Kabur Pratonton Media"
+  },
+  "blurWholeWaTitle": {
+    "message": "Kabur Seluruh WA Apabila Terbiar"
+  },
+  "idleTimeText": {
+    "message": "Masa Terbiar (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Kabur Input Teks"
+  },
+  "reviewBtn": {
+    "message": "Nilaikan Kami"
+  },
+  "supportBtn": {
+    "message": "Sokong Pembangunan❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Sila masukkan masa terbiar yang dikehendaki (dalam minit):"
+  },
+  "errorValidNumber": {
+    "message": "Sila masukkan bilangan minit yang sah."
+  },
+  "lockInactivityBase": {
+    "message": "Kunci Selepas Tidak Aktif"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Masukkan masa terbiar dalam minit (cth., 0.5 untuk 30s, 1 untuk 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Masa Terbiar"
+  },
+  "promptSetPass": {
+    "message": "Tetapkan kata laluan Kunci WhatsApp baharu anda:"
+  },
+  "promptConfirmPass": {
+    "message": "Sahkan kata laluan baharu anda:"
+  },
+  "errorPassMismatch": {
+    "message": "Kata laluan tidak sepadan! Kunci tidak diaktifkan."
+  },
+  "promptDisableLock": {
+    "message": "Masukkan kata laluan anda untuk nyahaktifkan Kunci WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Kata laluan salah!"
+  },
+  "promptDisableExt": {
+    "message": "Masukkan kata laluan anda untuk nyahaktifkan sambungan:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp Dikunci"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Masukkan Kata Laluan"
+  },
+  "lockScreenBtn": {
+    "message": "Buka Kunci"
+  },
+  "lockScreenError": {
+    "message": "Kata Laluan Salah!"
+  },
+  "reviewPromptTitle": {
+    "message": "Suka WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Penilaian anda membantu kami mengekalkan sambungan ini dan membina alat privasi baharu. Ia mengambil masa kurang daripada seminit!"
+  },
+  "reviewNowBtn": {
+    "message": "Nilai Sekarang"
+  },
+  "reviewLaterBtn": {
+    "message": "Nilai Kemudian"
+  }
+}

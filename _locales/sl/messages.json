@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Zasebnost WhatsApp Web: Zaklep, Zameglitev"
+  },
+  "extDesc": {
+    "message": "Brezplačno orodje za zasebnost WhatsApp Web. Zakleni WhatsApp, zamegli sporočila in medije, skrij tipkanje."
+  },
+  "popupTitle": {
+    "message": "Nastavitve zasebnosti"
+  },
+  "madeWith": {
+    "message": "Narejeno z ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp ni najden"
+  },
+  "waNotFoundDesc": {
+    "message": "Odprite WhatsApp Web za uporabo te razširitve in nadzor nad zasebnostjo."
+  },
+  "openWaBtn": {
+    "message": "Odpri WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Zasebnost"
+  },
+  "lockWaTitle": {
+    "message": "Zakleni WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Zakleni po neaktivnosti"
+  },
+  "customTime": {
+    "message": "Čas po meri"
+  },
+  "blurIntensityTitle": {
+    "message": "Intenzivnost zameglitve"
+  },
+  "profilePicBlurTitle": {
+    "message": "Zameglitev profilne slike"
+  },
+  "profilePicBlurDesc": {
+    "message": "Zamegli profilno sliko v klepetu**"
+  },
+  "userNameBlurTitle": {
+    "message": "Zameglitev imena/skupine"
+  },
+  "blurLastMsgTitle": {
+    "message": "Zamegli zadnje sporočilo"
+  },
+  "chatsBlurTitle": {
+    "message": "Zameglitev klepetov"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Zameglitev predogleda medijev"
+  },
+  "blurWholeWaTitle": {
+    "message": "Zamegli celoten WA v mirovanju"
+  },
+  "idleTimeText": {
+    "message": "Čas mirovanja (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Zameglitev vnosnega polja"
+  },
+  "reviewBtn": {
+    "message": "Oceni nas"
+  },
+  "supportBtn": {
+    "message": "Podpri razvoj❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Vnesite želeni čas mirovanja (v minutah):"
+  },
+  "errorValidNumber": {
+    "message": "Vnesite veljavno število minut."
+  },
+  "lockInactivityBase": {
+    "message": "Zakleni po neaktivnosti"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Vnesite čas mirovanja v minutah (npr. 0,5 za 30s, 1 za 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Čas mirovanja"
+  },
+  "promptSetPass": {
+    "message": "Nastavite novo geslo za zaklepanje WhatsAppa:"
+  },
+  "promptConfirmPass": {
+    "message": "Potrdite novo geslo:"
+  },
+  "errorPassMismatch": {
+    "message": "Gesli se ne ujemata! Zaklepanje ni omogočeno."
+  },
+  "promptDisableLock": {
+    "message": "Vnesite geslo za onemogočanje zaklepanja WhatsAppa:"
+  },
+  "errorWrongPass": {
+    "message": "Napačno geslo!"
+  },
+  "promptDisableExt": {
+    "message": "Vnesite geslo za onemogočanje razširitve:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp je zaklenjen"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Vnesite geslo"
+  },
+  "lockScreenBtn": {
+    "message": "Odkleni"
+  },
+  "lockScreenError": {
+    "message": "Napačno geslo!"
+  },
+  "reviewPromptTitle": {
+    "message": "Vam je všeč Zasebnost WA?"
+  },
+  "reviewPromptDesc": {
+    "message": "Vaše ocene nam pomagajo vzdrževati to razširitev in razvijati nova orodja za zasebnost. Traja manj kot minuto!"
+  },
+  "reviewNowBtn": {
+    "message": "Oceni"
+  },
+  "reviewLaterBtn": {
+    "message": "Pozneje"
+  }
+}

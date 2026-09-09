@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Gizlilik: Sohbet Kilidi, Mesaj Bulanıklaştır"
+  },
+  "extDesc": {
+    "message": "Ücretsiz WhatsApp Web gizlilik aracı. Sohbetleri kilitle, mesajları & medyayı bulanıklaştır, yazıyor bilgisini gizle. Temiz arayüz."
+  },
+  "popupTitle": {
+    "message": "Gizlilik Ayarları"
+  },
+  "madeWith": {
+    "message": "❤️ ile Yapıldı"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp Bulunamadı"
+  },
+  "waNotFoundDesc": {
+    "message": "Bu uzantıyı kullanmak ve gizliliğinizi yönetmek için WhatsApp Web'i açın."
+  },
+  "openWaBtn": {
+    "message": "WhatsApp Web'i Aç"
+  },
+  "mainTitle": {
+    "message": "WA Gizlilik"
+  },
+  "lockWaTitle": {
+    "message": "WA Kilitle (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Etkinlik Olmayınca Kilitle"
+  },
+  "customTime": {
+    "message": "Özel Süre"
+  },
+  "blurIntensityTitle": {
+    "message": "Bulanıklık Yoğunluğu"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profil Resmi Bulanıklaştırma"
+  },
+  "profilePicBlurDesc": {
+    "message": "Sohbette Profil Resmini Bulanıklaştır**"
+  },
+  "userNameBlurTitle": {
+    "message": "Kullanıcı Adı/Grup Bulanıklaştırma"
+  },
+  "blurLastMsgTitle": {
+    "message": "Son Mesajı Bulanıklaştır"
+  },
+  "chatsBlurTitle": {
+    "message": "Sohbetleri Bulanıklaştır"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Medya Önizlemesini Bulanıklaştır"
+  },
+  "blurWholeWaTitle": {
+    "message": "Boşta WA'yı Tamamen Bulanıklaştır"
+  },
+  "idleTimeText": {
+    "message": "Boşta Kalma Süresi (5sn)"
+  },
+  "textInputBlurTitle": {
+    "message": "Yazı Alanını Bulanıklaştır"
+  },
+  "reviewBtn": {
+    "message": "Bizi Değerlendir"
+  },
+  "supportBtn": {
+    "message": "Gelişimi Destekle ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Lütfen istediğiniz boşta kalma süresini (dakika olarak) girin:"
+  },
+  "errorValidNumber": {
+    "message": "Lütfen geçerli bir dakika sayısı girin."
+  },
+  "lockInactivityBase": {
+    "message": "Etkinlik Olmayınca Kilitle"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Boşta kalma süresini dakika olarak girin (örn. 0.5 için 30sn, 1 için 1dk):"
+  },
+  "idleTimeBase": {
+    "message": "Boşta Kalma Süresi"
+  },
+  "promptSetPass": {
+    "message": "Yeni WhatsApp Kilit şifrenizi belirleyin:"
+  },
+  "promptConfirmPass": {
+    "message": "Yeni şifrenizi onaylayın:"
+  },
+  "errorPassMismatch": {
+    "message": "Şifreler eşleşmiyor! Kilit etkinleştirilmedi."
+  },
+  "promptDisableLock": {
+    "message": "WhatsApp Kilidini devre dışı bırakmak için şifrenizi girin:"
+  },
+  "errorWrongPass": {
+    "message": "Yanlış şifre!"
+  },
+  "promptDisableExt": {
+    "message": "Uzantıyı devre dışı bırakmak için şifrenizi girin:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp Kilitli"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Şifreyi Girin"
+  },
+  "lockScreenBtn": {
+    "message": "Kilidi Aç"
+  },
+  "lockScreenError": {
+    "message": "Yanlış Şifre!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy'yi Beğeniyor musunuz?"
+  },
+  "reviewPromptDesc": {
+    "message": "Puanlarınız bu eklentiyi sürdürmemize ve yeni gizlilik araçları geliştirmemize yardımcı oluyor. Bir dakikadan az sürer!"
+  },
+  "reviewNowBtn": {
+    "message": "İncele"
+  },
+  "reviewLaterBtn": {
+    "message": "Sonra"
+  }
+}

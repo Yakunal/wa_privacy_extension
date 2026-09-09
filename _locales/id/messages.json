@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Ekstensi Privasi WhatsApp Web: Kunci Chat, Blur Media & Buka Blur"
+  },
+  "extDesc": {
+    "message": "Alat privasi WA Web 100% Gratis & Tanpa Iklan. Kunci WA, Blur pesan & media, hover untuk melihat & sembunyikan status mengetik."
+  },
+  "popupTitle": {
+    "message": "Pengaturan Privasi"
+  },
+  "madeWith": {
+    "message": "Dibuat Dengan ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp Tidak Ditemukan"
+  },
+  "waNotFoundDesc": {
+    "message": "Buka WhatsApp Web untuk menggunakan ekstensi ini dan mengontrol privasi Anda."
+  },
+  "openWaBtn": {
+    "message": "Buka WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Privasi WA"
+  },
+  "lockWaTitle": {
+    "message": "Kunci WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Kunci Setelah Tidak Aktif"
+  },
+  "customTime": {
+    "message": "Waktu Kustom"
+  },
+  "blurIntensityTitle": {
+    "message": "Intensitas Blur"
+  },
+  "profilePicBlurTitle": {
+    "message": "Blur Foto Profil"
+  },
+  "profilePicBlurDesc": {
+    "message": "Blur Foto Profil Di Obrolan**"
+  },
+  "userNameBlurTitle": {
+    "message": "Blur Nama Pengguna/Grup"
+  },
+  "blurLastMsgTitle": {
+    "message": "Blur Pesan Terakhir"
+  },
+  "chatsBlurTitle": {
+    "message": "Blur Obrolan"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Blur Pratinjau Media"
+  },
+  "blurWholeWaTitle": {
+    "message": "Blur Seluruh WA Saat Diam"
+  },
+  "idleTimeText": {
+    "message": "Waktu Diam (5d)"
+  },
+  "textInputBlurTitle": {
+    "message": "Blur Input Teks"
+  },
+  "reviewBtn": {
+    "message": "Beri Ulasan"
+  },
+  "supportBtn": {
+    "message": "Dukung Pengembangan❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Masukkan waktu diam yang diinginkan (dalam menit):"
+  },
+  "errorValidNumber": {
+    "message": "Harap masukkan angka menit yang valid."
+  },
+  "lockInactivityBase": {
+    "message": "Kunci Setelah Tidak Aktif"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Masukkan waktu diam dalam menit (misal: 0.5 untuk 30d, 1 untuk 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Waktu Diam"
+  },
+  "promptSetPass": {
+    "message": "Atur kata sandi Kunci WhatsApp baru Anda:"
+  },
+  "promptConfirmPass": {
+    "message": "Konfirmasi kata sandi baru Anda:"
+  },
+  "errorPassMismatch": {
+    "message": "Kata sandi tidak cocok! Kunci tidak diaktifkan."
+  },
+  "promptDisableLock": {
+    "message": "Masukkan kata sandi Anda untuk menonaktifkan Kunci WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Kata sandi salah!"
+  },
+  "promptDisableExt": {
+    "message": "Masukkan kata sandi Anda untuk menonaktifkan ekstensi:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp Terkunci"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Masukkan Kata Sandi"
+  },
+  "lockScreenBtn": {
+    "message": "Buka Kunci"
+  },
+  "lockScreenError": {
+    "message": "Kata Sandi Salah!"
+  },
+  "reviewPromptTitle": {
+    "message": "Suka WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Penilaian Anda membantu kami menjaga ekstensi ini dan mengembangkan alat privasi baru. Hanya butuh kurang dari semenit!"
+  },
+  "reviewNowBtn": {
+    "message": "Nilai Sekarang"
+  },
+  "reviewLaterBtn": {
+    "message": "Nanti Saja"
+  }
+}

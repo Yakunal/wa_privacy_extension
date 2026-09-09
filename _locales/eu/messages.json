@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Pribatutasuna: Blokeatu eta Lausotu"
+  },
+  "extDesc": {
+    "message": "WhatsApp Web-erako doako pribatutasun tresna. Blokeatu WhatsApp, lausotu mezuak eta multimedia, ezkutatu idazketa. Erraza eta iragarkirik gabe."
+  },
+  "popupTitle": {
+    "message": "Pribatutasun Ezarpenak"
+  },
+  "madeWith": {
+    "message": "❤️-z egina"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp Ez Da Aurkitu"
+  },
+  "waNotFoundDesc": {
+    "message": "Ireki WhatsApp Web luzapen hau erabiltzeko eta zure pribatutasuna kontrolatzeko."
+  },
+  "openWaBtn": {
+    "message": "Ireki WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Pribatutasuna"
+  },
+  "lockWaTitle": {
+    "message": "Blokeatu WA (Ktrl+Maius+L)"
+  },
+  "lockInactivity": {
+    "message": "Inaktibitatearen Ondoren Blokeatu"
+  },
+  "customTime": {
+    "message": "Denbora Pertsonalizatua"
+  },
+  "blurIntensityTitle": {
+    "message": "Lausotasun Intentsitatea"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profil Irudia Lausotu"
+  },
+  "profilePicBlurDesc": {
+    "message": "Profil irudia lausotu txatean**"
+  },
+  "userNameBlurTitle": {
+    "message": "Erabiltzaile/Talde Izena Lausotu"
+  },
+  "blurLastMsgTitle": {
+    "message": "Azken Mezua Lausotu"
+  },
+  "chatsBlurTitle": {
+    "message": "Txatak Lausotu"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Multimedia Aurrebista Lausotu"
+  },
+  "blurWholeWaTitle": {
+    "message": "WA Osoa Lausotu Inaktibo Dagoenean"
+  },
+  "idleTimeText": {
+    "message": "Inaktibitate Denbora (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Testu Sarrera Lausotu"
+  },
+  "reviewBtn": {
+    "message": "Baloratu Gu"
+  },
+  "supportBtn": {
+    "message": "Lagundu Garapena❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Sartu nahi duzun inaktibitate denbora (minututan):"
+  },
+  "errorValidNumber": {
+    "message": "Sartu minutu kopuru baliagarri bat."
+  },
+  "lockInactivityBase": {
+    "message": "Inaktibitatearen Ondoren Blokeatu"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Sartu inaktibitate denbora minututan (adibidez, 0.5 30s-rako, 1 1m-rako):"
+  },
+  "idleTimeBase": {
+    "message": "Inaktibitate Denbora"
+  },
+  "promptSetPass": {
+    "message": "Ezarri zure WhatsApp Blokeo pasahitz berria:"
+  },
+  "promptConfirmPass": {
+    "message": "Berretsi zure pasahitz berria:"
+  },
+  "errorPassMismatch": {
+    "message": "Pasahitzak ez datoz bat! Blokeoa ez da aktibatu."
+  },
+  "promptDisableLock": {
+    "message": "Sartu zure pasahitza WhatsApp Blokeoa desgaitzeko:"
+  },
+  "errorWrongPass": {
+    "message": "Pasahitz okerra!"
+  },
+  "promptDisableExt": {
+    "message": "Sartu zure pasahitza luzapena desgaitzeko:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp Blokeatuta Dago"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Sartu Pasahitza"
+  },
+  "lockScreenBtn": {
+    "message": "Desblokeatu"
+  },
+  "lockScreenError": {
+    "message": "Pasahitz Okerra!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Pribatutasuna gustatzen zaizu?"
+  },
+  "reviewPromptDesc": {
+    "message": "Zure balorazioek luzapena mantentzen eta pribatutasun tresna berriak sortzen laguntzen digute. Minutu bat baino gutxiago!"
+  },
+  "reviewNowBtn": {
+    "message": "Baloratu Orain"
+  },
+  "reviewLaterBtn": {
+    "message": "Baloratu Geroago"
+  }
+}

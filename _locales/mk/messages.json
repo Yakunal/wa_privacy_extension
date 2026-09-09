@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Приватност: Заклучи, Замагли Пораки"
+  },
+  "extDesc": {
+    "message": "100% Бесплатна алатка за приватност на WhatsApp Web. Заклучи WhatsApp, замагли пораки и медиуми, скриј пишување. Чист UI."
+  },
+  "popupTitle": {
+    "message": "Поставки за приватност"
+  },
+  "madeWith": {
+    "message": "Направено со ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp не е пронајден"
+  },
+  "waNotFoundDesc": {
+    "message": "Отворете WhatsApp Web за да ја користите екстензијата и да ја контролирате вашата приватност."
+  },
+  "openWaBtn": {
+    "message": "Отвори WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Приватност"
+  },
+  "lockWaTitle": {
+    "message": "Заклучи WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Заклучи по неактивност"
+  },
+  "customTime": {
+    "message": "Прилагодено време"
+  },
+  "blurIntensityTitle": {
+    "message": "Интензитет на замаглување"
+  },
+  "profilePicBlurTitle": {
+    "message": "Замаглување на профилна слика"
+  },
+  "profilePicBlurDesc": {
+    "message": "Замагли профилна слика во чет**"
+  },
+  "userNameBlurTitle": {
+    "message": "Замаглување име/група"
+  },
+  "blurLastMsgTitle": {
+    "message": "Замагли последна порака"
+  },
+  "chatsBlurTitle": {
+    "message": "Замаглување разговори"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Замаглување преглед на медиуми"
+  },
+  "blurWholeWaTitle": {
+    "message": "Замагли цел WA при неактивност"
+  },
+  "idleTimeText": {
+    "message": "Време на неактивност (5с)"
+  },
+  "textInputBlurTitle": {
+    "message": "Замаглување поле за текст"
+  },
+  "reviewBtn": {
+    "message": "Оцени нè"
+  },
+  "supportBtn": {
+    "message": "Поддржи го развојот ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Внесете го посакуваното време на неактивност (во минути):"
+  },
+  "errorValidNumber": {
+    "message": "Внесете валиден број на минути."
+  },
+  "lockInactivityBase": {
+    "message": "Заклучи по неактивност"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Внесете време на неактивност во минути (пр. 0.5 за 30с, 1 за 1м):"
+  },
+  "idleTimeBase": {
+    "message": "Време на неактивност"
+  },
+  "promptSetPass": {
+    "message": "Поставете нова лозинка за заклучување на WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Потврдете ја новата лозинка:"
+  },
+  "errorPassMismatch": {
+    "message": "Лозинките не се совпаѓаат! Заклучувањето не е овозможено."
+  },
+  "promptDisableLock": {
+    "message": "Внесете ја лозинката за да го оневозможите заклучувањето на WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Погрешна лозинка!"
+  },
+  "promptDisableExt": {
+    "message": "Внесете ја лозинката за да ја оневозможите екстензијата:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp е заклучен"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Внесете лозинка"
+  },
+  "lockScreenBtn": {
+    "message": "Отклучи"
+  },
+  "lockScreenError": {
+    "message": "Погрешна лозинка!"
+  },
+  "reviewPromptTitle": {
+    "message": "Уживате во WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Вашите оценки ни помагаат да ја одржуваме оваа екстензија и да градиме нови алатки за приватност. Потребна е помалку од една минута!"
+  },
+  "reviewNowBtn": {
+    "message": "Оцени сега"
+  },
+  "reviewLaterBtn": {
+    "message": "Оцени подоцна"
+  }
+}

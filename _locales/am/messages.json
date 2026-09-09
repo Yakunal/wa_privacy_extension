@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "ዋትስአፕ ዌብ ግላዊነት: ቻት መቆለፍ፣ ሚዲያ ማደብዘዝ"
+  },
+  "extDesc": {
+    "message": "100% ነፃ የዋትስአፕ ዌብ ግላዊነት መሳሪያ። ዋትስአፕን ይቆልፉ፣ መልዕክትና ሚዲያ ያደብዝዙ፣ ሲነኩ ግልጽ ያድርጉ፣ እየጻፉ ይደብቁ።"
+  },
+  "popupTitle": {
+    "message": "የግላዊነት ቅንብሮች"
+  },
+  "madeWith": {
+    "message": "በፍቅር የተሰራ ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "ዋትስአፕ አልተገኘም"
+  },
+  "waNotFoundDesc": {
+    "message": "ይህን ኤክስቴንሽን ለመጠቀም እና ግላዊነትዎን ለመቆጣጠር ዋትስአፕ ዌብን ይክፈቱ።"
+  },
+  "openWaBtn": {
+    "message": "ዋትስአፕ ዌብን ክፈት"
+  },
+  "mainTitle": {
+    "message": "የዋትስአፕ ግላዊነት"
+  },
+  "lockWaTitle": {
+    "message": "ዋትስአፕን ቆልፍ (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "እንቅስቃሴ ከሌለ በኋላ ቆልፍ"
+  },
+  "customTime": {
+    "message": "የራስ ጊዜ"
+  },
+  "blurIntensityTitle": {
+    "message": "የደበዘዘ ጥንካሬ"
+  },
+  "profilePicBlurTitle": {
+    "message": "የፕሮፋይል ፎቶ ማደብዘዝ"
+  },
+  "profilePicBlurDesc": {
+    "message": "በቻት ውስጥ የፕሮፋይል ፎቶ ደብዝዝ**"
+  },
+  "userNameBlurTitle": {
+    "message": "የተጠቃሚ ስም/ቡድን ማደብዘዝ"
+  },
+  "blurLastMsgTitle": {
+    "message": "የመጨረሻ መልዕክት ደብዝዝ"
+  },
+  "chatsBlurTitle": {
+    "message": "ቻቶችን ማደብዘዝ"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "የሚዲያ ቅድመ እይታ ማደብዘዝ"
+  },
+  "blurWholeWaTitle": {
+    "message": "ዋትስአፕ ስራ ሲፈታ ሙሉውን ደብዝዝ"
+  },
+  "idleTimeText": {
+    "message": "የስራ ፈት ጊዜ (5 ሰከንድ)"
+  },
+  "textInputBlurTitle": {
+    "message": "የጽሑፍ ማስገቢያ ደብዝዝ"
+  },
+  "reviewBtn": {
+    "message": "ይገምግሙን"
+  },
+  "supportBtn": {
+    "message": "ልማትን ይደግፉ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "የሚፈልጉትን የስራ ፈት ጊዜ (በደቂቃ) ያስገቡ:"
+  },
+  "errorValidNumber": {
+    "message": "ትክክለኛ የደቂቃ ቁጥር ያስገቡ።"
+  },
+  "lockInactivityBase": {
+    "message": "እንቅስቃሴ ከሌለ በኋላ ቆልፍ"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "የስራ ፈት ጊዜን በደቂቃ ያስገቡ (ለምሳሌ፣ 0.5 ለ30 ሰከንድ፣ 1 ለአንድ ደቂቃ):"
+  },
+  "idleTimeBase": {
+    "message": "የስራ ፈት ጊዜ"
+  },
+  "promptSetPass": {
+    "message": "አዲሱን የዋትስአፕ መቆለፊያ የይለፍ ቃልዎን ያስገቡ:"
+  },
+  "promptConfirmPass": {
+    "message": "አዲሱን የይለፍ ቃልዎን ያረጋግጡ:"
+  },
+  "errorPassMismatch": {
+    "message": "የይለፍ ቃሎች አይዛመዱም! መቆለፊያ አልነቃም።"
+  },
+  "promptDisableLock": {
+    "message": "የዋትስአፕ መቆለፊያን ለማሰናከል የይለፍ ቃልዎን ያስገቡ:"
+  },
+  "errorWrongPass": {
+    "message": "የተሳሳተ የይለፍ ቃል!"
+  },
+  "promptDisableExt": {
+    "message": "ኤክስቴንሽኑን ለማሰናከል የይለፍ ቃልዎን ያስገቡ:"
+  },
+  "lockScreenTitle": {
+    "message": "ዋትስአፕ ተቆልፏል"
+  },
+  "lockScreenPlaceholder": {
+    "message": "የይለፍ ቃል ያስገቡ"
+  },
+  "lockScreenBtn": {
+    "message": "ክፈት"
+  },
+  "lockScreenError": {
+    "message": "የተሳሳተ የይለፍ ቃል!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacyን ወደውታል?"
+  },
+  "reviewPromptDesc": {
+    "message": "የእርስዎ ደረጃ አሰጣጦች ይህን ቅጥያ እንድንጠብቅና አዳዲስ የግላዊነት መሳሪያዎችን እንድንገነባ ይረዱናል። አንድ ደቂቃ እንኳን አይፈጅም!"
+  },
+  "reviewNowBtn": {
+    "message": "አሁን ይገምግሙ"
+  },
+  "reviewLaterBtn": {
+    "message": "በኋላ ይገምግሙ"
+  }
+}

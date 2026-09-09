@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web: ചാറ്റ് ലോക്ക്, മെസ്സേജ് ബ്ലർ, സ്വകാര്യത"
+  },
+  "extDesc": {
+    "message": "WhatsApp Web-നുള്ള സൗജന്യ സ്വകാര്യതാ ടൂൾ. ചാറ്റുകൾ ലോക്ക് ചെയ്യുക, സന്ദേശങ്ങളും മീഡിയയും ബ്ലർ ചെയ്യുക, ടൈപ്പിംഗ് മറയ്ക്കുക. പരസ്യമില്ല."
+  },
+  "popupTitle": {
+    "message": "സ്വകാര്യതാ ക്രമീകരണങ്ങൾ"
+  },
+  "madeWith": {
+    "message": "❤️-ഓടെ നിർമ്മിച്ചത്"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp കണ്ടെത്തിയില്ല"
+  },
+  "waNotFoundDesc": {
+    "message": "ഈ എക്സ്റ്റൻഷൻ ഉപയോഗിക്കാനും നിങ്ങളുടെ സ്വകാര്യത നിയന്ത്രിക്കാനും WhatsApp Web തുറക്കുക."
+  },
+  "openWaBtn": {
+    "message": "WhatsApp Web തുറക്കുക"
+  },
+  "mainTitle": {
+    "message": "WA സ്വകാര്യത"
+  },
+  "lockWaTitle": {
+    "message": "WA ലോക്ക് (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "പ്രവർത്തനരഹിതമാകുമ്പോൾ ലോക്ക് ചെയ്യുക"
+  },
+  "customTime": {
+    "message": "നിർദ്ദിഷ്ട സമയം"
+  },
+  "blurIntensityTitle": {
+    "message": "ബ്ലർ തീവ്രത"
+  },
+  "profilePicBlurTitle": {
+    "message": "പ്രൊഫൈൽ ചിത്രം ബ്ലർ ചെയ്യുക"
+  },
+  "profilePicBlurDesc": {
+    "message": "ചാറ്റിലെ പ്രൊഫൈൽ ചിത്രം ബ്ലർ ചെയ്യുക**"
+  },
+  "userNameBlurTitle": {
+    "message": "ഉപയോക്തൃനാമം/ഗ്രൂപ്പ് ബ്ലർ"
+  },
+  "blurLastMsgTitle": {
+    "message": "അവസാന സന്ദേശം ബ്ലർ ചെയ്യുക"
+  },
+  "chatsBlurTitle": {
+    "message": "ചാറ്റുകൾ ബ്ലർ ചെയ്യുക"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "മീഡിയ പ്രിവ്യൂ ബ്ലർ"
+  },
+  "blurWholeWaTitle": {
+    "message": "പ്രവർത്തനരഹിതമാകുമ്പോൾ WA പൂർണ്ണമായി ബ്ലർ ചെയ്യുക"
+  },
+  "idleTimeText": {
+    "message": "പ്രവർത്തനരഹിത സമയം (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "ടെക്സ്റ്റ് ഇൻപുട്ട് ബ്ലർ"
+  },
+  "reviewBtn": {
+    "message": "ഞങ്ങളെ വിലയിരുത്തുക"
+  },
+  "supportBtn": {
+    "message": "വികസനത്തെ പിന്തുണയ്ക്കുക ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "നിങ്ങൾക്ക് ആവശ്യമുള്ള പ്രവർത്തനരഹിത സമയം (മിനിറ്റിൽ) നൽകുക:"
+  },
+  "errorValidNumber": {
+    "message": "ദയവായി സാധുവായ മിനിറ്റുകളുടെ എണ്ണം നൽകുക."
+  },
+  "lockInactivityBase": {
+    "message": "പ്രവർത്തനരഹിതമാകുമ്പോൾ ലോക്ക് ചെയ്യുക"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "പ്രവർത്തനരഹിത സമയം മിനിറ്റിൽ നൽകുക (ഉദാ: 30s-ന് 0.5, 1m-ന് 1):"
+  },
+  "idleTimeBase": {
+    "message": "പ്രവർത്തനരഹിത സമയം"
+  },
+  "promptSetPass": {
+    "message": "നിങ്ങളുടെ പുതിയ WhatsApp ലോക്ക് പാസ്‌വേഡ് സജ്ജീകരിക്കുക:"
+  },
+  "promptConfirmPass": {
+    "message": "നിങ്ങളുടെ പുതിയ പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക:"
+  },
+  "errorPassMismatch": {
+    "message": "പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല! ലോക്ക് പ്രവർത്തനക്ഷമമാക്കിയില്ല."
+  },
+  "promptDisableLock": {
+    "message": "WhatsApp ലോക്ക് പ്രവർത്തനരഹിതമാക്കാൻ നിങ്ങളുടെ പാസ്‌വേഡ് നൽകുക:"
+  },
+  "errorWrongPass": {
+    "message": "തെറ്റായ പാസ്‌വേഡ്!"
+  },
+  "promptDisableExt": {
+    "message": "എക്സ്റ്റൻഷൻ പ്രവർത്തനരഹിതമാക്കാൻ നിങ്ങളുടെ പാസ്‌വേഡ് നൽകുക:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp ലോക്ക് ചെയ്തിരിക്കുന്നു"
+  },
+  "lockScreenPlaceholder": {
+    "message": "പാസ്‌വേഡ് നൽകുക"
+  },
+  "lockScreenBtn": {
+    "message": "അൺലോക്ക് ചെയ്യുക"
+  },
+  "lockScreenError": {
+    "message": "തെറ്റായ പാസ്‌വേഡ്!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy ഇഷ്ടപ്പെട്ടോ?"
+  },
+  "reviewPromptDesc": {
+    "message": "നിങ്ങളുടെ റേറ്റിംഗുകൾ ഈ എക്സ്റ്റൻഷൻ നിലനിർത്താനും പുതിയ സ്വകാര്യതാ ടൂളുകൾ നിർമ്മിക്കാനും ഞങ്ങളെ സഹായിക്കുന്നു. ഒരു മിനിറ്റിൽ താഴെ മതി!"
+  },
+  "reviewNowBtn": {
+    "message": "ഇപ്പോൾ അവലോകനം"
+  },
+  "reviewLaterBtn": {
+    "message": "പിന്നീട് അവലോകനം"
+  }
+}

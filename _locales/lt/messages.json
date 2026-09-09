@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web: Privatumas, Užraktas, Suliejimas"
+  },
+  "extDesc": {
+    "message": "Nemokama WhatsApp Web privatumo priemonė. Užrakinkite WhatsApp, suliekite žinutes, mediją, paslėpkite rašymą. Paprasta ir efektyvu."
+  },
+  "popupTitle": {
+    "message": "Privatumo nustatymai"
+  },
+  "madeWith": {
+    "message": "Sukurta su ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp nerastas"
+  },
+  "waNotFoundDesc": {
+    "message": "Atidarykite WhatsApp Web, kad naudotumėte šį plėtinį ir valdytumėte savo privatumą."
+  },
+  "openWaBtn": {
+    "message": "Atidaryti WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Privatumas"
+  },
+  "lockWaTitle": {
+    "message": "Užrakinti WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Užrakinti po neveiklumo"
+  },
+  "customTime": {
+    "message": "Pasirinktinis laikas"
+  },
+  "blurIntensityTitle": {
+    "message": "Suliejimo intensyvumas"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profilio nuotraukos suliejimas"
+  },
+  "profilePicBlurDesc": {
+    "message": "Sulieti profilio nuotrauką pokalbyje**"
+  },
+  "userNameBlurTitle": {
+    "message": "Vartotojo vardo/grupės suliejimas"
+  },
+  "blurLastMsgTitle": {
+    "message": "Sulieti paskutinę žinutę"
+  },
+  "chatsBlurTitle": {
+    "message": "Pokalbių suliejimas"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Medijos peržiūros suliejimas"
+  },
+  "blurWholeWaTitle": {
+    "message": "Sulieti visą WA esant neveiklumui"
+  },
+  "idleTimeText": {
+    "message": "Neveiklumo laikas (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Teksto įvesties suliejimas"
+  },
+  "reviewBtn": {
+    "message": "Įvertinkite mus"
+  },
+  "supportBtn": {
+    "message": "Palaikykite kūrimą ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Įveskite norimą neveiklumo laiką (minutėmis):"
+  },
+  "errorValidNumber": {
+    "message": "Įveskite galiojantį minučių skaičių."
+  },
+  "lockInactivityBase": {
+    "message": "Užrakinti po neveiklumo"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Įveskite neveiklumo laiką minutėmis (pvz., 0.5 – 30s, 1 – 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Neveiklumo laikas"
+  },
+  "promptSetPass": {
+    "message": "Nustatykite naują WhatsApp užrakto slaptažodį:"
+  },
+  "promptConfirmPass": {
+    "message": "Patvirtinkite naują slaptažodį:"
+  },
+  "errorPassMismatch": {
+    "message": "Slaptažodžiai nesutampa! Užraktas neįjungtas."
+  },
+  "promptDisableLock": {
+    "message": "Įveskite slaptažodį, kad išjungtumėte WhatsApp užraktą:"
+  },
+  "errorWrongPass": {
+    "message": "Neteisingas slaptažodis!"
+  },
+  "promptDisableExt": {
+    "message": "Įveskite slaptažodį, kad išjungtumėte plėtinį:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp užrakintas"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Įveskite slaptažodį"
+  },
+  "lockScreenBtn": {
+    "message": "Atrakinti"
+  },
+  "lockScreenError": {
+    "message": "Neteisingas slaptažodis!"
+  },
+  "reviewPromptTitle": {
+    "message": "Patinka WA Privatumas?"
+  },
+  "reviewPromptDesc": {
+    "message": "Jūsų įvertinimai padeda mums palaikyti šį plėtinį ir kurti naujus privatumo įrankius. Užtruksite mažiau nei minutę!"
+  },
+  "reviewNowBtn": {
+    "message": "Įvertinti"
+  },
+  "reviewLaterBtn": {
+    "message": "Vėliau"
+  }
+}

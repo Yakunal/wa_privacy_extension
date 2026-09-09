@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "ความเป็นส่วนตัว WhatsApp Web: ล็อก, ซ่อน, เบลอแชท"
+  },
+  "extDesc": {
+    "message": "ฟรี 100% ไม่มีโฆษณา! เครื่องมือความเป็นส่วนตัวสำหรับ WhatsApp Web ล็อกแชท เบลอข้อความ/สื่อ ซ่อนการพิมพ์"
+  },
+  "popupTitle": {
+    "message": "ตั้งค่าความเป็นส่วนตัว"
+  },
+  "madeWith": {
+    "message": "สร้างด้วย ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "ไม่พบ WhatsApp"
+  },
+  "waNotFoundDesc": {
+    "message": "เปิด WhatsApp Web เพื่อใช้ส่วนขยายนี้และควบคุมความเป็นส่วนตัวของคุณ"
+  },
+  "openWaBtn": {
+    "message": "เปิด WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "ความเป็นส่วนตัว WA"
+  },
+  "lockWaTitle": {
+    "message": "ล็อก WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "ล็อกเมื่อไม่ใช้งาน"
+  },
+  "customTime": {
+    "message": "กำหนดเวลาเอง"
+  },
+  "blurIntensityTitle": {
+    "message": "ความเข้มเบลอ"
+  },
+  "profilePicBlurTitle": {
+    "message": "เบลอรูปโปรไฟล์"
+  },
+  "profilePicBlurDesc": {
+    "message": "เบลอรูปโปรไฟล์ในแชท**"
+  },
+  "userNameBlurTitle": {
+    "message": "เบลอชื่อผู้ใช้/กลุ่ม"
+  },
+  "blurLastMsgTitle": {
+    "message": "เบลอข้อความล่าสุด"
+  },
+  "chatsBlurTitle": {
+    "message": "เบลอแชท"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "เบลอตัวอย่างสื่อ"
+  },
+  "blurWholeWaTitle": {
+    "message": "เบลอ WA ทั้งหมดเมื่อไม่ใช้งาน"
+  },
+  "idleTimeText": {
+    "message": "เวลาไม่ใช้งาน (5วิ)"
+  },
+  "textInputBlurTitle": {
+    "message": "เบลอช่องพิมพ์ข้อความ"
+  },
+  "reviewBtn": {
+    "message": "ให้คะแนนเรา"
+  },
+  "supportBtn": {
+    "message": "สนับสนุนการพัฒนา❤️"
+  },
+  "promptCustomIdle": {
+    "message": "โปรดป้อนเวลาไม่ใช้งานที่ต้องการ (เป็นนาที):"
+  },
+  "errorValidNumber": {
+    "message": "โปรดป้อนจำนวนนาทีที่ถูกต้อง"
+  },
+  "lockInactivityBase": {
+    "message": "ล็อกเมื่อไม่ใช้งาน"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "ป้อนเวลาไม่ใช้งานเป็นนาที (เช่น 0.5 สำหรับ 30วิ, 1 สำหรับ 1น.):"
+  },
+  "idleTimeBase": {
+    "message": "เวลาไม่ใช้งาน"
+  },
+  "promptSetPass": {
+    "message": "ตั้งรหัสผ่านใหม่สำหรับล็อก WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "ยืนยันรหัสผ่านใหม่ของคุณ:"
+  },
+  "errorPassMismatch": {
+    "message": "รหัสผ่านไม่ตรงกัน! ไม่สามารถล็อกได้"
+  },
+  "promptDisableLock": {
+    "message": "ป้อนรหัสผ่านเพื่อปิดการล็อก WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "รหัสผ่านไม่ถูกต้อง!"
+  },
+  "promptDisableExt": {
+    "message": "ป้อนรหัสผ่านเพื่อปิดใช้งานส่วนขยาย:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp ถูกล็อก"
+  },
+  "lockScreenPlaceholder": {
+    "message": "ป้อนรหัสผ่าน"
+  },
+  "lockScreenBtn": {
+    "message": "ปลดล็อก"
+  },
+  "lockScreenError": {
+    "message": "รหัสผ่านไม่ถูกต้อง!"
+  },
+  "reviewPromptTitle": {
+    "message": "ชอบ WA Privacy ไหม?"
+  },
+  "reviewPromptDesc": {
+    "message": "คะแนนของคุณช่วยให้เราดูแลส่วนขยายนี้และสร้างเครื่องมือความเป็นส่วนตัวใหม่ๆ ใช้เวลาไม่ถึงนาที!"
+  },
+  "reviewNowBtn": {
+    "message": "ให้คะแนนเลย"
+  },
+  "reviewLaterBtn": {
+    "message": "ให้คะแนนทีหลัง"
+  }
+}

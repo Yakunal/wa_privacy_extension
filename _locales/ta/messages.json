@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "வாட்ஸ்அப் வெப் தனியுரிமை: அரட்டை பூட்டு, செய்திகளை மங்கலாக்கு"
+  },
+  "extDesc": {
+    "message": "100% இலவசம், விளம்பரங்கள் இல்லை. வாட்ஸ்அப் வெப் தனியுரிமை கருவி. வாட்ஸ்அப் பூட்டு, செய்திகள் & மீடியா மங்கலாக்கு, தட்டச்சு மறை."
+  },
+  "popupTitle": {
+    "message": "தனியுரிமை அமைப்புகள்"
+  },
+  "madeWith": {
+    "message": "❤️ உடன் உருவாக்கப்பட்டது"
+  },
+  "waNotFoundTitle": {
+    "message": "வாட்ஸ்அப் கண்டறியப்படவில்லை"
+  },
+  "waNotFoundDesc": {
+    "message": "இந்த நீட்டிப்பைப் பயன்படுத்தவும் உங்கள் தனியுரிமையைக் கட்டுப்படுத்தவும் வாட்ஸ்அப் வெப் திறக்கவும்."
+  },
+  "openWaBtn": {
+    "message": "வாட்ஸ்அப் வெப் திறக்கவும்"
+  },
+  "mainTitle": {
+    "message": "WA தனியுரிமை"
+  },
+  "lockWaTitle": {
+    "message": "WA பூட்டு (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "செயலற்ற பிறகு பூட்டு"
+  },
+  "customTime": {
+    "message": "தனிப்பயன் நேரம்"
+  },
+  "blurIntensityTitle": {
+    "message": "மங்கலாக்கும் தீவிரம்"
+  },
+  "profilePicBlurTitle": {
+    "message": "சுயவிவரப் படம் மங்கலாக்கு"
+  },
+  "profilePicBlurDesc": {
+    "message": "அரட்டையில் சுயவிவரப் படத்தை மங்கலாக்கு**"
+  },
+  "userNameBlurTitle": {
+    "message": "பயனர் பெயர்/குழு மங்கலாக்கு"
+  },
+  "blurLastMsgTitle": {
+    "message": "கடைசி செய்தியை மங்கலாக்கு"
+  },
+  "chatsBlurTitle": {
+    "message": "அரட்டைகளை மங்கலாக்கு"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "மீடியா முன்னோட்டத்தை மங்கலாக்கு"
+  },
+  "blurWholeWaTitle": {
+    "message": "செயலற்ற நிலையில் முழு WA-ஐ மங்கலாக்கு"
+  },
+  "idleTimeText": {
+    "message": "செயலற்ற நேரம் (5வி)"
+  },
+  "textInputBlurTitle": {
+    "message": "உரை உள்ளீட்டை மங்கலாக்கு"
+  },
+  "reviewBtn": {
+    "message": "எங்களை மதிப்பிடவும்"
+  },
+  "supportBtn": {
+    "message": "வளர்ச்சிக்கு ஆதரவு ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "நீங்கள் விரும்பும் செயலற்ற நேரத்தை (நிமிடங்களில்) உள்ளிடவும்:"
+  },
+  "errorValidNumber": {
+    "message": "சரியான நிமிட எண்ணிக்கையை உள்ளிடவும்."
+  },
+  "lockInactivityBase": {
+    "message": "செயலற்ற பிறகு பூட்டு"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "செயலற்ற நேரத்தை நிமிடங்களில் உள்ளிடவும் (எ.கா., 30 வினாடிகளுக்கு 0.5, 1 நிமிடத்திற்கு 1):"
+  },
+  "idleTimeBase": {
+    "message": "செயலற்ற நேரம்"
+  },
+  "promptSetPass": {
+    "message": "உங்கள் புதிய வாட்ஸ்அப் பூட்டு கடவுச்சொல்லை அமைக்கவும்:"
+  },
+  "promptConfirmPass": {
+    "message": "உங்கள் புதிய கடவுச்சொல்லை உறுதிப்படுத்தவும்:"
+  },
+  "errorPassMismatch": {
+    "message": "கடவுச்சொற்கள் பொருந்தவில்லை! பூட்டு செயல்படுத்தப்படவில்லை."
+  },
+  "promptDisableLock": {
+    "message": "வாட்ஸ்அப் பூட்டை முடக்க உங்கள் கடவுச்சொல்லை உள்ளிடவும்:"
+  },
+  "errorWrongPass": {
+    "message": "தவறான கடவுச்சொல்!"
+  },
+  "promptDisableExt": {
+    "message": "நீட்டிப்பை முடக்க உங்கள் கடவுச்சொல்லை உள்ளிடவும்:"
+  },
+  "lockScreenTitle": {
+    "message": "வாட்ஸ்அப் பூட்டப்பட்டுள்ளது"
+  },
+  "lockScreenPlaceholder": {
+    "message": "கடவுச்சொல்லை உள்ளிடவும்"
+  },
+  "lockScreenBtn": {
+    "message": "திறக்கவும்"
+  },
+  "lockScreenError": {
+    "message": "தவறான கடவுச்சொல்!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA தனியுரிமை பிடித்திருக்கிறதா?"
+  },
+  "reviewPromptDesc": {
+    "message": "உங்கள் மதிப்பீடுகள் இந்த நீட்டிப்பை பராமரிக்கவும் புதிய தனியுரிமை கருவிகளை உருவாக்கவும் உதவுகின்றன. ஒரு நிமிடத்திற்கும் குறைவாகவே ஆகும்!"
+  },
+  "reviewNowBtn": {
+    "message": "மதிப்பாய்வு"
+  },
+  "reviewLaterBtn": {
+    "message": "பின்னர்"
+  }
+}

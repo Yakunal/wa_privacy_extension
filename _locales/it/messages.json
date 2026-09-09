@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Privacy WhatsApp Web: Blocca & Sfoca Messaggi"
+  },
+  "extDesc": {
+    "message": "Privacy GRATIS per WhatsApp Web. Blocca, sfoca messaggi e media, mostra al passaggio. Nascondi la digitazione. Senza pubblicità."
+  },
+  "popupTitle": {
+    "message": "Impostazioni Privacy"
+  },
+  "madeWith": {
+    "message": "Fatto con ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp non trovato"
+  },
+  "waNotFoundDesc": {
+    "message": "Apri WhatsApp Web per usare l'estensione e controllare la tua privacy."
+  },
+  "openWaBtn": {
+    "message": "Apri WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Privacy WA"
+  },
+  "lockWaTitle": {
+    "message": "Blocca WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Blocca per inattività"
+  },
+  "customTime": {
+    "message": "Tempo personalizzato"
+  },
+  "blurIntensityTitle": {
+    "message": "Intensità sfocatura"
+  },
+  "profilePicBlurTitle": {
+    "message": "Sfoca foto profilo"
+  },
+  "profilePicBlurDesc": {
+    "message": "Sfoca foto profilo in chat**"
+  },
+  "userNameBlurTitle": {
+    "message": "Sfoca nome utente/gruppo"
+  },
+  "blurLastMsgTitle": {
+    "message": "Sfoca ultimo messaggio"
+  },
+  "chatsBlurTitle": {
+    "message": "Sfoca chat"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Sfoca anteprima media"
+  },
+  "blurWholeWaTitle": {
+    "message": "Sfoca tutto WA inattivo"
+  },
+  "idleTimeText": {
+    "message": "Tempo inattività (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Sfoca campo testo"
+  },
+  "reviewBtn": {
+    "message": "Lascia una recensione"
+  },
+  "supportBtn": {
+    "message": "Sostieni lo sviluppo❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Inserisci il tempo di inattività desiderato (in minuti):"
+  },
+  "errorValidNumber": {
+    "message": "Inserisci un numero di minuti valido."
+  },
+  "lockInactivityBase": {
+    "message": "Blocca per inattività"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Inserisci tempo inattività in minuti (es. 0.5 per 30s, 1 per 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Tempo di inattività"
+  },
+  "promptSetPass": {
+    "message": "Imposta la nuova password di blocco WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Conferma la nuova password:"
+  },
+  "errorPassMismatch": {
+    "message": "Le password non corrispondono! Blocco non abilitato."
+  },
+  "promptDisableLock": {
+    "message": "Inserisci la password per disabilitare il blocco WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Password errata!"
+  },
+  "promptDisableExt": {
+    "message": "Inserisci la password per disabilitare l'estensione:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp bloccato"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Inserisci password"
+  },
+  "lockScreenBtn": {
+    "message": "Sblocca"
+  },
+  "lockScreenError": {
+    "message": "Password errata!"
+  },
+  "reviewPromptTitle": {
+    "message": "Ti piace WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Le tue valutazioni ci aiutano a mantenere questa estensione e a creare nuovi strumenti per la privacy. Ci vuole meno di un minuto!"
+  },
+  "reviewNowBtn": {
+    "message": "Valuta ora"
+  },
+  "reviewLaterBtn": {
+    "message": "Valuta dopo"
+  }
+}

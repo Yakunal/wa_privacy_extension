@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web კონფიდენციალურობა: ჩატის დაბლოკვა, მედიის დაბლარვა"
+  },
+  "extDesc": {
+    "message": "100% უფასო, რეკლამის გარეშე WhatsApp Web კონფიდენციალურობის ინსტრუმენტი. დაბლოკეთ WhatsApp, დაბლარეთ შეტყობინებები და მედია, დამალეთ აკრეფა."
+  },
+  "popupTitle": {
+    "message": "კონფიდენციალურობის პარამეტრები"
+  },
+  "madeWith": {
+    "message": "შექმნილია ❤️-ით"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp ვერ მოიძებნა"
+  },
+  "waNotFoundDesc": {
+    "message": "გახსენით WhatsApp Web ამ გაფართოების გამოსაყენებლად და თქვენი კონფიდენციალურობის სამართავად."
+  },
+  "openWaBtn": {
+    "message": "გახსენით WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA კონფიდენციალურობა"
+  },
+  "lockWaTitle": {
+    "message": "WA-ის დაბლოკვა (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "დაბლოკვა უმოქმედობის შემდეგ"
+  },
+  "customTime": {
+    "message": "მორგებული დრო"
+  },
+  "blurIntensityTitle": {
+    "message": "დაბლარვის ინტენსივობა"
+  },
+  "profilePicBlurTitle": {
+    "message": "პროფილის სურათის დაბლარვა"
+  },
+  "profilePicBlurDesc": {
+    "message": "პროფილის სურათის დაბლარვა ჩატში**"
+  },
+  "userNameBlurTitle": {
+    "message": "მომხმარებლის/ჯგუფის სახელის დაბლარვა"
+  },
+  "blurLastMsgTitle": {
+    "message": "ბოლო შეტყობინების დაბლარვა"
+  },
+  "chatsBlurTitle": {
+    "message": "ჩატების დაბლარვა"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "მედიის გადახედვის დაბლარვა"
+  },
+  "blurWholeWaTitle": {
+    "message": "მთელი WA-ის დაბლარვა უმოქმედობისას"
+  },
+  "idleTimeText": {
+    "message": "უმოქმედობის დრო (5წმ)"
+  },
+  "textInputBlurTitle": {
+    "message": "ტექსტის შეყვანის დაბლარვა"
+  },
+  "reviewBtn": {
+    "message": "შეგვაფასეთ"
+  },
+  "supportBtn": {
+    "message": "მხარი დაუჭირეთ განვითარებას❤️"
+  },
+  "promptCustomIdle": {
+    "message": "გთხოვთ, შეიყვანოთ სასურველი უმოქმედობის დრო (წუთებში):"
+  },
+  "errorValidNumber": {
+    "message": "გთხოვთ, შეიყვანოთ წუთების სწორი რაოდენობა."
+  },
+  "lockInactivityBase": {
+    "message": "დაბლოკვა უმოქმედობის შემდეგ"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "შეიყვანეთ უმოქმედობის დრო წუთებში (მაგ., 0.5 30წმ-ისთვის, 1 1წთ-ისთვის):"
+  },
+  "idleTimeBase": {
+    "message": "უმოქმედობის დრო"
+  },
+  "promptSetPass": {
+    "message": "დააყენეთ თქვენი ახალი WhatsApp დაბლოკვის პაროლი:"
+  },
+  "promptConfirmPass": {
+    "message": "დაადასტურეთ თქვენი ახალი პაროლი:"
+  },
+  "errorPassMismatch": {
+    "message": "პაროლები არ ემთხვევა! დაბლოკვა არ გააქტიურდა."
+  },
+  "promptDisableLock": {
+    "message": "შეიყვანეთ პაროლი WhatsApp დაბლოკვის გამოსართავად:"
+  },
+  "errorWrongPass": {
+    "message": "არასწორი პაროლი!"
+  },
+  "promptDisableExt": {
+    "message": "შეიყვანეთ პაროლი გაფართოების გამოსართავად:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp დაბლოკილია"
+  },
+  "lockScreenPlaceholder": {
+    "message": "შეიყვანეთ პაროლი"
+  },
+  "lockScreenBtn": {
+    "message": "განბლოკვა"
+  },
+  "lockScreenError": {
+    "message": "არასწორი პაროლი!"
+  },
+  "reviewPromptTitle": {
+    "message": "მოგწონთ WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "თქვენი შეფასებები გვეხმარება გაფართოების შენარჩუნებასა და ახალი კონფიდენციალურობის ხელსაწყოების შექმნაში. ამას წუთზე ნაკლები დრო დასჭირდება!"
+  },
+  "reviewNowBtn": {
+    "message": "შეფასება"
+  },
+  "reviewLaterBtn": {
+    "message": "მოგვიანებით"
+  }
+}

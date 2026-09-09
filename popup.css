@@ -1,0 +1,476 @@
+/* ============================================
+   GLOBAL STYLES & RESET
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 294px;
+    height: 476px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow: hidden; 
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    background: #2E2D2D;
+}
+
+/* ============================================
+   CUSTOM SCROLLBAR FOR PANEL CONTENT
+   ============================================ */
+
+.panel-content {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(37, 211, 102, 0.5) transparent;
+}
+
+.panel-content::-webkit-scrollbar {
+    width: 6px; 
+}
+
+.panel-content::-webkit-scrollbar-track {
+    background: transparent; 
+}
+
+.panel-content::-webkit-scrollbar-thumb {
+    background: rgba(37, 211, 102, 0.4); 
+    border-radius: 10px;
+}
+
+.panel-content::-webkit-scrollbar-thumb:hover {
+    background: rgba(37, 211, 102, 0.8); 
+}
+
+/* ============================================
+   MAIN PANEL STYLING
+   ============================================ */
+
+.panel {
+    width: 294px;
+    height: 476px;
+    background: #2E2D2D;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================================
+   TOP BAR & HEADER
+   ============================================ */
+
+.top-bar {
+    padding: 5px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.header {
+    padding: 4px 8px;
+    background: #2E2D2D;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    flex-shrink: 0;
+    height: 26px;
+}
+
+.title {
+    font-size: 16px; 
+    font-weight: 600;
+    color: #25D366;  
+    text-align: center; 
+    width: 100%;
+}
+
+.power-button-container {
+    display: none;
+}
+
+/* ============================================
+   PANEL CONTENT & SETTINGS
+   ============================================ */
+
+.panel-content {
+    padding: 4px 0;
+    flex: 1;
+    overflow-y: auto; 
+    display: flex;
+    flex-direction: column;
+}
+
+.power-icon-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    padding: 8px 0;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.power-icon-large {
+    width: 60px;
+    height: 60px;
+    color: #25D366;
+    stroke-width: 2;
+    cursor: pointer;
+    filter: brightness(0.4); 
+    transition: all 0.3s ease;
+}
+
+.power-icon-large.active {
+    filter: brightness(1.2);
+    opacity: 1;
+}
+
+.setting-item {
+    padding: 6px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    height: 39px;
+    flex-shrink: 0;
+}
+
+.setting-item:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.setting-label {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.setting-title {
+    font-size: 11px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.setting-description {
+    font-size: 9px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.sub-feature-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ============================================
+   LARGE WA CHECKBOX STYLES (#25D366)
+   ============================================ */
+
+.wa-checkbox-container {
+    position: relative;
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.wa-checkbox-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 22px;
+    width: 22px;
+    background-color: transparent;
+    border: 2px solid #667781;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.wa-checkbox-container:hover input ~ .checkmark {
+    border-color: #25D366;
+    background-color: rgba(37, 211, 102, 0.1);
+}
+
+.wa-checkbox-container input:checked ~ .checkmark {
+    background-color: #25D366;
+    border-color: #25D366;
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.wa-checkbox-container input:checked ~ .checkmark:after {
+    display: block;
+}
+
+.wa-checkbox-container .checkmark:after {
+    left: 50%;
+    top: 45%; 
+    width: 5px;
+    height: 10px;
+    border: solid #111b21;
+    border-width: 0 2px 2px 0;
+    transform: translate(-50%, -50%) rotate(45deg); 
+}
+
+/* ============================================
+   MINI CHECKBOX STYLES (For sub-features)
+   ============================================ */
+
+.mini-checkbox {
+    position: relative;
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+}
+
+.mini-checkbox input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.mini-checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 14px;
+    width: 14px;
+    background-color: transparent;
+    border: 1.5px solid rgba(37, 211, 102, 0.5);
+    border-radius: 3px;
+    transition: all 0.2s ease;
+}
+
+.mini-checkbox input:checked ~ .mini-checkmark {
+    background-color: #25D366;
+    border-color: #25D366;
+}
+
+.mini-checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+    left: 4px;
+    top: 1px;
+    width: 3px;
+    height: 7px;
+    border: solid #111b21;
+    border-width: 0 1.5px 1.5px 0;
+    transform: rotate(45deg);
+}
+
+.mini-checkbox input:checked ~ .mini-checkmark:after {
+    display: block;
+}
+
+/* ============================================
+   SLIDER (RANGE INPUT)
+   ============================================ */
+
+.slider {
+    width: 70px;
+    height: 4px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #25D366;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(37, 211, 102, 0.4);
+}
+
+/* ============================================
+   PANEL FOOTER
+   ============================================ */
+
+.panel-footer {
+    padding: 6px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    gap: 4px;
+    justify-content: space-between;
+    height: 38px;
+    flex-shrink: 0;
+}
+
+.footer-button {
+    flex: 1;
+    background: rgba(37, 211, 102, 0.15);
+    border: 1px solid #25D366;
+    color: #25D366;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.footer-button:hover {
+    background: rgba(37, 211, 102, 0.25);
+}
+
+/* ============================================
+   DROPDOWN MENUS (Inactivity & Idle Blur)
+   ============================================ */
+
+.dropdown-arrow {
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    margin-left: -4px; 
+}
+
+.dropdown-arrow.open {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #2E2D2D;
+    border: 1px solid rgba(37, 211, 102, 0.3);
+    border-radius: 6px;
+    padding: 4px 0;
+    min-width: 110px;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    flex-direction: column;
+}
+
+.dropdown-menu.show {
+    display: flex;
+}
+
+.dropdown-item {
+    padding: 6px 12px;
+    font-size: 10px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background: rgba(37, 211, 102, 0.15);
+    color: #25D366;
+}
+
+/* ============================================
+   STEALTH MODE UI UPDATES
+   ============================================ */
+
+.large-arrow-container {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.05);
+    transition: all 0.2s ease;
+}
+
+.large-arrow-container:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.dropdown-arrow-large {
+    width: 18px;
+    height: 18px;
+    transition: transform 0.2s ease;
+}
+
+.dropdown-arrow-large.open {
+    transform: rotate(180deg);
+}
+
+.stealth-dropdown {
+    display: none; 
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px 16px 12px 28px; 
+    background: rgba(0, 0, 0, 0.15); 
+    margin-top: 8px;
+    border-radius: 4px;
+}
+
+.stealth-dropdown.open {
+    display: flex;
+}
+
+.stealth-sub-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Ensures perfect vertical centering */
+    padding-right: 8px; /* Pushes the checkbox away from the edge */
+}
+
+.stealth-sub-item .setting-description {
+    line-height: 1; /* Stops text line-height from breaking vertical alignment */
+}
+
+/* PERFECTED SUB-CHECKBOX ALIGNMENT */
+.sub-checkbox.wa-checkbox-container {
+    width: 16px !important;
+    height: 16px !important;
+    margin: 0 !important; /* Removes any stray inherited margins */
+    display: block !important;
+}
+
+.sub-checkbox .checkmark {
+    width: 16px !important;
+    height: 16px !important;
+    border-radius: 4px !important; /* Slightly sharper corners for smaller box */
+}
+
+/* Mathematical centering for the tick mark using translate(-50%, -50%) */
+.sub-checkbox input:checked ~ .checkmark:after {
+    width: 4px !important;
+    height: 8px !important;
+    border-width: 0 1.5px 1.5px 0 !important; /* Slightly thinner tick line */
+    left: 50% !important;
+    top: 45% !important;
+    transform: translate(-50%, -50%) rotate(45deg) !important;
+}

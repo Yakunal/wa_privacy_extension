@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web: Kyç, Fshih Bisedat, Turbullo"
+  },
+  "extDesc": {
+    "message": "Mjet falas privatësie për WhatsApp Web. Kyç WhatsApp, turbullo mesazhet/mediat, shfaq me kalim miu, fshih shkrimin."
+  },
+  "popupTitle": {
+    "message": "Cilësimet e Privatësisë"
+  },
+  "madeWith": {
+    "message": "Bërë me ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp Nuk U Gjet"
+  },
+  "waNotFoundDesc": {
+    "message": "Hap WhatsApp Web për të përdorur këtë zgjerues dhe kontrolluar privatësinë tënde."
+  },
+  "openWaBtn": {
+    "message": "Hap WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Privatësia WA"
+  },
+  "lockWaTitle": {
+    "message": "Kyç WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Kyç Pas Pasiviteti"
+  },
+  "customTime": {
+    "message": "Kohë e Personalizuar"
+  },
+  "blurIntensityTitle": {
+    "message": "Intensiteti i Turbullimit"
+  },
+  "profilePicBlurTitle": {
+    "message": "Turbullim Foto Profili"
+  },
+  "profilePicBlurDesc": {
+    "message": "Turbullo Foton e Profilit në Bisedë**"
+  },
+  "userNameBlurTitle": {
+    "message": "Turbullim Emri Përdoruesi/Grupi"
+  },
+  "blurLastMsgTitle": {
+    "message": "Turbullo Mesazhin e Fundit"
+  },
+  "chatsBlurTitle": {
+    "message": "Turbullim Bisedash"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Turbullim Parashikimi Media"
+  },
+  "blurWholeWaTitle": {
+    "message": "Turbullo Të Gjithë WA Kur Jo Aktiv"
+  },
+  "idleTimeText": {
+    "message": "Kohë Pasiviteti (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Turbullim Hyrje Teksti"
+  },
+  "reviewBtn": {
+    "message": "Vlerësona"
+  },
+  "supportBtn": {
+    "message": "Mbështet Zhvillimin❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Ju lutemi shkruani kohën e dëshiruar të pasivitetit (në minuta):"
+  },
+  "errorValidNumber": {
+    "message": "Ju lutemi shkruani një numër të vlefshëm minutash."
+  },
+  "lockInactivityBase": {
+    "message": "Kyç Pas Pasiviteti"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Shkruani kohën e pasivitetit në minuta (p.sh., 0.5 për 30s, 1 për 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Kohë Pasiviteti"
+  },
+  "promptSetPass": {
+    "message": "Vendosni fjalëkalimin tuaj të ri për Kyçjen e WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Konfirmoni fjalëkalimin tuaj të ri:"
+  },
+  "errorPassMismatch": {
+    "message": "Fjalëkalimet nuk përputhen! Kyçja nuk u aktivizua."
+  },
+  "promptDisableLock": {
+    "message": "Shkruani fjalëkalimin tuaj për të çaktivizuar Kyçjen e WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Fjalëkalim i gabuar!"
+  },
+  "promptDisableExt": {
+    "message": "Shkruani fjalëkalimin tuaj për të çaktivizuar zgjeruesin:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp është i Kyçur"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Shkruani Fjalëkalimin"
+  },
+  "lockScreenBtn": {
+    "message": "Çkyç"
+  },
+  "lockScreenError": {
+    "message": "Fjalëkalim i Gabuar!"
+  },
+  "reviewPromptTitle": {
+    "message": "Po ju pëlqen WA Privatësia?"
+  },
+  "reviewPromptDesc": {
+    "message": "Vlerësimet tuaja na ndihmojnë të mirëmbajmë këtë shtesë dhe të ndërtojmë mjete të reja privatësie. Zgjat më pak se një minutë!"
+  },
+  "reviewNowBtn": {
+    "message": "Vlerëso Tani"
+  },
+  "reviewLaterBtn": {
+    "message": "Vlerëso Më Vonë"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Privacy: Lock, Blur & Hide Chat"
+  },
+  "extDesc": {
+    "message": "Free, no-ads WhatsApp Web privacy tool. Lock chats, blur messages & media, hover to reveal, and hide typing. Keep your WA private!"
+  },
+  "popupTitle": {
+    "message": "Privacy Settings"
+  },
+  "madeWith": {
+    "message": "Made with ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp Not Found"
+  },
+  "waNotFoundDesc": {
+    "message": "Open WhatsApp Web to use this extension and manage your privacy."
+  },
+  "openWaBtn": {
+    "message": "Open WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Privacy"
+  },
+  "lockWaTitle": {
+    "message": "Lock WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Lock After Inactivity"
+  },
+  "customTime": {
+    "message": "Custom Time"
+  },
+  "blurIntensityTitle": {
+    "message": "Blur Intensity"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profile Picture Blur"
+  },
+  "profilePicBlurDesc": {
+    "message": "Blur Profile Picture in Chat"
+  },
+  "userNameBlurTitle": {
+    "message": "User/Group Name Blur"
+  },
+  "blurLastMsgTitle": {
+    "message": "Blur Last Message"
+  },
+  "chatsBlurTitle": {
+    "message": "Chats Blur"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Media Preview Blur"
+  },
+  "blurWholeWaTitle": {
+    "message": "Blur All of WA When Idle"
+  },
+  "idleTimeText": {
+    "message": "Idle Time (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Text Input Blur"
+  },
+  "reviewBtn": {
+    "message": "Review Us"
+  },
+  "supportBtn": {
+    "message": "Support Development ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Please enter your desired idle time (in minutes):"
+  },
+  "errorValidNumber": {
+    "message": "Please enter a valid number of minutes."
+  },
+  "lockInactivityBase": {
+    "message": "Lock After Inactivity"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Enter idle time in minutes (e.g., 0.5 for 30s, 1 for 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Idle Time"
+  },
+  "promptSetPass": {
+    "message": "Set your new WhatsApp Lock password:"
+  },
+  "promptConfirmPass": {
+    "message": "Confirm your new password:"
+  },
+  "errorPassMismatch": {
+    "message": "Passwords don't match! Lock not enabled."
+  },
+  "promptDisableLock": {
+    "message": "Enter your password to disable WhatsApp Lock:"
+  },
+  "errorWrongPass": {
+    "message": "Incorrect password!"
+  },
+  "promptDisableExt": {
+    "message": "Enter your password to disable the extension:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp is Locked"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Enter Password"
+  },
+  "lockScreenBtn": {
+    "message": "Unlock"
+  },
+  "lockScreenError": {
+    "message": "Incorrect Password!"
+  },
+  "reviewPromptTitle": {
+    "message": "Enjoying WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Your ratings help us maintain this extension and build new privacy tools. It takes less than a minute!"
+  },
+  "reviewNowBtn": {
+    "message": "Review Now"
+  },
+  "reviewLaterBtn": {
+    "message": "Review Later"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web गोपनीयता: चैट लॉक, ब्लर मैसेज"
+  },
+  "extDesc": {
+    "message": "WhatsApp Web के लिए मुफ्त गोपनीयता टूल। चैट लॉक करें, मैसेज और मीडिया ब्लर करें, होवर पर अनब्लर करें, टाइपिंग छिपाएँ।"
+  },
+  "popupTitle": {
+    "message": "गोपनीयता सेटिंग्स"
+  },
+  "madeWith": {
+    "message": "❤️ के साथ बनाया गया"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp नहीं मिला"
+  },
+  "waNotFoundDesc": {
+    "message": "इस एक्सटेंशन का उपयोग करने और अपनी गोपनीयता नियंत्रित करने के लिए WhatsApp Web खोलें।"
+  },
+  "openWaBtn": {
+    "message": "WhatsApp Web खोलें"
+  },
+  "mainTitle": {
+    "message": "WA गोपनीयता"
+  },
+  "lockWaTitle": {
+    "message": "WA लॉक करें (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "निष्क्रियता के बाद लॉक करें"
+  },
+  "customTime": {
+    "message": "कस्टम समय"
+  },
+  "blurIntensityTitle": {
+    "message": "ब्लर तीव्रता"
+  },
+  "profilePicBlurTitle": {
+    "message": "प्रोफ़ाइल चित्र ब्लर"
+  },
+  "profilePicBlurDesc": {
+    "message": "चैट में प्रोफ़ाइल चित्र ब्लर करें**"
+  },
+  "userNameBlurTitle": {
+    "message": "उपयोगकर्ता नाम/समूह ब्लर"
+  },
+  "blurLastMsgTitle": {
+    "message": "अंतिम मैसेज ब्लर करें"
+  },
+  "chatsBlurTitle": {
+    "message": "चैट्स ब्लर"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "मीडिया प्रीव्यू ब्लर"
+  },
+  "blurWholeWaTitle": {
+    "message": "निष्क्रिय होने पर पूरा WA ब्लर करें"
+  },
+  "idleTimeText": {
+    "message": "निष्क्रिय समय (5से)"
+  },
+  "textInputBlurTitle": {
+    "message": "टेक्स्ट इनपुट ब्लर"
+  },
+  "reviewBtn": {
+    "message": "हमें रिव्यू दें"
+  },
+  "supportBtn": {
+    "message": "विकास का समर्थन करें❤️"
+  },
+  "promptCustomIdle": {
+    "message": "कृपया अपना इच्छित निष्क्रिय समय (मिनटों में) दर्ज करें:"
+  },
+  "errorValidNumber": {
+    "message": "कृपया मिनटों की एक वैध संख्या दर्ज करें।"
+  },
+  "lockInactivityBase": {
+    "message": "निष्क्रियता के बाद लॉक करें"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "निष्क्रिय समय मिनटों में दर्ज करें (जैसे 30से के लिए 0.5, 1मि के लिए 1):"
+  },
+  "idleTimeBase": {
+    "message": "निष्क्रिय समय"
+  },
+  "promptSetPass": {
+    "message": "अपना नया WhatsApp लॉक पासवर्ड सेट करें:"
+  },
+  "promptConfirmPass": {
+    "message": "अपना नया पासवर्ड पुष्टि करें:"
+  },
+  "errorPassMismatch": {
+    "message": "पासवर्ड मेल नहीं खाते! लॉक सक्षम नहीं किया गया।"
+  },
+  "promptDisableLock": {
+    "message": "WhatsApp लॉक अक्षम करने के लिए अपना पासवर्ड दर्ज करें:"
+  },
+  "errorWrongPass": {
+    "message": "गलत पासवर्ड!"
+  },
+  "promptDisableExt": {
+    "message": "एक्सटेंशन अक्षम करने के लिए अपना पासवर्ड दर्ज करें:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp लॉक है"
+  },
+  "lockScreenPlaceholder": {
+    "message": "पासवर्ड दर्ज करें"
+  },
+  "lockScreenBtn": {
+    "message": "अनलॉक करें"
+  },
+  "lockScreenError": {
+    "message": "गलत पासवर्ड!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy पसंद आ रहा है?"
+  },
+  "reviewPromptDesc": {
+    "message": "आपकी रेटिंग हमें इस एक्सटेंशन को बनाए रखने और नए गोपनीयता टूल बनाने में मदद करती है। इसमें एक मिनट से भी कम समय लगेगा!"
+  },
+  "reviewNowBtn": {
+    "message": "समीक्षा करें"
+  },
+  "reviewLaterBtn": {
+    "message": "बाद में"
+  }
+}

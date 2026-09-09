@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Webプライバシー: ロック, ぼかし, チャット非表示"
+  },
+  "extDesc": {
+    "message": "WhatsApp Web用完全無料プライバシー拡張。チャットロック、メッセージ・メディアぼかし、ホバーで解除、入力中を非表示。広告なし、シンプルUI。"
+  },
+  "popupTitle": {
+    "message": "プライバシー設定"
+  },
+  "madeWith": {
+    "message": "❤️を込めて作成"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsAppが見つかりません"
+  },
+  "waNotFoundDesc": {
+    "message": "この拡張機能を使用しプライバシーを管理するには、WhatsApp Webを開いてください。"
+  },
+  "openWaBtn": {
+    "message": "WhatsApp Webを開く"
+  },
+  "mainTitle": {
+    "message": "WAプライバシー"
+  },
+  "lockWaTitle": {
+    "message": "WAをロック (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "非アクティブ時にロック"
+  },
+  "customTime": {
+    "message": "カスタム時間"
+  },
+  "blurIntensityTitle": {
+    "message": "ぼかし強度"
+  },
+  "profilePicBlurTitle": {
+    "message": "プロフィール画像ぼかし"
+  },
+  "profilePicBlurDesc": {
+    "message": "チャット内のプロフィール画像をぼかす"
+  },
+  "userNameBlurTitle": {
+    "message": "ユーザー名/グループ名ぼかし"
+  },
+  "blurLastMsgTitle": {
+    "message": "最終メッセージぼかし"
+  },
+  "chatsBlurTitle": {
+    "message": "チャットぼかし"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "メディアプレビューぼかし"
+  },
+  "blurWholeWaTitle": {
+    "message": "非操作時にWA全体をぼかす"
+  },
+  "idleTimeText": {
+    "message": "非操作時間 (5秒)"
+  },
+  "textInputBlurTitle": {
+    "message": "テキスト入力ぼかし"
+  },
+  "reviewBtn": {
+    "message": "レビューする"
+  },
+  "supportBtn": {
+    "message": "開発をサポート❤️"
+  },
+  "promptCustomIdle": {
+    "message": "希望する非操作時間（分）を入力してください："
+  },
+  "errorValidNumber": {
+    "message": "有効な分数値を入力してください。"
+  },
+  "lockInactivityBase": {
+    "message": "非アクティブ時にロック"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "非操作時間（分）を入力してください（例：30秒は0.5、1分は1）："
+  },
+  "idleTimeBase": {
+    "message": "非操作時間"
+  },
+  "promptSetPass": {
+    "message": "新しいWhatsAppロックパスワードを設定してください："
+  },
+  "promptConfirmPass": {
+    "message": "新しいパスワードを確認してください："
+  },
+  "errorPassMismatch": {
+    "message": "パスワードが一致しません！ロックは有効になりませんでした。"
+  },
+  "promptDisableLock": {
+    "message": "WhatsAppロックを無効にするにはパスワードを入力してください："
+  },
+  "errorWrongPass": {
+    "message": "パスワードが違います！"
+  },
+  "promptDisableExt": {
+    "message": "拡張機能を無効にするにはパスワードを入力してください："
+  },
+  "lockScreenTitle": {
+    "message": "WhatsAppはロックされています"
+  },
+  "lockScreenPlaceholder": {
+    "message": "パスワードを入力"
+  },
+  "lockScreenBtn": {
+    "message": "ロック解除"
+  },
+  "lockScreenError": {
+    "message": "パスワードが違います！"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacyをお楽しみいただいていますか？"
+  },
+  "reviewPromptDesc": {
+    "message": "皆様の評価が、本拡張機能の維持・開発の励みになります。1分もかかりません！"
+  },
+  "reviewNowBtn": {
+    "message": "レビューする"
+  },
+  "reviewLaterBtn": {
+    "message": "後で"
+  }
+}

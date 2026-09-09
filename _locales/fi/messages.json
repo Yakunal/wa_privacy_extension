@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web: Yksityisyys, lukitus ja sumennus"
+  },
+  "extDesc": {
+    "message": "Ilmainen WhatsApp Web yksityisyystyökalu. Lukitse WhatsApp, sumenna viestit ja media, piilota kirjoitus. Helppo käyttöliittymä."
+  },
+  "popupTitle": {
+    "message": "Yksityisyysasetukset"
+  },
+  "madeWith": {
+    "message": "Tehty ❤️:llä"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsAppia ei löydy"
+  },
+  "waNotFoundDesc": {
+    "message": "Avaa WhatsApp Web käyttääksesi laajennusta ja hallitaksesi yksityisyyttäsi."
+  },
+  "openWaBtn": {
+    "message": "Avaa WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Yksityisyys"
+  },
+  "lockWaTitle": {
+    "message": "Lukitse WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Lukitse passiivisuuden jälkeen"
+  },
+  "customTime": {
+    "message": "Mukautettu aika"
+  },
+  "blurIntensityTitle": {
+    "message": "Sumennuksen voimakkuus"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profiilikuvan sumennus"
+  },
+  "profilePicBlurDesc": {
+    "message": "Sumenna profiilikuva keskustelussa**"
+  },
+  "userNameBlurTitle": {
+    "message": "Käyttäjänimi/Ryhmän sumennus"
+  },
+  "blurLastMsgTitle": {
+    "message": "Sumenna viimeinen viesti"
+  },
+  "chatsBlurTitle": {
+    "message": "Keskustelujen sumennus"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Median esikatselun sumennus"
+  },
+  "blurWholeWaTitle": {
+    "message": "Sumenna koko WA passiivisena"
+  },
+  "idleTimeText": {
+    "message": "Passiivisuusaika (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Tekstikentän sumennus"
+  },
+  "reviewBtn": {
+    "message": "Arvostele meidät"
+  },
+  "supportBtn": {
+    "message": "Tue kehitystä❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Anna haluamasi passiivisuusaika (minuutteina):"
+  },
+  "errorValidNumber": {
+    "message": "Anna kelvollinen minuuttimäärä."
+  },
+  "lockInactivityBase": {
+    "message": "Lukitse passiivisuuden jälkeen"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Anna passiivisuusaika minuutteina (esim. 0.5 = 30s, 1 = 1min):"
+  },
+  "idleTimeBase": {
+    "message": "Passiivisuusaika"
+  },
+  "promptSetPass": {
+    "message": "Aseta uusi WhatsApp-lukituksen salasana:"
+  },
+  "promptConfirmPass": {
+    "message": "Vahvista uusi salasana:"
+  },
+  "errorPassMismatch": {
+    "message": "Salasanat eivät täsmää! Lukitusta ei otettu käyttöön."
+  },
+  "promptDisableLock": {
+    "message": "Anna salasana poistaaksesi WhatsApp-lukituksen käytöstä:"
+  },
+  "errorWrongPass": {
+    "message": "Väärä salasana!"
+  },
+  "promptDisableExt": {
+    "message": "Anna salasana poistaaksesi laajennuksen käytöstä:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp on lukittu"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Anna salasana"
+  },
+  "lockScreenBtn": {
+    "message": "Avaa lukitus"
+  },
+  "lockScreenError": {
+    "message": "Väärä salasana!"
+  },
+  "reviewPromptTitle": {
+    "message": "Pidätkö WA Privacysta?"
+  },
+  "reviewPromptDesc": {
+    "message": "Arvostelusi auttavat meitä ylläpitämään tätä laajennusta ja kehittämään uusia yksityisyystyökaluja. Se vie alle minuutin!"
+  },
+  "reviewNowBtn": {
+    "message": "Arvostele"
+  },
+  "reviewLaterBtn": {
+    "message": "Myöhemmin"
+  }
+}

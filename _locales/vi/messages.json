@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Bảo Mật WhatsApp Web: Khóa, Ẩn Chat, Làm Mờ"
+  },
+  "extDesc": {
+    "message": "Công cụ bảo mật WhatsApp Web miễn phí, không quảng cáo. Khóa, làm mờ tin nhắn & media, ẩn trạng thái gõ phím. Dễ dùng!"
+  },
+  "popupTitle": {
+    "message": "Cài đặt Riêng tư"
+  },
+  "madeWith": {
+    "message": "Làm bằng ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "Không tìm thấy WhatsApp"
+  },
+  "waNotFoundDesc": {
+    "message": "Mở WhatsApp Web để dùng tiện ích này và kiểm soát quyền riêng tư của bạn."
+  },
+  "openWaBtn": {
+    "message": "Mở WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Bảo mật WA"
+  },
+  "lockWaTitle": {
+    "message": "Khóa WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Khóa sau khi không hoạt động"
+  },
+  "customTime": {
+    "message": "Thời gian tùy chỉnh"
+  },
+  "blurIntensityTitle": {
+    "message": "Độ mờ"
+  },
+  "profilePicBlurTitle": {
+    "message": "Làm mờ ảnh đại diện"
+  },
+  "profilePicBlurDesc": {
+    "message": "Làm mờ ảnh đại diện trong cuộc trò chuyện**"
+  },
+  "userNameBlurTitle": {
+    "message": "Làm mờ tên người dùng/nhóm"
+  },
+  "blurLastMsgTitle": {
+    "message": "Làm mờ tin nhắn cuối"
+  },
+  "chatsBlurTitle": {
+    "message": "Làm mờ cuộc trò chuyện"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Làm mờ xem trước media"
+  },
+  "blurWholeWaTitle": {
+    "message": "Làm mờ toàn bộ WA khi rảnh"
+  },
+  "idleTimeText": {
+    "message": "Thời gian rảnh (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Làm mờ ô nhập văn bản"
+  },
+  "reviewBtn": {
+    "message": "Đánh giá chúng tôi"
+  },
+  "supportBtn": {
+    "message": "Hỗ trợ phát triển ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Vui lòng nhập thời gian rảnh mong muốn (phút):"
+  },
+  "errorValidNumber": {
+    "message": "Vui lòng nhập số phút hợp lệ."
+  },
+  "lockInactivityBase": {
+    "message": "Khóa sau khi không hoạt động"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Nhập thời gian rảnh theo phút (ví dụ: 0.5 cho 30s, 1 cho 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Thời gian rảnh"
+  },
+  "promptSetPass": {
+    "message": "Đặt mật khẩu khóa WhatsApp mới của bạn:"
+  },
+  "promptConfirmPass": {
+    "message": "Xác nhận mật khẩu mới của bạn:"
+  },
+  "errorPassMismatch": {
+    "message": "Mật khẩu không khớp! Khóa chưa được bật."
+  },
+  "promptDisableLock": {
+    "message": "Nhập mật khẩu để tắt khóa WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Mật khẩu không đúng!"
+  },
+  "promptDisableExt": {
+    "message": "Nhập mật khẩu để tắt tiện ích:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp đã bị khóa"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Nhập mật khẩu"
+  },
+  "lockScreenBtn": {
+    "message": "Mở khóa"
+  },
+  "lockScreenError": {
+    "message": "Mật khẩu không đúng!"
+  },
+  "reviewPromptTitle": {
+    "message": "Bạn thích WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Đánh giá của bạn giúp chúng tôi duy trì tiện ích này và phát triển các công cụ bảo mật mới. Chỉ mất chưa đầy một phút!"
+  },
+  "reviewNowBtn": {
+    "message": "Đánh giá ngay"
+  },
+  "reviewLaterBtn": {
+    "message": "Đánh giá sau"
+  }
+}

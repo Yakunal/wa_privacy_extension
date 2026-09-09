@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "વોટ્સએપ વેબ પ્રાઈવસી: ચેટ લોક, મેસેજ બ્લર"
+  },
+  "extDesc": {
+    "message": "૧૦૦% મફત, જાહેરાત-મુક્ત વોટ્સએપ વેબ પ્રાઈવસી ટૂલ. વોટ્સએપ લોક કરો, મેસેજ-મીડિયા બ્લર કરો, હોવરથી અનબ્લર કરો, ટાઈપિંગ છુપાવો."
+  },
+  "popupTitle": {
+    "message": "ગોપનીયતા સેટિંગ્સ"
+  },
+  "madeWith": {
+    "message": "❤️ સાથે બનાવેલ"
+  },
+  "waNotFoundTitle": {
+    "message": "વોટ્સએપ મળ્યું નથી"
+  },
+  "waNotFoundDesc": {
+    "message": "આ એક્સટેન્શન વાપરવા અને તમારી ગોપનીયતા નિયંત્રિત કરવા વોટ્સએપ વેબ ખોલો."
+  },
+  "openWaBtn": {
+    "message": "વોટ્સએપ વેબ ખોલો"
+  },
+  "mainTitle": {
+    "message": "WA ગોપનીયતા"
+  },
+  "lockWaTitle": {
+    "message": "WA લોક કરો (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "નિષ્ક્રિયતા પછી લોક કરો"
+  },
+  "customTime": {
+    "message": "કસ્ટમ સમય"
+  },
+  "blurIntensityTitle": {
+    "message": "બ્લર તીવ્રતા"
+  },
+  "profilePicBlurTitle": {
+    "message": "પ્રોફાઇલ પિક્ચર બ્લર"
+  },
+  "profilePicBlurDesc": {
+    "message": "ચેટમાં પ્રોફાઇલ પિક્ચર બ્લર કરો**"
+  },
+  "userNameBlurTitle": {
+    "message": "યુઝર નામ/ગ્રુપ બ્લર"
+  },
+  "blurLastMsgTitle": {
+    "message": "છેલ્લો મેસેજ બ્લર કરો"
+  },
+  "chatsBlurTitle": {
+    "message": "ચેટ્સ બ્લર"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "મીડિયા પ્રિવ્યૂ બ્લર"
+  },
+  "blurWholeWaTitle": {
+    "message": "નિષ્ક્રિયતા પર આખું WA બ્લર કરો"
+  },
+  "idleTimeText": {
+    "message": "નિષ્ક્રિય સમય (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "ટેક્સ્ટ ઇનપુટ બ્લર"
+  },
+  "reviewBtn": {
+    "message": "અમને રિવ્યૂ આપો"
+  },
+  "supportBtn": {
+    "message": "ડેવલપમેન્ટને સપોર્ટ કરો ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "કૃપા કરીને તમારો ઇચ્છિત નિષ્ક્રિય સમય (મિનિટમાં) દાખલ કરો:"
+  },
+  "errorValidNumber": {
+    "message": "કૃપા કરીને મિનિટની માન્ય સંખ્યા દાખલ કરો."
+  },
+  "lockInactivityBase": {
+    "message": "નિષ્ક્રિયતા પછી લોક કરો"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "નિષ્ક્રિય સમય મિનિટમાં દાખલ કરો (દા.ત., 30s માટે 0.5, 1m માટે 1):"
+  },
+  "idleTimeBase": {
+    "message": "નિષ્ક્રિય સમય"
+  },
+  "promptSetPass": {
+    "message": "તમારો નવો વોટ્સએપ લોક પાસવર્ડ સેટ કરો:"
+  },
+  "promptConfirmPass": {
+    "message": "તમારો નવો પાસવર્ડ કન્ફર્મ કરો:"
+  },
+  "errorPassMismatch": {
+    "message": "પાસવર્ડ્સ મેચ થતા નથી! લોક સક્ષમ નથી."
+  },
+  "promptDisableLock": {
+    "message": "વોટ્સએપ લોક અક્ષમ કરવા માટે તમારો પાસવર્ડ દાખલ કરો:"
+  },
+  "errorWrongPass": {
+    "message": "ખોટો પાસવર્ડ!"
+  },
+  "promptDisableExt": {
+    "message": "એક્સટેન્શન અક્ષમ કરવા માટે તમારો પાસવર્ડ દાખલ કરો:"
+  },
+  "lockScreenTitle": {
+    "message": "વોટ્સએપ લોક છે"
+  },
+  "lockScreenPlaceholder": {
+    "message": "પાસવર્ડ દાખલ કરો"
+  },
+  "lockScreenBtn": {
+    "message": "અનલોક કરો"
+  },
+  "lockScreenError": {
+    "message": "ખોટો પાસવર્ડ!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy ગમે છે?"
+  },
+  "reviewPromptDesc": {
+    "message": "તમારા રેટિંગ્સ અમને આ એક્સ્ટેંશન જાળવી રાખવામાં અને નવા પ્રાઇવસી ટૂલ્સ બનાવવામાં મદદ કરે છે. એક મિનિટથી ઓછો સમય લાગશે!"
+  },
+  "reviewNowBtn": {
+    "message": "રિવ્યુ કરો"
+  },
+  "reviewLaterBtn": {
+    "message": "પછીથી"
+  }
+}

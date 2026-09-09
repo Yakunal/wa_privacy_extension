@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web: Απόρρητο, Κλείδωμα, Θόλωση"
+  },
+  "extDesc": {
+    "message": "Δωρεάν εργαλείο απορρήτου για WhatsApp Web. Κλείδωμα, θόλωση μηνυμάτων/μέσων, αποκάλυψη με αιώρηση & απόκρυψη πληκτρολόγησης."
+  },
+  "popupTitle": {
+    "message": "Ρυθμίσεις Απορρήτου"
+  },
+  "madeWith": {
+    "message": "Φτιαγμένο με ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "Το WhatsApp δεν βρέθηκε"
+  },
+  "waNotFoundDesc": {
+    "message": "Ανοίξτε το WhatsApp Web για να χρησιμοποιήσετε την επέκταση και να ελέγξετε το απόρρητό σας."
+  },
+  "openWaBtn": {
+    "message": "Άνοιγμα WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Απόρρητο WA"
+  },
+  "lockWaTitle": {
+    "message": "Κλείδωμα WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Κλείδωμα μετά από αδράνεια"
+  },
+  "customTime": {
+    "message": "Προσαρμοσμένος Χρόνος"
+  },
+  "blurIntensityTitle": {
+    "message": "Ένταση Θόλωσης"
+  },
+  "profilePicBlurTitle": {
+    "message": "Θόλωση Φωτογραφίας Προφίλ"
+  },
+  "profilePicBlurDesc": {
+    "message": "Θόλωση φωτογραφίας προφίλ στη συνομιλία**"
+  },
+  "userNameBlurTitle": {
+    "message": "Θόλωση Ονόματος Χρήστη/Ομάδας"
+  },
+  "blurLastMsgTitle": {
+    "message": "Θόλωση Τελευταίου Μηνύματος"
+  },
+  "chatsBlurTitle": {
+    "message": "Θόλωση Συνομιλιών"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Θόλωση Προεπισκόπησης Μέσων"
+  },
+  "blurWholeWaTitle": {
+    "message": "Θόλωση Όλου του WA σε Αδράνεια"
+  },
+  "idleTimeText": {
+    "message": "Χρόνος Αδράνειας (5δ)"
+  },
+  "textInputBlurTitle": {
+    "message": "Θόλωση Πεδίου Κειμένου"
+  },
+  "reviewBtn": {
+    "message": "Αξιολογήστε μας"
+  },
+  "supportBtn": {
+    "message": "Υποστηρίξτε την Ανάπτυξη❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Εισαγάγετε τον επιθυμητό χρόνο αδράνειας (σε λεπτά):"
+  },
+  "errorValidNumber": {
+    "message": "Παρακαλώ εισαγάγετε έναν έγκυρο αριθμό λεπτών."
+  },
+  "lockInactivityBase": {
+    "message": "Κλείδωμα μετά από αδράνεια"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Εισαγάγετε χρόνο αδράνειας σε λεπτά (π.χ. 0.5 για 30δ, 1 για 1λ):"
+  },
+  "idleTimeBase": {
+    "message": "Χρόνος Αδράνειας"
+  },
+  "promptSetPass": {
+    "message": "Ορίστε τον νέο κωδικό πρόσβασης για το κλείδωμα WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Επιβεβαιώστε τον νέο κωδικό πρόσβασης:"
+  },
+  "errorPassMismatch": {
+    "message": "Οι κωδικοί πρόσβασης δεν ταιριάζουν! Το κλείδωμα δεν ενεργοποιήθηκε."
+  },
+  "promptDisableLock": {
+    "message": "Εισαγάγετε τον κωδικό πρόσβασης για απενεργοποίηση του κλειδώματος WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Λάθος κωδικός πρόσβασης!"
+  },
+  "promptDisableExt": {
+    "message": "Εισαγάγετε τον κωδικό πρόσβασης για απενεργοποίηση της επέκτασης:"
+  },
+  "lockScreenTitle": {
+    "message": "Το WhatsApp είναι κλειδωμένο"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Εισαγωγή Κωδικού"
+  },
+  "lockScreenBtn": {
+    "message": "Ξεκλείδωμα"
+  },
+  "lockScreenError": {
+    "message": "Λάθος Κωδικός Πρόσβασης!"
+  },
+  "reviewPromptTitle": {
+    "message": "Απολαμβάνετε το WA Privacy;"
+  },
+  "reviewPromptDesc": {
+    "message": "Οι αξιολογήσεις σας μας βοηθούν να συντηρούμε αυτήν την επέκταση και να αναπτύσσουμε νέα εργαλεία απορρήτου. Διαρκεί λιγότερο από ένα λεπτό!"
+  },
+  "reviewNowBtn": {
+    "message": "Αξιολόγηση"
+  },
+  "reviewLaterBtn": {
+    "message": "Αργότερα"
+  }
+}

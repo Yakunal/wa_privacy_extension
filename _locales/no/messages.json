@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web: Lås, Skjul & Uskarp Chat"
+  },
+  "extDesc": {
+    "message": "Gratis personvern for WhatsApp Web. Lås WhatsApp, uskarp meldinger og media, og skjul skriving. Svev for å vise. Rent design."
+  },
+  "popupTitle": {
+    "message": "Personverninnstillinger"
+  },
+  "madeWith": {
+    "message": "Laget med ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp ikke funnet"
+  },
+  "waNotFoundDesc": {
+    "message": "Åpne WhatsApp Web for å bruke utvidelsen og styre personvernet ditt."
+  },
+  "openWaBtn": {
+    "message": "Åpne WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Personvern"
+  },
+  "lockWaTitle": {
+    "message": "Lås WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Lås etter inaktivitet"
+  },
+  "customTime": {
+    "message": "Egendefinert tid"
+  },
+  "blurIntensityTitle": {
+    "message": "Uskarphetsnivå"
+  },
+  "profilePicBlurTitle": {
+    "message": "Uskarp profilbilde"
+  },
+  "profilePicBlurDesc": {
+    "message": "Uskarp profilbilde i chat**"
+  },
+  "userNameBlurTitle": {
+    "message": "Uskarp navn/gruppe"
+  },
+  "blurLastMsgTitle": {
+    "message": "Uskarp siste melding"
+  },
+  "chatsBlurTitle": {
+    "message": "Uskarp chatter"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Uskarp medieforhåndsvisning"
+  },
+  "blurWholeWaTitle": {
+    "message": "Uskarp hele WA ved inaktivitet"
+  },
+  "idleTimeText": {
+    "message": "Inaktiv tid (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Uskarp tekstfelt"
+  },
+  "reviewBtn": {
+    "message": "Anmeld oss"
+  },
+  "supportBtn": {
+    "message": "Støtt utviklingen❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Angi ønsket inaktiv tid (i minutter):"
+  },
+  "errorValidNumber": {
+    "message": "Vennligst angi et gyldig antall minutter."
+  },
+  "lockInactivityBase": {
+    "message": "Lås etter inaktivitet"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Angi inaktiv tid i minutter (f.eks. 0,5 for 30s, 1 for 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Inaktiv tid"
+  },
+  "promptSetPass": {
+    "message": "Angi ditt nye WhatsApp-låsepassord:"
+  },
+  "promptConfirmPass": {
+    "message": "Bekreft ditt nye passord:"
+  },
+  "errorPassMismatch": {
+    "message": "Passordene stemmer ikke! Lås ikke aktivert."
+  },
+  "promptDisableLock": {
+    "message": "Angi passordet ditt for å deaktivere WhatsApp-låsen:"
+  },
+  "errorWrongPass": {
+    "message": "Feil passord!"
+  },
+  "promptDisableExt": {
+    "message": "Angi passordet ditt for å deaktivere utvidelsen:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp er låst"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Skriv inn passord"
+  },
+  "lockScreenBtn": {
+    "message": "Lås opp"
+  },
+  "lockScreenError": {
+    "message": "Feil passord!"
+  },
+  "reviewPromptTitle": {
+    "message": "Liker du WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Dine vurderinger hjelper oss å vedlikeholde utvidelsen og lage nye personvernverktøy. Det tar mindre enn ett minutt!"
+  },
+  "reviewNowBtn": {
+    "message": "Vurder nå"
+  },
+  "reviewLaterBtn": {
+    "message": "Vurder senere"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web 隱私：鎖定聊天、模糊訊息"
+  },
+  "extDesc": {
+    "message": "100% 免費、無廣告的 WhatsApp Web 隱私工具。鎖定 WhatsApp、模糊訊息與媒體，懸停解模糊並隱藏打字狀態，介面簡潔。"
+  },
+  "popupTitle": {
+    "message": "隱私設定"
+  },
+  "madeWith": {
+    "message": "用心製作 ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "找不到 WhatsApp"
+  },
+  "waNotFoundDesc": {
+    "message": "請開啟 WhatsApp Web 以使用此擴充功能並管理您的隱私。"
+  },
+  "openWaBtn": {
+    "message": "開啟 WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA 隱私"
+  },
+  "lockWaTitle": {
+    "message": "鎖定 WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "閒置後鎖定"
+  },
+  "customTime": {
+    "message": "自訂時間"
+  },
+  "blurIntensityTitle": {
+    "message": "模糊強度"
+  },
+  "profilePicBlurTitle": {
+    "message": "個人頭像模糊"
+  },
+  "profilePicBlurDesc": {
+    "message": "模糊聊天中的個人頭像**"
+  },
+  "userNameBlurTitle": {
+    "message": "用戶名/群組模糊"
+  },
+  "blurLastMsgTitle": {
+    "message": "模糊最後訊息"
+  },
+  "chatsBlurTitle": {
+    "message": "聊天列表模糊"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "媒體預覽模糊"
+  },
+  "blurWholeWaTitle": {
+    "message": "閒置時模糊整個 WA"
+  },
+  "idleTimeText": {
+    "message": "閒置時間 (5秒)"
+  },
+  "textInputBlurTitle": {
+    "message": "文字輸入模糊"
+  },
+  "reviewBtn": {
+    "message": "給我們評價"
+  },
+  "supportBtn": {
+    "message": "支持開發 ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "請輸入您希望的閒置時間（分鐘）："
+  },
+  "errorValidNumber": {
+    "message": "請輸入有效的分鐘數。"
+  },
+  "lockInactivityBase": {
+    "message": "閒置後鎖定"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "請輸入閒置時間（分鐘，例如 0.5 代表 30 秒，1 代表 1 分鐘）："
+  },
+  "idleTimeBase": {
+    "message": "閒置時間"
+  },
+  "promptSetPass": {
+    "message": "設定您的 WhatsApp 鎖定新密碼："
+  },
+  "promptConfirmPass": {
+    "message": "確認您的新密碼："
+  },
+  "errorPassMismatch": {
+    "message": "密碼不符！鎖定未啟用。"
+  },
+  "promptDisableLock": {
+    "message": "請輸入密碼以停用 WhatsApp 鎖定："
+  },
+  "errorWrongPass": {
+    "message": "密碼錯誤！"
+  },
+  "promptDisableExt": {
+    "message": "請輸入密碼以停用擴充功能："
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp 已鎖定"
+  },
+  "lockScreenPlaceholder": {
+    "message": "輸入密碼"
+  },
+  "lockScreenBtn": {
+    "message": "解鎖"
+  },
+  "lockScreenError": {
+    "message": "密碼不正確！"
+  },
+  "reviewPromptTitle": {
+    "message": "喜歡 WA Privacy 嗎？"
+  },
+  "reviewPromptDesc": {
+    "message": "您的評分有助於我們維護此擴充功能並開發新的隱私工具。只需不到一分鐘！"
+  },
+  "reviewNowBtn": {
+    "message": "立即評論"
+  },
+  "reviewLaterBtn": {
+    "message": "稍後評論"
+  }
+}

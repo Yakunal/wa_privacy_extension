@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "व्हॉट्सॲप वेब प्रायव्हसी: चॅट लॉक, अस्पष्ट मेसेज"
+  },
+  "extDesc": {
+    "message": "१००% मोफत व्हॉट्सॲप वेब प्रायव्हसी टूल. व्हॉट्सॲप लॉक करा, मेसेज-मीडिया अस्पष्ट करा, होव्हर करून स्पष्ट करा, टायपिंग लपवा."
+  },
+  "popupTitle": {
+    "message": "गोपनीयता सेटिंग्ज"
+  },
+  "madeWith": {
+    "message": "❤️ सह बनवले"
+  },
+  "waNotFoundTitle": {
+    "message": "व्हॉट्सॲप सापडले नाही"
+  },
+  "waNotFoundDesc": {
+    "message": "हे एक्स्टेंशन वापरण्यासाठी आणि तुमची गोपनीयता नियंत्रित करण्यासाठी व्हॉट्सॲप वेब उघडा."
+  },
+  "openWaBtn": {
+    "message": "व्हॉट्सॲप वेब उघडा"
+  },
+  "mainTitle": {
+    "message": "WA प्रायव्हसी"
+  },
+  "lockWaTitle": {
+    "message": "WA लॉक करा (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "निष्क्रियतेनंतर लॉक करा"
+  },
+  "customTime": {
+    "message": "सानुकूल वेळ"
+  },
+  "blurIntensityTitle": {
+    "message": "अस्पष्टता तीव्रता"
+  },
+  "profilePicBlurTitle": {
+    "message": "प्रोफाइल चित्र अस्पष्ट करा"
+  },
+  "profilePicBlurDesc": {
+    "message": "चॅटमधील प्रोफाइल चित्र अस्पष्ट करा**"
+  },
+  "userNameBlurTitle": {
+    "message": "वापरकर्ता नाव/ग्रुप अस्पष्ट करा"
+  },
+  "blurLastMsgTitle": {
+    "message": "शेवटचा मेसेज अस्पष्ट करा"
+  },
+  "chatsBlurTitle": {
+    "message": "चॅट्स अस्पष्ट करा"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "मीडिया पूर्वावलोकन अस्पष्ट करा"
+  },
+  "blurWholeWaTitle": {
+    "message": "निष्क्रिय असताना संपूर्ण WA अस्पष्ट करा"
+  },
+  "idleTimeText": {
+    "message": "निष्क्रिय वेळ (५ से)"
+  },
+  "textInputBlurTitle": {
+    "message": "टेक्स्ट इनपुट अस्पष्ट करा"
+  },
+  "reviewBtn": {
+    "message": "आमचे पुनरावलोकन करा"
+  },
+  "supportBtn": {
+    "message": "विकासाला पाठिंबा द्या❤️"
+  },
+  "promptCustomIdle": {
+    "message": "कृपया तुमची इच्छित निष्क्रिय वेळ (मिनिटांमध्ये) प्रविष्ट करा:"
+  },
+  "errorValidNumber": {
+    "message": "कृपया मिनिटांची वैध संख्या प्रविष्ट करा."
+  },
+  "lockInactivityBase": {
+    "message": "निष्क्रियतेनंतर लॉक करा"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "निष्क्रिय वेळ मिनिटांमध्ये प्रविष्ट करा (उदा. ०.५ म्हणजे ३० से, १ म्हणजे १ मि):"
+  },
+  "idleTimeBase": {
+    "message": "निष्क्रिय वेळ"
+  },
+  "promptSetPass": {
+    "message": "तुमचा नवीन व्हॉट्सॲप लॉक पासवर्ड सेट करा:"
+  },
+  "promptConfirmPass": {
+    "message": "तुमचा नवीन पासवर्ड निश्चित करा:"
+  },
+  "errorPassMismatch": {
+    "message": "पासवर्ड जुळत नाहीत! लॉक सक्षम केले नाही."
+  },
+  "promptDisableLock": {
+    "message": "व्हॉट्सॲप लॉक अक्षम करण्यासाठी तुमचा पासवर्ड प्रविष्ट करा:"
+  },
+  "errorWrongPass": {
+    "message": "चुकीचा पासवर्ड!"
+  },
+  "promptDisableExt": {
+    "message": "एक्स्टेंशन अक्षम करण्यासाठी तुमचा पासवर्ड प्रविष्ट करा:"
+  },
+  "lockScreenTitle": {
+    "message": "व्हॉट्सॲप लॉक केले आहे"
+  },
+  "lockScreenPlaceholder": {
+    "message": "पासवर्ड प्रविष्ट करा"
+  },
+  "lockScreenBtn": {
+    "message": "अनलॉक करा"
+  },
+  "lockScreenError": {
+    "message": "चुकीचा पासवर्ड!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy आवडले?"
+  },
+  "reviewPromptDesc": {
+    "message": "तुमच्या रेटिंगमुळे आम्हाला हे एक्स्टेंशन टिकवून ठेवण्यास आणि नवीन गोपनीयता साधने विकसित करण्यास मदत होते. याला एका मिनिटापेक्षा कमी वेळ लागतो!"
+  },
+  "reviewNowBtn": {
+    "message": "रेट करा"
+  },
+  "reviewLaterBtn": {
+    "message": "नंतर रेट करा"
+  }
+}

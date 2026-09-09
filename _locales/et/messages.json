@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Privaatsus: Lukk, Hägusta Sõnumeid"
+  },
+  "extDesc": {
+    "message": "Tasuta WhatsApp Web privaatsustööriist. Lukusta WhatsApp, hägusta sõnumeid ja meediat, peida vestlus ning hoia privaatsust."
+  },
+  "popupTitle": {
+    "message": "Privaatsusseaded"
+  },
+  "madeWith": {
+    "message": "Valmistatud ❤️-ga"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsAppi ei leitud"
+  },
+  "waNotFoundDesc": {
+    "message": "Ava WhatsApp Web, et kasutada seda laiendust ja hallata oma privaatsust."
+  },
+  "openWaBtn": {
+    "message": "Ava WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Privaatsus"
+  },
+  "lockWaTitle": {
+    "message": "Lukusta WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Lukusta tegevusetuse järel"
+  },
+  "customTime": {
+    "message": "Kohandatud aeg"
+  },
+  "blurIntensityTitle": {
+    "message": "Hägususe intensiivsus"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profiilipildi hägustamine"
+  },
+  "profilePicBlurDesc": {
+    "message": "Hägusta profiilipilt vestluses**"
+  },
+  "userNameBlurTitle": {
+    "message": "Kasutajanime/grupi hägustamine"
+  },
+  "blurLastMsgTitle": {
+    "message": "Hägusta viimane sõnum"
+  },
+  "chatsBlurTitle": {
+    "message": "Vestluste hägustamine"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Meedia eelvaate hägustamine"
+  },
+  "blurWholeWaTitle": {
+    "message": "Hägusta kogu WA tegevusetuse ajal"
+  },
+  "idleTimeText": {
+    "message": "Tegevusetuse aeg (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Tekstisisestuse hägustamine"
+  },
+  "reviewBtn": {
+    "message": "Hinda meid"
+  },
+  "supportBtn": {
+    "message": "Toeta arendust❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Palun sisesta soovitud tegevusetuse aeg (minutites):"
+  },
+  "errorValidNumber": {
+    "message": "Palun sisesta kehtiv minutite arv."
+  },
+  "lockInactivityBase": {
+    "message": "Lukusta tegevusetuse järel"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Sisesta tegevusetuse aeg minutites (nt 0.5 30s jaoks, 1 1m jaoks):"
+  },
+  "idleTimeBase": {
+    "message": "Tegevusetuse aeg"
+  },
+  "promptSetPass": {
+    "message": "Määra oma uus WhatsAppi luku parool:"
+  },
+  "promptConfirmPass": {
+    "message": "Kinnita oma uus parool:"
+  },
+  "errorPassMismatch": {
+    "message": "Paroolid ei kattu! Lukk ei ole aktiveeritud."
+  },
+  "promptDisableLock": {
+    "message": "Sisesta parool WhatsAppi luku keelamiseks:"
+  },
+  "errorWrongPass": {
+    "message": "Vale parool!"
+  },
+  "promptDisableExt": {
+    "message": "Sisesta parool laienduse keelamiseks:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp on lukustatud"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Sisesta parool"
+  },
+  "lockScreenBtn": {
+    "message": "Ava"
+  },
+  "lockScreenError": {
+    "message": "Vale parool!"
+  },
+  "reviewPromptTitle": {
+    "message": "Meeldib WA Privaatsus?"
+  },
+  "reviewPromptDesc": {
+    "message": "Teie hinnangud aitavad meil seda laiendust hooldada ja uusi privaatsustööriistu luua. See võtab aega alla minuti!"
+  },
+  "reviewNowBtn": {
+    "message": "Hinda kohe"
+  },
+  "reviewLaterBtn": {
+    "message": "Hinda hiljem"
+  }
+}

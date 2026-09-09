@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Privacitat WhatsApp Web: Bloqueja xats, difumina"
+  },
+  "extDesc": {
+    "message": "Eina de privacitat GRATUÏTA per a WhatsApp Web. Bloqueja, difumina missatges i contingut, i amaga el que escrius. Sense anuncis."
+  },
+  "popupTitle": {
+    "message": "Configuració de privacitat"
+  },
+  "madeWith": {
+    "message": "Fet amb ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp no trobat"
+  },
+  "waNotFoundDesc": {
+    "message": "Obre WhatsApp Web per utilitzar aquesta extensió i controlar la teva privacitat."
+  },
+  "openWaBtn": {
+    "message": "Obrir WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Privacitat WA"
+  },
+  "lockWaTitle": {
+    "message": "Bloquejar WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Bloquejar per inactivitat"
+  },
+  "customTime": {
+    "message": "Temps personalitzat"
+  },
+  "blurIntensityTitle": {
+    "message": "Intensitat del desenfocament"
+  },
+  "profilePicBlurTitle": {
+    "message": "Desenfocar foto de perfil"
+  },
+  "profilePicBlurDesc": {
+    "message": "Desenfocar foto de perfil al xat**"
+  },
+  "userNameBlurTitle": {
+    "message": "Desenfocar nom d'usuari/grup"
+  },
+  "blurLastMsgTitle": {
+    "message": "Desenfocar últim missatge"
+  },
+  "chatsBlurTitle": {
+    "message": "Desenfocar xats"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Desenfocar previsualització de contingut"
+  },
+  "blurWholeWaTitle": {
+    "message": "Desenfocar tot WA en repòs"
+  },
+  "idleTimeText": {
+    "message": "Temps d'inactivitat (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Desenfocar entrada de text"
+  },
+  "reviewBtn": {
+    "message": "Valora'ns"
+  },
+  "supportBtn": {
+    "message": "Dona suport al desenvolupament ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Introdueix el temps d'inactivitat desitjat (en minuts):"
+  },
+  "errorValidNumber": {
+    "message": "Introdueix un nombre de minuts vàlid."
+  },
+  "lockInactivityBase": {
+    "message": "Bloquejar per inactivitat"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Introdueix el temps d'inactivitat en minuts (ex: 0.5 per 30s, 1 per 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Temps d'inactivitat"
+  },
+  "promptSetPass": {
+    "message": "Defineix la teva nova contrasenya de bloqueig de WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Confirma la teva nova contrasenya:"
+  },
+  "errorPassMismatch": {
+    "message": "Les contrasenyes no coincideixen! Bloqueig no activat."
+  },
+  "promptDisableLock": {
+    "message": "Introdueix la teva contrasenya per desactivar el bloqueig de WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Contrasenya incorrecta!"
+  },
+  "promptDisableExt": {
+    "message": "Introdueix la teva contrasenya per desactivar l'extensió:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp bloquejat"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Introdueix la contrasenya"
+  },
+  "lockScreenBtn": {
+    "message": "Desbloquejar"
+  },
+  "lockScreenError": {
+    "message": "Contrasenya incorrecta!"
+  },
+  "reviewPromptTitle": {
+    "message": "Gaudiu de WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Les vostres valoracions ens ajuden a mantenir aquesta extensió i a crear noves eines de privadesa. Triga menys d'un minut!"
+  },
+  "reviewNowBtn": {
+    "message": "Valora ara"
+  },
+  "reviewLaterBtn": {
+    "message": "Valora més tard"
+  }
+}

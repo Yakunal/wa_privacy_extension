@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "ਵਟਸਐਪ ਵੈੱਬ ਗੋਪਨੀਯਤਾ: ਚੈਟ ਲਾਕ, ਧੁੰਦਲੇ ਮੈਸੇਜ"
+  },
+  "extDesc": {
+    "message": "ਵਟਸਐਪ ਵੈੱਬ ਲਈ 100% ਮੁਫ਼ਤ, ਵਿਗਿਆਪਨ-ਰਹਿਤ ਗੋਪਨੀਯਤਾ ਟੂਲ। ਵਟਸਐਪ ਲਾਕ ਕਰੋ, ਮੈਸੇਜ ਤੇ ਮੀਡੀਆ ਧੁੰਦਲੇ ਕਰੋ, ਟਾਈਪਿੰਗ ਲੁਕਾਓ।"
+  },
+  "popupTitle": {
+    "message": "ਗੋਪਨੀਯਤਾ ਸੈਟਿੰਗਾਂ"
+  },
+  "madeWith": {
+    "message": "❤️ ਨਾਲ ਬਣਾਇਆ ਗਿਆ"
+  },
+  "waNotFoundTitle": {
+    "message": "ਵਟਸਐਪ ਨਹੀਂ ਮਿਲਿਆ"
+  },
+  "waNotFoundDesc": {
+    "message": "ਇਸ ਐਕਸਟੈਂਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਨ ਅਤੇ ਆਪਣੀ ਗੋਪਨੀਯਤਾ ਨੂੰ ਕੰਟਰੋਲ ਕਰਨ ਲਈ ਵਟਸਐਪ ਵੈੱਬ ਖੋਲ੍ਹੋ।"
+  },
+  "openWaBtn": {
+    "message": "ਵਟਸਐਪ ਵੈੱਬ ਖੋਲ੍ਹੋ"
+  },
+  "mainTitle": {
+    "message": "WA ਗੋਪਨੀਯਤਾ"
+  },
+  "lockWaTitle": {
+    "message": "WA ਲਾਕ ਕਰੋ (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "ਨਿਸ਼ਕਿਰਿਆਤਾ ਤੋਂ ਬਾਅਦ ਲਾਕ ਕਰੋ"
+  },
+  "customTime": {
+    "message": "ਕਸਟਮ ਸਮਾਂ"
+  },
+  "blurIntensityTitle": {
+    "message": "ਧੁੰਦਲਾਪਨ ਦੀ ਤੀਬਰਤਾ"
+  },
+  "profilePicBlurTitle": {
+    "message": "ਪ੍ਰੋਫਾਈਲ ਤਸਵੀਰ ਧੁੰਦਲੀ ਕਰੋ"
+  },
+  "profilePicBlurDesc": {
+    "message": "ਚੈਟ ਵਿੱਚ ਪ੍ਰੋਫਾਈਲ ਤਸਵੀਰ ਧੁੰਦਲੀ ਕਰੋ**"
+  },
+  "userNameBlurTitle": {
+    "message": "ਯੂਜ਼ਰ ਨਾਮ/ਗਰੁੱਪ ਧੁੰਦਲਾ ਕਰੋ"
+  },
+  "blurLastMsgTitle": {
+    "message": "ਆਖਰੀ ਸੁਨੇਹਾ ਧੁੰਦਲਾ ਕਰੋ"
+  },
+  "chatsBlurTitle": {
+    "message": "ਚੈਟਸ ਧੁੰਦਲੀਆਂ ਕਰੋ"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "ਮੀਡੀਆ ਪ੍ਰੀਵਿਊ ਧੁੰਦਲਾ ਕਰੋ"
+  },
+  "blurWholeWaTitle": {
+    "message": "ਨਿਸ਼ਕਿਰਿਆ ਹੋਣ 'ਤੇ ਪੂਰਾ WA ਧੁੰਦਲਾ ਕਰੋ"
+  },
+  "idleTimeText": {
+    "message": "ਨਿਸ਼ਕਿਰਿਆ ਸਮਾਂ (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "ਟੈਕਸਟ ਇਨਪੁਟ ਧੁੰਦਲਾ ਕਰੋ"
+  },
+  "reviewBtn": {
+    "message": "ਸਾਡੀ ਸਮੀਖਿਆ ਕਰੋ"
+  },
+  "supportBtn": {
+    "message": "ਵਿਕਾਸ ਦਾ ਸਮਰਥਨ ਕਰੋ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਲੋੜੀਂਦਾ ਨਿਸ਼ਕਿਰਿਆ ਸਮਾਂ (ਮਿੰਟਾਂ ਵਿੱਚ) ਦਾਖਲ ਕਰੋ:"
+  },
+  "errorValidNumber": {
+    "message": "ਕਿਰਪਾ ਕਰਕੇ ਮਿੰਟਾਂ ਦੀ ਇੱਕ ਵੈਧ ਸੰਖਿਆ ਦਾਖਲ ਕਰੋ।"
+  },
+  "lockInactivityBase": {
+    "message": "ਨਿਸ਼ਕਿਰਿਆਤਾ ਤੋਂ ਬਾਅਦ ਲਾਕ ਕਰੋ"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "ਨਿਸ਼ਕਿਰਿਆ ਸਮਾਂ ਮਿੰਟਾਂ ਵਿੱਚ ਦਾਖਲ ਕਰੋ (ਉਦਾਹਰਨ ਲਈ, 30s ਲਈ 0.5, 1m ਲਈ 1):"
+  },
+  "idleTimeBase": {
+    "message": "ਨਿਸ਼ਕਿਰਿਆ ਸਮਾਂ"
+  },
+  "promptSetPass": {
+    "message": "ਆਪਣਾ ਨਵਾਂ ਵਟਸਐਪ ਲਾਕ ਪਾਸਵਰਡ ਸੈੱਟ ਕਰੋ:"
+  },
+  "promptConfirmPass": {
+    "message": "ਆਪਣਾ ਨਵਾਂ ਪਾਸਵਰਡ ਪੁਸ਼ਟੀ ਕਰੋ:"
+  },
+  "errorPassMismatch": {
+    "message": "ਪਾਸਵਰਡ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ! ਲਾਕ ਚਾਲੂ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।"
+  },
+  "promptDisableLock": {
+    "message": "ਵਟਸਐਪ ਲਾਕ ਨੂੰ ਅਯੋਗ ਕਰਨ ਲਈ ਆਪਣਾ ਪਾਸਵਰਡ ਦਾਖਲ ਕਰੋ:"
+  },
+  "errorWrongPass": {
+    "message": "ਗਲਤ ਪਾਸਵਰਡ!"
+  },
+  "promptDisableExt": {
+    "message": "ਐਕਸਟੈਂਸ਼ਨ ਨੂੰ ਅਯੋਗ ਕਰਨ ਲਈ ਆਪਣਾ ਪਾਸਵਰਡ ਦਾਖਲ ਕਰੋ:"
+  },
+  "lockScreenTitle": {
+    "message": "ਵਟਸਐਪ ਲਾਕ ਹੈ"
+  },
+  "lockScreenPlaceholder": {
+    "message": "ਪਾਸਵਰਡ ਦਾਖਲ ਕਰੋ"
+  },
+  "lockScreenBtn": {
+    "message": "ਅਨਲਾਕ ਕਰੋ"
+  },
+  "lockScreenError": {
+    "message": "ਗਲਤ ਪਾਸਵਰਡ!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy ਦਾ ਆਨੰਦ ਮਾਣ ਰਹੇ ਹੋ?"
+  },
+  "reviewPromptDesc": {
+    "message": "ਤੁਹਾਡੀਆਂ ਰੇਟਿੰਗਾਂ ਇਸ ਐਕਸਟੈਂਸ਼ਨ ਨੂੰ ਬਣਾਈ ਰੱਖਣ ਅਤੇ ਨਵੇਂ ਗੋਪਨੀਯਤਾ ਟੂਲ ਬਣਾਉਣ ਵਿੱਚ ਸਾਡੀ ਮਦਦ ਕਰਦੀਆਂ ਹਨ। ਇਸ ਵਿੱਚ ਇੱਕ ਮਿੰਟ ਤੋਂ ਵੀ ਘੱਟ ਸਮਾਂ ਲੱਗਦਾ ਹੈ!"
+  },
+  "reviewNowBtn": {
+    "message": "ਸਮੀਖਿਆ ਕਰੋ"
+  },
+  "reviewLaterBtn": {
+    "message": "ਬਾਅਦ ਵਿੱਚ"
+  }
+}

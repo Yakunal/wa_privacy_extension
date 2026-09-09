@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Súkromie: Uzamknúť, Rozmazať Správy"
+  },
+  "extDesc": {
+    "message": "100% zadarmo, bez reklám. Uzamknite WhatsApp Web, rozmažte správy a médiá. Zvýšte súkromie a skryte chat. Jednoduché UI."
+  },
+  "popupTitle": {
+    "message": "Nastavenia súkromia"
+  },
+  "madeWith": {
+    "message": "Vyrobené s ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp nenájdený"
+  },
+  "waNotFoundDesc": {
+    "message": "Otvorte WhatsApp Web, aby ste mohli používať toto rozšírenie a ovládať svoje súkromie."
+  },
+  "openWaBtn": {
+    "message": "Otvoriť WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Súkromie"
+  },
+  "lockWaTitle": {
+    "message": "Uzamknúť WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Uzamknúť po neaktivite"
+  },
+  "customTime": {
+    "message": "Vlastný čas"
+  },
+  "blurIntensityTitle": {
+    "message": "Intenzita rozmazania"
+  },
+  "profilePicBlurTitle": {
+    "message": "Rozmazanie profilovky"
+  },
+  "profilePicBlurDesc": {
+    "message": "Rozmazať profilovú fotku v chate"
+  },
+  "userNameBlurTitle": {
+    "message": "Rozmazanie mien/skupín"
+  },
+  "blurLastMsgTitle": {
+    "message": "Rozmazať poslednú správu"
+  },
+  "chatsBlurTitle": {
+    "message": "Rozmazanie chatov"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Rozmazanie náhľadov médií"
+  },
+  "blurWholeWaTitle": {
+    "message": "Rozmazať celý WA pri nečinnosti"
+  },
+  "idleTimeText": {
+    "message": "Čas nečinnosti (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Rozmazanie textového vstupu"
+  },
+  "reviewBtn": {
+    "message": "Ohodnoťte nás"
+  },
+  "supportBtn": {
+    "message": "Podporte vývoj ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Zadajte požadovaný čas nečinnosti (v minútach):"
+  },
+  "errorValidNumber": {
+    "message": "Zadajte platný počet minút."
+  },
+  "lockInactivityBase": {
+    "message": "Uzamknúť po neaktivite"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Zadajte čas nečinnosti v minútach (napr. 0.5 pre 30s, 1 pre 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Čas nečinnosti"
+  },
+  "promptSetPass": {
+    "message": "Nastavte si nové heslo pre uzamknutie WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Potvrďte svoje nové heslo:"
+  },
+  "errorPassMismatch": {
+    "message": "Heslá sa nezhodujú! Uzamknutie nebolo povolené."
+  },
+  "promptDisableLock": {
+    "message": "Zadajte heslo pre vypnutie uzamknutia WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Nesprávne heslo!"
+  },
+  "promptDisableExt": {
+    "message": "Zadajte heslo pre vypnutie rozšírenia:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp je uzamknutý"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Zadajte heslo"
+  },
+  "lockScreenBtn": {
+    "message": "Odomknúť"
+  },
+  "lockScreenError": {
+    "message": "Nesprávne heslo!"
+  },
+  "reviewPromptTitle": {
+    "message": "Páči sa vám WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Vaše hodnotenia nám pomáhajú udržiavať toto rozšírenie a vytvárať nové nástroje na ochranu súkromia. Trvá to menej ako minútu!"
+  },
+  "reviewNowBtn": {
+    "message": "Ohodnotiť"
+  },
+  "reviewLaterBtn": {
+    "message": "Neskôr"
+  }
+}

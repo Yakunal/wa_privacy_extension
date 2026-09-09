@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Faragha WhatsApp Web: Ficha Gumzo, Funga WA"
+  },
+  "extDesc": {
+    "message": "Bure kabisa, hakuna matangazo. Zana ya faragha ya WhatsApp Web. Funga WhatsApp, ficha ujumbe na media, fichua kwa kupitisha, ficha unapoandika."
+  },
+  "popupTitle": {
+    "message": "Mipangilio ya Faragha"
+  },
+  "madeWith": {
+    "message": "Imetengenezwa kwa ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp Haipatikani"
+  },
+  "waNotFoundDesc": {
+    "message": "Fungua WhatsApp Web kutumia kiendelezi hiki na kudhibiti faragha yako."
+  },
+  "openWaBtn": {
+    "message": "Fungua WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Faragha ya WA"
+  },
+  "lockWaTitle": {
+    "message": "Funga WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Funga Baada ya Kutotumika"
+  },
+  "customTime": {
+    "message": "Muda Maalum"
+  },
+  "blurIntensityTitle": {
+    "message": "Ukali wa Ukungu"
+  },
+  "profilePicBlurTitle": {
+    "message": "Tia Ukungu Picha ya Wasifu"
+  },
+  "profilePicBlurDesc": {
+    "message": "Tia Ukungu Picha ya Wasifu Kwenye Gumzo**"
+  },
+  "userNameBlurTitle": {
+    "message": "Tia Ukungu Jina/Kikundi"
+  },
+  "blurLastMsgTitle": {
+    "message": "Tia Ukungu Ujumbe wa Mwisho"
+  },
+  "chatsBlurTitle": {
+    "message": "Tia Ukungu Gumzo"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Tia Ukungu Muhtasari wa Media"
+  },
+  "blurWholeWaTitle": {
+    "message": "Tia Ukungu WA Nzima Ukiwa Kimya"
+  },
+  "idleTimeText": {
+    "message": "Muda wa Kutotumika (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Tia Ukungu Sehemu ya Kuandika"
+  },
+  "reviewBtn": {
+    "message": "Tupime"
+  },
+  "supportBtn": {
+    "message": "Saidia Maendeleo❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Tafadhali weka muda wako wa kutotumika (kwa dakika):"
+  },
+  "errorValidNumber": {
+    "message": "Tafadhali weka idadi halali ya dakika."
+  },
+  "lockInactivityBase": {
+    "message": "Funga Baada ya Kutotumika"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Weka muda wa kutotumika kwa dakika (k.m., 0.5 kwa 30s, 1 kwa 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Muda wa Kutotumika"
+  },
+  "promptSetPass": {
+    "message": "Weka nenosiri lako jipya la Kufunga WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Thibitisha nenosiri lako jipya:"
+  },
+  "errorPassMismatch": {
+    "message": "Nenosiri halifanani! Kufunga hakukuwezeshwa."
+  },
+  "promptDisableLock": {
+    "message": "Weka nenosiri lako kuzima Kufunga WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Nenosiri si sahihi!"
+  },
+  "promptDisableExt": {
+    "message": "Weka nenosiri lako kuzima kiendelezi:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp Imefungwa"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Weka Nenosiri"
+  },
+  "lockScreenBtn": {
+    "message": "Fungua"
+  },
+  "lockScreenError": {
+    "message": "Nenosiri Si Sahihi!"
+  },
+  "reviewPromptTitle": {
+    "message": "Unafurahia WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Ukadiriaji wako hutusaidia kudumisha kiendelezi hiki na kuunda zana mpya za faragha. Inachukua chini ya dakika moja!"
+  },
+  "reviewNowBtn": {
+    "message": "Kagua Sasa"
+  },
+  "reviewLaterBtn": {
+    "message": "Kagua Baadaye"
+  }
+}

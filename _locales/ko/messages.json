@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "왓츠앱 웹 프라이버시: 채팅 잠금, 메시지 블러 및 가리기"
+  },
+  "extDesc": {
+    "message": "무료 왓츠앱 웹 개인 정보 보호 도구. 왓츠앱 잠금, 메시지/미디어 블러, 마우스 오버 해제, 타이핑 숨기기 기능."
+  },
+  "popupTitle": {
+    "message": "개인 정보 보호 설정"
+  },
+  "madeWith": {
+    "message": "❤️로 만들었습니다"
+  },
+  "waNotFoundTitle": {
+    "message": "왓츠앱을 찾을 수 없습니다"
+  },
+  "waNotFoundDesc": {
+    "message": "확장 프로그램을 사용하고 개인 정보를 관리하려면 왓츠앱 웹을 여세요."
+  },
+  "openWaBtn": {
+    "message": "왓츠앱 웹 열기"
+  },
+  "mainTitle": {
+    "message": "WA 프라이버시"
+  },
+  "lockWaTitle": {
+    "message": "WA 잠금 (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "비활성 시 잠금"
+  },
+  "customTime": {
+    "message": "사용자 지정 시간"
+  },
+  "blurIntensityTitle": {
+    "message": "블러 강도"
+  },
+  "profilePicBlurTitle": {
+    "message": "프로필 사진 블러"
+  },
+  "profilePicBlurDesc": {
+    "message": "채팅에서 프로필 사진 블러**"
+  },
+  "userNameBlurTitle": {
+    "message": "사용자 이름/그룹 블러"
+  },
+  "blurLastMsgTitle": {
+    "message": "마지막 메시지 블러"
+  },
+  "chatsBlurTitle": {
+    "message": "채팅 블러"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "미디어 미리보기 블러"
+  },
+  "blurWholeWaTitle": {
+    "message": "유휴 시 전체 WA 블러"
+  },
+  "idleTimeText": {
+    "message": "유휴 시간 (5초)"
+  },
+  "textInputBlurTitle": {
+    "message": "텍스트 입력 블러"
+  },
+  "reviewBtn": {
+    "message": "리뷰 남기기"
+  },
+  "supportBtn": {
+    "message": "개발 지원하기❤️"
+  },
+  "promptCustomIdle": {
+    "message": "원하는 유휴 시간을 (분 단위로) 입력하세요:"
+  },
+  "errorValidNumber": {
+    "message": "유효한 분 단위 숫자를 입력하세요."
+  },
+  "lockInactivityBase": {
+    "message": "비활성 시 잠금"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "유휴 시간을 분 단위로 입력하세요 (예: 30초는 0.5, 1분은 1):"
+  },
+  "idleTimeBase": {
+    "message": "유휴 시간"
+  },
+  "promptSetPass": {
+    "message": "새 왓츠앱 잠금 비밀번호를 설정하세요:"
+  },
+  "promptConfirmPass": {
+    "message": "새 비밀번호를 확인하세요:"
+  },
+  "errorPassMismatch": {
+    "message": "비밀번호가 일치하지 않습니다! 잠금이 활성화되지 않았습니다."
+  },
+  "promptDisableLock": {
+    "message": "왓츠앱 잠금을 해제하려면 비밀번호를 입력하세요:"
+  },
+  "errorWrongPass": {
+    "message": "비밀번호가 틀렸습니다!"
+  },
+  "promptDisableExt": {
+    "message": "확장 프로그램을 비활성화하려면 비밀번호를 입력하세요:"
+  },
+  "lockScreenTitle": {
+    "message": "왓츠앱이 잠겨 있습니다"
+  },
+  "lockScreenPlaceholder": {
+    "message": "비밀번호 입력"
+  },
+  "lockScreenBtn": {
+    "message": "잠금 해제"
+  },
+  "lockScreenError": {
+    "message": "비밀번호가 틀렸습니다!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy가 마음에 드시나요?"
+  },
+  "reviewPromptDesc": {
+    "message": "회원님의 평가는 이 확장 프로그램 유지 및 새로운 개인 정보 보호 도구 개발에 도움이 됩니다. 1분도 채 걸리지 않습니다!"
+  },
+  "reviewNowBtn": {
+    "message": "평가하기"
+  },
+  "reviewLaterBtn": {
+    "message": "나중에"
+  }
+}

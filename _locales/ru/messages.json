@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web: Приватность, Блокировка, Размытие"
+  },
+  "extDesc": {
+    "message": "Бесплатный инструмент для WhatsApp Web. Защита приватности: блокировка, размытие чатов и медиа, скрытие набора текста. Без рекламы."
+  },
+  "popupTitle": {
+    "message": "Настройки приватности"
+  },
+  "madeWith": {
+    "message": "Сделано с ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp не найден"
+  },
+  "waNotFoundDesc": {
+    "message": "Откройте WhatsApp Web, чтобы использовать расширение и управлять приватностью."
+  },
+  "openWaBtn": {
+    "message": "Открыть WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Приватность WA"
+  },
+  "lockWaTitle": {
+    "message": "Блокировка WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Блокировать после бездействия"
+  },
+  "customTime": {
+    "message": "Свое время"
+  },
+  "blurIntensityTitle": {
+    "message": "Интенсивность размытия"
+  },
+  "profilePicBlurTitle": {
+    "message": "Размытие фото профиля"
+  },
+  "profilePicBlurDesc": {
+    "message": "Размыть фото профиля в чате**"
+  },
+  "userNameBlurTitle": {
+    "message": "Размытие имени/группы"
+  },
+  "blurLastMsgTitle": {
+    "message": "Размыть последнее сообщение"
+  },
+  "chatsBlurTitle": {
+    "message": "Размытие чатов"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Размытие предпросмотра медиа"
+  },
+  "blurWholeWaTitle": {
+    "message": "Размыть весь WA при бездействии"
+  },
+  "idleTimeText": {
+    "message": "Время бездействия (5с)"
+  },
+  "textInputBlurTitle": {
+    "message": "Размытие поля ввода текста"
+  },
+  "reviewBtn": {
+    "message": "Оценить нас"
+  },
+  "supportBtn": {
+    "message": "Поддержать разработку❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Введите желаемое время бездействия (в минутах):"
+  },
+  "errorValidNumber": {
+    "message": "Пожалуйста, введите действительное количество минут."
+  },
+  "lockInactivityBase": {
+    "message": "Блокировать после бездействия"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Введите время бездействия в минутах (напр., 0.5 для 30с, 1 для 1м):"
+  },
+  "idleTimeBase": {
+    "message": "Время бездействия"
+  },
+  "promptSetPass": {
+    "message": "Установите новый пароль для блокировки WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Подтвердите новый пароль:"
+  },
+  "errorPassMismatch": {
+    "message": "Пароли не совпадают! Блокировка не включена."
+  },
+  "promptDisableLock": {
+    "message": "Введите пароль, чтобы отключить блокировку WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Неверный пароль!"
+  },
+  "promptDisableExt": {
+    "message": "Введите пароль, чтобы отключить расширение:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp заблокирован"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Введите пароль"
+  },
+  "lockScreenBtn": {
+    "message": "Разблокировать"
+  },
+  "lockScreenError": {
+    "message": "Неверный пароль!"
+  },
+  "reviewPromptTitle": {
+    "message": "Нравится WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Ваши оценки помогают нам поддерживать это расширение и создавать новые инструменты конфиденциальности. Это займет меньше минуты!"
+  },
+  "reviewNowBtn": {
+    "message": "Оценить"
+  },
+  "reviewLaterBtn": {
+    "message": "Позже"
+  }
+}

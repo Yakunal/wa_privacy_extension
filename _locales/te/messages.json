@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "వాట్సాప్ వెబ్ గోప్యత: చాట్ లాక్, మెసేజ్ బ్లర్"
+  },
+  "extDesc": {
+    "message": "100% ఉచిత, ప్రకటనలు లేని వాట్సాప్ వెబ్ గోప్యతా సాధనం. వాట్సాప్ లాక్, మెసేజ్‌లు బ్లర్, టైపింగ్ దాచు."
+  },
+  "popupTitle": {
+    "message": "గోప్యతా సెట్టింగ్‌లు"
+  },
+  "madeWith": {
+    "message": "❤️ తో తయారు చేయబడింది"
+  },
+  "waNotFoundTitle": {
+    "message": "వాట్సాప్ కనుగొనబడలేదు"
+  },
+  "waNotFoundDesc": {
+    "message": "ఈ ఎక్స్‌టెన్షన్‌ను ఉపయోగించడానికి, మీ గోప్యతను నియంత్రించడానికి వాట్సాప్ వెబ్ తెరవండి."
+  },
+  "openWaBtn": {
+    "message": "వాట్సాప్ వెబ్ తెరవండి"
+  },
+  "mainTitle": {
+    "message": "WA గోప్యత"
+  },
+  "lockWaTitle": {
+    "message": "WA లాక్ (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "నిష్క్రియాత్మకత తర్వాత లాక్"
+  },
+  "customTime": {
+    "message": "అనుకూల సమయం"
+  },
+  "blurIntensityTitle": {
+    "message": "బ్లర్ తీవ్రత"
+  },
+  "profilePicBlurTitle": {
+    "message": "ప్రొఫైల్ పిక్చర్ బ్లర్"
+  },
+  "profilePicBlurDesc": {
+    "message": "చాట్‌లో ప్రొఫైల్ పిక్చర్ బ్లర్ చేయండి"
+  },
+  "userNameBlurTitle": {
+    "message": "వినియోగదారు పేరు/గ్రూప్ బ్లర్"
+  },
+  "blurLastMsgTitle": {
+    "message": "చివరి సందేశాన్ని బ్లర్ చేయండి"
+  },
+  "chatsBlurTitle": {
+    "message": "చాట్‌లు బ్లర్"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "మీడియా ప్రివ్యూ బ్లర్"
+  },
+  "blurWholeWaTitle": {
+    "message": "నిష్క్రియంగా ఉన్నప్పుడు మొత్తం WA బ్లర్"
+  },
+  "idleTimeText": {
+    "message": "నిష్క్రియ సమయం (5సె)"
+  },
+  "textInputBlurTitle": {
+    "message": "టెక్స్ట్ ఇన్‌పుట్ బ్లర్"
+  },
+  "reviewBtn": {
+    "message": "మమ్మల్ని సమీక్షించండి"
+  },
+  "supportBtn": {
+    "message": "అభివృద్ధికి మద్దతు ఇవ్వండి ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "దయచేసి మీకు కావలసిన నిష్క్రియ సమయాన్ని (నిమిషాల్లో) నమోదు చేయండి:"
+  },
+  "errorValidNumber": {
+    "message": "దయచేసి నిమిషాల సరైన సంఖ్యను నమోదు చేయండి."
+  },
+  "lockInactivityBase": {
+    "message": "నిష్క్రియాత్మకత తర్వాత లాక్"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "నిష్క్రియ సమయాన్ని నిమిషాల్లో నమోదు చేయండి (ఉదా. 30సె కోసం 0.5, 1ని కోసం 1):"
+  },
+  "idleTimeBase": {
+    "message": "నిష్క్రియ సమయం"
+  },
+  "promptSetPass": {
+    "message": "మీ కొత్త వాట్సాప్ లాక్ పాస్‌వర్డ్‌ను సెట్ చేయండి:"
+  },
+  "promptConfirmPass": {
+    "message": "మీ కొత్త పాస్‌వర్డ్‌ను నిర్ధారించండి:"
+  },
+  "errorPassMismatch": {
+    "message": "పాస్‌వర్డ్‌లు సరిపోలడం లేదు! లాక్ ప్రారంభించబడలేదు."
+  },
+  "promptDisableLock": {
+    "message": "వాట్సాప్ లాక్‌ను నిలిపివేయడానికి మీ పాస్‌వర్డ్‌ను నమోదు చేయండి:"
+  },
+  "errorWrongPass": {
+    "message": "తప్పు పాస్‌వర్డ్!"
+  },
+  "promptDisableExt": {
+    "message": "ఎక్స్‌టెన్షన్‌ను నిలిపివేయడానికి మీ పాస్‌వర్డ్‌ను నమోదు చేయండి:"
+  },
+  "lockScreenTitle": {
+    "message": "వాట్సాప్ లాక్ చేయబడింది"
+  },
+  "lockScreenPlaceholder": {
+    "message": "పాస్‌వర్డ్ నమోదు చేయండి"
+  },
+  "lockScreenBtn": {
+    "message": "అన్‌లాక్ చేయండి"
+  },
+  "lockScreenError": {
+    "message": "తప్పు పాస్‌వర్డ్!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA గోప్యతను ఆస్వాదిస్తున్నారా?"
+  },
+  "reviewPromptDesc": {
+    "message": "మీ రేటింగ్‌లు ఈ ఎక్స్‌టెన్షన్‌ను నిర్వహించడానికి, కొత్త గోప్యతా సాధనాలను రూపొందించడానికి మాకు సహాయపడతాయి. నిమిషం లోపే పూర్తవుతుంది!"
+  },
+  "reviewNowBtn": {
+    "message": "సమీక్షించు"
+  },
+  "reviewLaterBtn": {
+    "message": "తర్వాత"
+  }
+}

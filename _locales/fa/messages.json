@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "حریم خصوصی واتساپ وب: قفل، تار کردن چت و رسانه"
+  },
+  "extDesc": {
+    "message": "ابزار رایگان و بدون تبلیغات برای حریم خصوصی واتساپ وب. واتساپ را قفل کنید، پیام‌ها و رسانه‌ها را تار کنید، با ماوس آشکار کنید و وضعیت تایپ را مخفی کنید."
+  },
+  "popupTitle": {
+    "message": "تنظیمات حریم خصوصی"
+  },
+  "madeWith": {
+    "message": "ساخته شده با ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "واتساپ یافت نشد"
+  },
+  "waNotFoundDesc": {
+    "message": "برای استفاده از این افزونه و کنترل حریم خصوصی خود، واتساپ وب را باز کنید."
+  },
+  "openWaBtn": {
+    "message": "باز کردن واتساپ وب"
+  },
+  "mainTitle": {
+    "message": "حریم خصوصی واتساپ"
+  },
+  "lockWaTitle": {
+    "message": "قفل واتساپ (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "قفل پس از عدم فعالیت"
+  },
+  "customTime": {
+    "message": "زمان سفارشی"
+  },
+  "blurIntensityTitle": {
+    "message": "شدت تار کردن"
+  },
+  "profilePicBlurTitle": {
+    "message": "تار کردن عکس پروفایل"
+  },
+  "profilePicBlurDesc": {
+    "message": "تار کردن عکس پروفایل در چت"
+  },
+  "userNameBlurTitle": {
+    "message": "تار کردن نام کاربر/گروه"
+  },
+  "blurLastMsgTitle": {
+    "message": "تار کردن آخرین پیام"
+  },
+  "chatsBlurTitle": {
+    "message": "تار کردن چت‌ها"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "تار کردن پیش‌نمایش رسانه"
+  },
+  "blurWholeWaTitle": {
+    "message": "تار کردن کل واتساپ در حالت عدم فعالیت"
+  },
+  "idleTimeText": {
+    "message": "زمان عدم فعالیت (۵ ثانیه)"
+  },
+  "textInputBlurTitle": {
+    "message": "تار کردن ورودی متن"
+  },
+  "reviewBtn": {
+    "message": "به ما امتیاز دهید"
+  },
+  "supportBtn": {
+    "message": "حمایت از توسعه ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "لطفاً زمان عدم فعالیت مورد نظر خود را (به دقیقه) وارد کنید:"
+  },
+  "errorValidNumber": {
+    "message": "لطفاً یک عدد معتبر برای دقیقه وارد کنید."
+  },
+  "lockInactivityBase": {
+    "message": "قفل پس از عدم فعالیت"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "زمان عدم فعالیت را به دقیقه وارد کنید (مثلاً ۰.۵ برای ۳۰ ثانیه، ۱ برای ۱ دقیقه):"
+  },
+  "idleTimeBase": {
+    "message": "زمان عدم فعالیت"
+  },
+  "promptSetPass": {
+    "message": "رمز عبور جدید قفل واتساپ خود را تنظیم کنید:"
+  },
+  "promptConfirmPass": {
+    "message": "رمز عبور جدید خود را تأیید کنید:"
+  },
+  "errorPassMismatch": {
+    "message": "رمزهای عبور مطابقت ندارند! قفل فعال نشد."
+  },
+  "promptDisableLock": {
+    "message": "رمز عبور خود را برای غیرفعال کردن قفل واتساپ وارد کنید:"
+  },
+  "errorWrongPass": {
+    "message": "رمز عبور اشتباه است!"
+  },
+  "promptDisableExt": {
+    "message": "رمز عبور خود را برای غیرفعال کردن افزونه وارد کنید:"
+  },
+  "lockScreenTitle": {
+    "message": "واتساپ قفل است"
+  },
+  "lockScreenPlaceholder": {
+    "message": "رمز عبور را وارد کنید"
+  },
+  "lockScreenBtn": {
+    "message": "باز کردن قفل"
+  },
+  "lockScreenError": {
+    "message": "رمز عبور اشتباه است!"
+  },
+  "reviewPromptTitle": {
+    "message": "از WA Privacy راضی هستید؟"
+  },
+  "reviewPromptDesc": {
+    "message": "امتیازات شما به ما در نگهداری این افزونه و توسعه ابزارهای حریم خصوصی جدید کمک می‌کند. کمتر از یک دقیقه طول می‌کشد!"
+  },
+  "reviewNowBtn": {
+    "message": "امتیاز دهید"
+  },
+  "reviewLaterBtn": {
+    "message": "بعدا"
+  }
+}

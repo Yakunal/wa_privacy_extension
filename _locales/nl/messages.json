@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Privacy: Chats vergrendelen & vervagen"
+  },
+  "extDesc": {
+    "message": "Gratis WhatsApp Web privacy tool. Vergrendel WhatsApp, vervaag berichten & media, onthul bij hover & verberg typen. Schone UI."
+  },
+  "popupTitle": {
+    "message": "Privacyinstellingen"
+  },
+  "madeWith": {
+    "message": "Gemaakt met ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp niet gevonden"
+  },
+  "waNotFoundDesc": {
+    "message": "Open WhatsApp Web om deze extensie te gebruiken en je privacy te beheren."
+  },
+  "openWaBtn": {
+    "message": "Open WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Privacy"
+  },
+  "lockWaTitle": {
+    "message": "Vergrendel WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Vergrendel na inactiviteit"
+  },
+  "customTime": {
+    "message": "Aangepaste tijd"
+  },
+  "blurIntensityTitle": {
+    "message": "Vervaagintensiteit"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profielfoto vervagen"
+  },
+  "profilePicBlurDesc": {
+    "message": "Vervaag profielfoto in chat**"
+  },
+  "userNameBlurTitle": {
+    "message": "Gebruikersnaam/Groep vervagen"
+  },
+  "blurLastMsgTitle": {
+    "message": "Laatste bericht vervagen"
+  },
+  "chatsBlurTitle": {
+    "message": "Chats vervagen"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Mediavoorbeelden vervagen"
+  },
+  "blurWholeWaTitle": {
+    "message": "Hele WA vervagen bij inactiviteit"
+  },
+  "idleTimeText": {
+    "message": "Inactiviteitstijd (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Tekstinvoer vervagen"
+  },
+  "reviewBtn": {
+    "message": "Beoordeel ons"
+  },
+  "supportBtn": {
+    "message": "Steun de ontwikkeling❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Voer de gewenste inactiviteitstijd in (in minuten):"
+  },
+  "errorValidNumber": {
+    "message": "Voer een geldig aantal minuten in."
+  },
+  "lockInactivityBase": {
+    "message": "Vergrendel na inactiviteit"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Voer inactiviteitstijd in minuten in (bijv. 0.5 voor 30s, 1 voor 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Inactiviteitstijd"
+  },
+  "promptSetPass": {
+    "message": "Stel je nieuwe WhatsApp-vergrendelingswachtwoord in:"
+  },
+  "promptConfirmPass": {
+    "message": "Bevestig je nieuwe wachtwoord:"
+  },
+  "errorPassMismatch": {
+    "message": "Wachtwoorden komen niet overeen! Vergrendeling niet geactiveerd."
+  },
+  "promptDisableLock": {
+    "message": "Voer je wachtwoord in om WhatsApp-vergrendeling uit te schakelen:"
+  },
+  "errorWrongPass": {
+    "message": "Onjuist wachtwoord!"
+  },
+  "promptDisableExt": {
+    "message": "Voer je wachtwoord in om de extensie uit te schakelen:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp is vergrendeld"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Voer wachtwoord in"
+  },
+  "lockScreenBtn": {
+    "message": "Ontgrendelen"
+  },
+  "lockScreenError": {
+    "message": "Onjuist wachtwoord!"
+  },
+  "reviewPromptTitle": {
+    "message": "Geniet je van WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Jouw beoordelingen helpen ons deze extensie te onderhouden en nieuwe privacytools te ontwikkelen. Het duurt minder dan een minuut!"
+  },
+  "reviewNowBtn": {
+    "message": "Nu beoordelen"
+  },
+  "reviewLaterBtn": {
+    "message": "Later beoordelen"
+  }
+}

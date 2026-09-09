@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Sekretess för WhatsApp Web: Lås & Oskärpa"
+  },
+  "extDesc": {
+    "message": "100% gratis, annonsfritt verktyg för WhatsApp Web-sekretess. Lås WhatsApp, oskärpa meddelanden & media, dölj skrivstatus."
+  },
+  "popupTitle": {
+    "message": "Sekretessinställningar"
+  },
+  "madeWith": {
+    "message": "Gjord med ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp hittades inte"
+  },
+  "waNotFoundDesc": {
+    "message": "Öppna WhatsApp Web för att använda tillägget och kontrollera din sekretess."
+  },
+  "openWaBtn": {
+    "message": "Öppna WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Sekretess"
+  },
+  "lockWaTitle": {
+    "message": "Lås WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Lås vid inaktivitet"
+  },
+  "customTime": {
+    "message": "Anpassad tid"
+  },
+  "blurIntensityTitle": {
+    "message": "Oskärpeintensitet"
+  },
+  "profilePicBlurTitle": {
+    "message": "Oskärpa profilbild"
+  },
+  "profilePicBlurDesc": {
+    "message": "Oskärpa profilbild i chatt**"
+  },
+  "userNameBlurTitle": {
+    "message": "Oskärpa namn/grupp"
+  },
+  "blurLastMsgTitle": {
+    "message": "Oskärpa sista meddelande"
+  },
+  "chatsBlurTitle": {
+    "message": "Oskärpa chattar"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Oskärpa medie förhandsvisning"
+  },
+  "blurWholeWaTitle": {
+    "message": "Oskärpa hela WA vid inaktivitet"
+  },
+  "idleTimeText": {
+    "message": "Inaktiv tid (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Oskärpa textinmatning"
+  },
+  "reviewBtn": {
+    "message": "Recensera oss"
+  },
+  "supportBtn": {
+    "message": "Stöd utvecklingen❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Ange önskad inaktiv tid (i minuter):"
+  },
+  "errorValidNumber": {
+    "message": "Ange ett giltigt antal minuter."
+  },
+  "lockInactivityBase": {
+    "message": "Lås vid inaktivitet"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Ange inaktiv tid i minuter (t.ex. 0.5 för 30s, 1 för 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Inaktiv tid"
+  },
+  "promptSetPass": {
+    "message": "Ange ditt nya lösenord för WhatsApp-lås:"
+  },
+  "promptConfirmPass": {
+    "message": "Bekräfta ditt nya lösenord:"
+  },
+  "errorPassMismatch": {
+    "message": "Lösenorden matchar inte! Lås inte aktiverat."
+  },
+  "promptDisableLock": {
+    "message": "Ange ditt lösenord för att avaktivera WhatsApp-lås:"
+  },
+  "errorWrongPass": {
+    "message": "Felaktigt lösenord!"
+  },
+  "promptDisableExt": {
+    "message": "Ange ditt lösenord för att avaktivera tillägget:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp är låst"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Ange lösenord"
+  },
+  "lockScreenBtn": {
+    "message": "Lås upp"
+  },
+  "lockScreenError": {
+    "message": "Felaktigt lösenord!"
+  },
+  "reviewPromptTitle": {
+    "message": "Gillar du WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Dina betyg hjälper oss att underhålla detta tillägg och utveckla nya integritetsverktyg. Det tar mindre än en minut!"
+  },
+  "reviewNowBtn": {
+    "message": "Recensera nu"
+  },
+  "reviewLaterBtn": {
+    "message": "Senare"
+  }
+}

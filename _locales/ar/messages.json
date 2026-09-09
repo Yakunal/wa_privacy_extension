@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "قفل وخصوصية واتساب ويب: تمويه وإخفاء المحادثات"
+  },
+  "extDesc": {
+    "message": "أداة مجانية 100% وبدون إعلانات لخصوصية واتساب ويب. قفل واتساب، تمويه الرسائل والوسائط، إخفاء جاري الكتابة."
+  },
+  "popupTitle": {
+    "message": "إعدادات الخصوصية"
+  },
+  "madeWith": {
+    "message": "صُنع بـ ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "واتساب غير موجود"
+  },
+  "waNotFoundDesc": {
+    "message": "افتح واتساب ويب لاستخدام هذا الملحق والتحكم بخصوصيتك."
+  },
+  "openWaBtn": {
+    "message": "افتح واتساب ويب"
+  },
+  "mainTitle": {
+    "message": "خصوصية واتساب"
+  },
+  "lockWaTitle": {
+    "message": "قفل واتساب (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "قفل بعد الخمول"
+  },
+  "customTime": {
+    "message": "وقت مخصص"
+  },
+  "blurIntensityTitle": {
+    "message": "شدة التمويه"
+  },
+  "profilePicBlurTitle": {
+    "message": "تمويه صورة الملف الشخصي"
+  },
+  "profilePicBlurDesc": {
+    "message": "تمويه صورة الملف الشخصي في الدردشة**"
+  },
+  "userNameBlurTitle": {
+    "message": "تمويه اسم المستخدم/المجموعة"
+  },
+  "blurLastMsgTitle": {
+    "message": "تمويه آخر رسالة"
+  },
+  "chatsBlurTitle": {
+    "message": "تمويه الدردشات"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "تمويه معاينة الوسائط"
+  },
+  "blurWholeWaTitle": {
+    "message": "تمويه واتساب بالكامل عند الخمول"
+  },
+  "idleTimeText": {
+    "message": "وقت الخمول (5 ثوانٍ)"
+  },
+  "textInputBlurTitle": {
+    "message": "تمويه حقل النص"
+  },
+  "reviewBtn": {
+    "message": "قيّمنا"
+  },
+  "supportBtn": {
+    "message": "ادعم التطوير ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "الرجاء إدخال وقت الخمول المطلوب (بالدقائق):"
+  },
+  "errorValidNumber": {
+    "message": "الرجاء إدخال عدد دقائق صالح."
+  },
+  "lockInactivityBase": {
+    "message": "قفل بعد الخمول"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "أدخل وقت الخمول بالدقائق (مثال: 0.5 لـ 30 ثانية، 1 لـ 1 دقيقة):"
+  },
+  "idleTimeBase": {
+    "message": "وقت الخمول"
+  },
+  "promptSetPass": {
+    "message": "عيّن كلمة مرور قفل واتساب الجديدة:"
+  },
+  "promptConfirmPass": {
+    "message": "أكّد كلمة مرورك الجديدة:"
+  },
+  "errorPassMismatch": {
+    "message": "كلمتا المرور غير متطابقتين! لم يتم تفعيل القفل."
+  },
+  "promptDisableLock": {
+    "message": "أدخل كلمة مرورك لتعطيل قفل واتساب:"
+  },
+  "errorWrongPass": {
+    "message": "كلمة مرور خاطئة!"
+  },
+  "promptDisableExt": {
+    "message": "أدخل كلمة مرورك لتعطيل الملحق:"
+  },
+  "lockScreenTitle": {
+    "message": "واتساب مقفل"
+  },
+  "lockScreenPlaceholder": {
+    "message": "أدخل كلمة المرور"
+  },
+  "lockScreenBtn": {
+    "message": "فتح القفل"
+  },
+  "lockScreenError": {
+    "message": "كلمة مرور خاطئة!"
+  },
+  "reviewPromptTitle": {
+    "message": "هل تستمتع بـ WA Privacy؟"
+  },
+  "reviewPromptDesc": {
+    "message": "تقييماتك تساعدنا في صيانة هذا الملحق وتطوير أدوات خصوصية جديدة. يستغرق الأمر أقل من دقيقة!"
+  },
+  "reviewNowBtn": {
+    "message": "قيّم الآن"
+  },
+  "reviewLaterBtn": {
+    "message": "قيّم لاحقًا"
+  }
+}

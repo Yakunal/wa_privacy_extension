@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Məxfilik: Çat Kilidi, Bulanıqlaşdırma"
+  },
+  "extDesc": {
+    "message": "WhatsApp Web üçün pulsuz məxfilik aləti. WhatsApp-ı kilidlə, mesajları və medianı bulanıqlaşdır, yazmanı gizlət. Təmiz interfeys."
+  },
+  "popupTitle": {
+    "message": "Məxfilik Ayarları"
+  },
+  "madeWith": {
+    "message": "❤️ ilə Hazırlanıb"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp Tapılmadı"
+  },
+  "waNotFoundDesc": {
+    "message": "Bu genişləndirmədən istifadə etmək və məxfiliyinizi idarə etmək üçün WhatsApp Web-i açın."
+  },
+  "openWaBtn": {
+    "message": "WhatsApp Web-i Aç"
+  },
+  "mainTitle": {
+    "message": "WA Məxfilik"
+  },
+  "lockWaTitle": {
+    "message": "WA-nı Kilidlə (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Fəaliyyətsizlikdən Sonra Kilidlə"
+  },
+  "customTime": {
+    "message": "Xüsusi Vaxt"
+  },
+  "blurIntensityTitle": {
+    "message": "Bulanıqlıq Səviyyəsi"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profil Şəkli Bulanıqlığı"
+  },
+  "profilePicBlurDesc": {
+    "message": "Çatda Profil Şəklini Bulanıqlaşdır**"
+  },
+  "userNameBlurTitle": {
+    "message": "İstifadəçi Adı/Qrup Bulanıqlığı"
+  },
+  "blurLastMsgTitle": {
+    "message": "Son Mesajı Bulanıqlaşdır"
+  },
+  "chatsBlurTitle": {
+    "message": "Çatları Bulanıqlaşdır"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Media Önizləmə Bulanıqlığı"
+  },
+  "blurWholeWaTitle": {
+    "message": "Fəaliyyətsiz Zaman Bütün WA-nı Bulanıqlaşdır"
+  },
+  "idleTimeText": {
+    "message": "Fəaliyyətsizlik Vaxtı (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Mətn Girişi Bulanıqlığı"
+  },
+  "reviewBtn": {
+    "message": "Bizi Qiymətləndir"
+  },
+  "supportBtn": {
+    "message": "İnkişafı Dəstəklə❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Zəhmət olmasa, istədiyiniz fəaliyyətsizlik müddətini (dəqiqə ilə) daxil edin:"
+  },
+  "errorValidNumber": {
+    "message": "Zəhmət olmasa, etibarlı dəqiqə sayı daxil edin."
+  },
+  "lockInactivityBase": {
+    "message": "Fəaliyyətsizlikdən Sonra Kilidlə"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Fəaliyyətsizlik müddətini dəqiqə ilə daxil edin (məsələn, 30s üçün 0.5, 1m üçün 1):"
+  },
+  "idleTimeBase": {
+    "message": "Fəaliyyətsizlik Vaxtı"
+  },
+  "promptSetPass": {
+    "message": "Yeni WhatsApp Kilidi şifrənizi təyin edin:"
+  },
+  "promptConfirmPass": {
+    "message": "Yeni şifrənizi təsdiqləyin:"
+  },
+  "errorPassMismatch": {
+    "message": "Şifrələr uyğun gəlmir! Kilid aktivləşdirilmədi."
+  },
+  "promptDisableLock": {
+    "message": "WhatsApp Kilidini deaktiv etmək üçün şifrənizi daxil edin:"
+  },
+  "errorWrongPass": {
+    "message": "Yanlış şifrə!"
+  },
+  "promptDisableExt": {
+    "message": "Genişləndirməni deaktiv etmək üçün şifrənizi daxil edin:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp Kilidlidir"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Şifrəni Daxil Edin"
+  },
+  "lockScreenBtn": {
+    "message": "Kilidi Aç"
+  },
+  "lockScreenError": {
+    "message": "Yanlış Şifrə!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Məxfiliyi xoşunuza gəlirmi?"
+  },
+  "reviewPromptDesc": {
+    "message": "Reytinqləriniz bu genişləndirməni saxlamağımıza və yeni məxfilik alətləri yaratmağımıza kömək edir. Bir dəqiqədən az vaxt aparır!"
+  },
+  "reviewNowBtn": {
+    "message": "Qiymətləndir"
+  },
+  "reviewLaterBtn": {
+    "message": "Sonra"
+  }
+}

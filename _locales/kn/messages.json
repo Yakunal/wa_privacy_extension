@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "ವಾಟ್ಸಾಪ್ ವೆಬ್ ಗೌಪ್ಯತೆ: ಚಾಟ್ ಲಾಕ್, ಮೆಸೇಜ್ ಮಸುಕು"
+  },
+  "extDesc": {
+    "message": "100% ಉಚಿತ, ಜಾಹೀರಾತು ರಹಿತ ವಾಟ್ಸಾಪ್ ವೆಬ್ ಗೌಪ್ಯತೆ. ಚಾಟ್ ಲಾಕ್, ಸಂದೇಶ ಮಸುಕು, ಹೋವರ್ ಅನ್‌ಬ್ಲರ್, ಟೈಪಿಂಗ್ ಮರೆಮಾಡಿ."
+  },
+  "popupTitle": {
+    "message": "ಗೌಪ್ಯತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "madeWith": {
+    "message": "❤️ ಇಂದ ತಯಾರಿಸಲಾಗಿದೆ"
+  },
+  "waNotFoundTitle": {
+    "message": "ವಾಟ್ಸಾಪ್ ಕಂಡುಬಂದಿಲ್ಲ"
+  },
+  "waNotFoundDesc": {
+    "message": "ಈ ವಿಸ್ತರಣೆಯನ್ನು ಬಳಸಲು ಮತ್ತು ನಿಮ್ಮ ಗೌಪ್ಯತೆಯನ್ನು ನಿಯಂತ್ರಿಸಲು ವಾಟ್ಸಾಪ್ ವೆಬ್ ತೆರೆಯಿರಿ."
+  },
+  "openWaBtn": {
+    "message": "ವಾಟ್ಸಾಪ್ ವೆಬ್ ತೆರೆಯಿರಿ"
+  },
+  "mainTitle": {
+    "message": "WA ಗೌಪ್ಯತೆ"
+  },
+  "lockWaTitle": {
+    "message": "WA ಲಾಕ್ (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "ನಿಷ್ಕ್ರಿಯತೆಯ ನಂತರ ಲಾಕ್"
+  },
+  "customTime": {
+    "message": "ಕಸ್ಟಮ್ ಸಮಯ"
+  },
+  "blurIntensityTitle": {
+    "message": "ಮಸುಕು ತೀವ್ರತೆ"
+  },
+  "profilePicBlurTitle": {
+    "message": "ಪ್ರೊಫೈಲ್ ಚಿತ್ರ ಮಸುಕು"
+  },
+  "profilePicBlurDesc": {
+    "message": "ಚಾಟ್‌ನಲ್ಲಿ ಪ್ರೊಫೈಲ್ ಚಿತ್ರ ಮಸುಕುಗೊಳಿಸಿ**"
+  },
+  "userNameBlurTitle": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರು/ಗುಂಪು ಮಸುಕು"
+  },
+  "blurLastMsgTitle": {
+    "message": "ಕೊನೆಯ ಸಂದೇಶ ಮಸುಕು"
+  },
+  "chatsBlurTitle": {
+    "message": "ಚಾಟ್‌ಗಳು ಮಸುಕು"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "ಮಾಧ್ಯಮ ಪೂರ್ವವೀಕ್ಷಣೆ ಮಸುಕು"
+  },
+  "blurWholeWaTitle": {
+    "message": "ನಿಷ್ಕ್ರಿಯವಾಗಿದ್ದಾಗ ಸಂಪೂರ್ಣ WA ಮಸುಕು"
+  },
+  "idleTimeText": {
+    "message": "ನಿಷ್ಕ್ರಿಯ ಸಮಯ (5ಸೆ)"
+  },
+  "textInputBlurTitle": {
+    "message": "ಪಠ್ಯ ಇನ್‌ಪುಟ್ ಮಸುಕು"
+  },
+  "reviewBtn": {
+    "message": "ನಮ್ಮನ್ನು ವಿಮರ್ಶಿಸಿ"
+  },
+  "supportBtn": {
+    "message": "ಅಭಿವೃದ್ಧಿಗೆ ಬೆಂಬಲ ನೀಡಿ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "ನಿಮ್ಮ ಅಪೇಕ್ಷಿತ ನಿಷ್ಕ್ರಿಯ ಸಮಯವನ್ನು (ನಿಮಿಷಗಳಲ್ಲಿ) ನಮೂದಿಸಿ:"
+  },
+  "errorValidNumber": {
+    "message": "ದಯವಿಟ್ಟು ನಿಮಿಷಗಳ ಮಾನ್ಯ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ."
+  },
+  "lockInactivityBase": {
+    "message": "ನಿಷ್ಕ್ರಿಯತೆಯ ನಂತರ ಲಾಕ್"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "ನಿಷ್ಕ್ರಿಯ ಸಮಯವನ್ನು ನಿಮಿಷಗಳಲ್ಲಿ ನಮೂದಿಸಿ (ಉದಾ: 30ಸೆ ಗೆ 0.5, 1ನಿ ಗೆ 1):"
+  },
+  "idleTimeBase": {
+    "message": "ನಿಷ್ಕ್ರಿಯ ಸಮಯ"
+  },
+  "promptSetPass": {
+    "message": "ನಿಮ್ಮ ಹೊಸ ವಾಟ್ಸಾಪ್ ಲಾಕ್ ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದಿಸಿ:"
+  },
+  "promptConfirmPass": {
+    "message": "ನಿಮ್ಮ ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ:"
+  },
+  "errorPassMismatch": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ! ಲಾಕ್ ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ."
+  },
+  "promptDisableLock": {
+    "message": "ವಾಟ್ಸಾಪ್ ಲಾಕ್ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲು ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ:"
+  },
+  "errorWrongPass": {
+    "message": "ತಪ್ಪಾದ ಪಾಸ್‌ವರ್ಡ್!"
+  },
+  "promptDisableExt": {
+    "message": "ವಿಸ್ತರಣೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲು ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ:"
+  },
+  "lockScreenTitle": {
+    "message": "ವಾಟ್ಸಾಪ್ ಲಾಕ್ ಆಗಿದೆ"
+  },
+  "lockScreenPlaceholder": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ"
+  },
+  "lockScreenBtn": {
+    "message": "ಅನ್‌ಲಾಕ್"
+  },
+  "lockScreenError": {
+    "message": "ತಪ್ಪಾದ ಪಾಸ್‌ವರ್ಡ್!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA ಗೌಪ್ಯತೆ ಇಷ್ಟವಾಯಿತೇ?"
+  },
+  "reviewPromptDesc": {
+    "message": "ನಿಮ್ಮ ರೇಟಿಂಗ್‌ಗಳು ಈ ವಿಸ್ತರಣೆಯನ್ನು ನಿರ್ವಹಿಸಲು ಮತ್ತು ಹೊಸ ಗೌಪ್ಯತೆ ಸಾಧನಗಳನ್ನು ನಿರ್ಮಿಸಲು ನಮಗೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ. ಇದು ಒಂದು ನಿಮಿಷಕ್ಕಿಂತ ಕಡಿಮೆ ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ!"
+  },
+  "reviewNowBtn": {
+    "message": "ಈಗ ವಿಮರ್ಶಿಸಿ"
+  },
+  "reviewLaterBtn": {
+    "message": "ನಂತರ ವಿಮರ್ಶಿಸಿ"
+  }
+}

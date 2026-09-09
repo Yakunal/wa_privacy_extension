@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium WA Privacy</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="panel">
+        <div class="top-bar">
+            <span class="made-with" data-i18n="madeWith">Made With ❤️</span>
+            <span class="version">version:1.4.0</span>
+        </div>
+
+        <!-- --- REVIEWS PROMPT SCREEN --- -->
+        <div id="review-ui" style="display: none; flex-direction: column; align-items: center; justify-content: center; flex: 1; text-align: center; padding: 20px; background: #2E2D2D;">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="1.5" style="margin-bottom: 16px;">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <h2 data-i18n="reviewPromptTitle" style="color: #25D366; font-size: 16px; margin-bottom: 8px; font-weight: 600;">Enjoying WA Privacy?</h2>
+            <p data-i18n="reviewPromptDesc" style="color: rgba(255,255,255,0.7); font-size: 11px; margin-bottom: 20px; line-height: 1.4; padding: 0 10px;">Your ratings help us maintain this extension and build new privacy tools. It takes less than a minute!</p>
+            <div style="display: flex; flex-direction: column; gap: 8px; width: 100%; padding: 0 20px;">
+                <button id="review-now-btn" data-i18n="reviewNowBtn" style="padding: 10px; background: #25D366; color: #111b21; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; font-size: 11px; transition: 0.2s;">Review Now</button>
+                <button id="review-later-btn" data-i18n="reviewLaterBtn" style="padding: 10px; background: rgba(255,255,255,0.05); color: #ffffff; border: 1px solid rgba(255,255,255,0.2); border-radius: 4px; cursor: pointer; font-size: 11px; transition: 0.2s;">Review Later</button>
+            </div>
+        </div>
+
+        <!-- --- WHATSAPP NOT OPEN SCREEN --- -->
+        <div id="not-open-ui" style="display: none; flex-direction: column; align-items: center; justify-content: center; flex: 1; text-align: center; padding: 24px;">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="1.5" style="margin-bottom: 20px;">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <h2 data-i18n="waNotFoundTitle" style="color: #25D366; font-size: 18px; margin-bottom: 8px;">WhatsApp Not Found</h2>
+            <p data-i18n="waNotFoundDesc" style="color: rgba(255,255,255,0.7); font-size: 12px; margin-bottom: 24px; line-height: 1.4;">Open WhatsApp Web to use this extension and control your privacy.</p>
+            <button id="open-wa-btn" data-i18n="openWaBtn" style="padding: 12px 24px; background: #25D366; color: #111b21; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; transition: 0.2s; font-size: 12px;">Open WhatsApp Web</button>
+        </div>
+
+        <!-- --- STANDARD CONTROL SETTINGS PANEL --- -->
+        <div id="normal-ui" style="display: flex; flex-direction: column; flex: 1; overflow: hidden;">
+            <div class="header">
+                <h1 class="title" data-i18n="mainTitle">WA Privacy</h1>
+                <div class="power-button-container">
+                    <button class="power-button" id="powerButton" aria-label="Toggle Extension">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18.36 6.64a9 9 0 1 1-12.73 0M12 2v10"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="power-icon-section">
+                <svg id="powerIconSection" class="power-icon-large" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18.36 6.64a9 9 0 1 1-12.73 0M12 2v10"/>
+                </svg>
+            </div>
+
+            <div class="panel-content">
+                
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="setting-title" data-i18n="lockWaTitle">Lock Wa (Ctrl+Shift+L)</span>
+                        <div class="sub-feature-row" style="position: relative;">
+                            <span class="setting-description" id="inactivityText" data-i18n="lockInactivity">Lock After Inactivity</span>
+                            
+                            <svg id="inactivityArrow" class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+
+                           <div id="inactivityMenu" class="dropdown-menu">
+                                <div class="dropdown-item" data-time="0.5">30 sec</div>
+                                <div class="dropdown-item" data-time="1">1 min</div>
+                                <div class="dropdown-item" data-time="10">10 mins</div>
+                                <div class="dropdown-item" data-time="30">30 mins</div>
+                                <div class="dropdown-item" data-time="60">60 mins</div>
+                                <div class="dropdown-item" data-i18n="customTime" data-time="custom">Custom Time</div>
+                            </div>
+
+                            <label class="mini-checkbox">
+                                <input type="checkbox" id="lockInactivityFeature">
+                                <span class="mini-checkmark"></span>
+                            </label>
+                        </div>
+                    </div>
+                    <label class="wa-checkbox-container">
+                        <input type="checkbox" id="lockWaToggle">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="setting-title" data-i18n="blurIntensityTitle">Blur Intensity</span>
+                    </div>
+                    <input type="range" id="blurIntensity" class="slider" min="0" max="10" value="5">
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="setting-title" data-i18n="profilePicBlurTitle">Profile Picture Blur</span>
+                        <div class="sub-feature-row">
+                            <span class="setting-description" data-i18n="profilePicBlurDesc">Blur Profile Picture In Chat**</span>
+                            <label class="mini-checkbox">
+                                <input type="checkbox" id="intenseBlurFeature">
+                                <span class="mini-checkmark"></span>
+                            </label>
+                        </div>
+                    </div>
+                    <label class="wa-checkbox-container">
+                        <input type="checkbox" id="profilePictureBlur">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+               <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="setting-title" data-i18n="userNameBlurTitle">User Name/Group Blur</span>
+                    </div>
+                    <label class="wa-checkbox-container">
+                        <input type="checkbox" id="intenseProfileBlur">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="setting-title" data-i18n="blurLastMsgTitle">Blur Last Message</span>
+                    </div>
+                    <label class="wa-checkbox-container">
+                        <input type="checkbox" id="blurLastMessage">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="setting-title" data-i18n="chatsBlurTitle">Chats Blur</span>
+                    </div>
+                    <label class="wa-checkbox-container">
+                        <input type="checkbox" id="userNameBlur">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="setting-title" data-i18n="mediaPreviewBlurTitle">Media Preview Blur</span>
+                    </div>
+                    <label class="wa-checkbox-container">
+                        <input type="checkbox" id="chatsBlur">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="setting-title" data-i18n="blurWholeWaTitle">Blur Whole Wa On Idle</span>
+                        <div class="sub-feature-row" style="position: relative;">
+                            <span class="setting-description" id="idleBlurText" data-i18n="idleTimeText">Idle Time (5s)</span>
+                            
+                            <svg id="idleBlurArrow" class="dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+
+                           <div id="idleBlurMenu" class="dropdown-menu">
+                                <div class="dropdown-item" data-time="3">3s</div>
+                                <div class="dropdown-item" data-time="5">5s</div>
+                                <div class="dropdown-item" data-time="10">10s</div>
+                                <div class="dropdown-item" data-time="30">30s</div>
+                                <div class="dropdown-item" data-time="60">1m</div>
+                                <div class="dropdown-item" data-i18n="customTime" data-time="custom">Custom Time</div>
+                            </div>
+                        </div>
+                    </div>
+                    <label class="wa-checkbox-container">
+                        <input type="checkbox" id="mediaPreviewBlur">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div class="setting-label">
+                        <span class="setting-title" data-i18n="textInputBlurTitle">Text Input Blur</span>
+                    </div>
+                    <label class="wa-checkbox-container">
+                        <input type="checkbox" id="blurOnIdle">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+            </div>
+
+            <div class="panel-footer">
+                <button class="footer-button" id="reviewButton" data-i18n="reviewBtn">Review Us</button>
+                <button class="footer-button" id="coffeeButton" data-i18n="supportBtn">Support Development❤️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

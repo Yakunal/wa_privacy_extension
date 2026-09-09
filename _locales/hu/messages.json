@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Adatvédelem: Zárolás, Üzenet Elmosás"
+  },
+  "extDesc": {
+    "message": "Ingyenes WhatsApp Web adatvédelem. Zárold a WhatsAppot, homályosítsd az üzeneteket és médiát, lebegtetve felfedheted. Tiszta felület, reklámmentes."
+  },
+  "popupTitle": {
+    "message": "Adatvédelmi Beállítások"
+  },
+  "madeWith": {
+    "message": "Készült ❤️-vel"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp nem található"
+  },
+  "waNotFoundDesc": {
+    "message": "Nyisd meg a WhatsApp Web-et az bővítmény használatához és adatvédelmed szabályozásához."
+  },
+  "openWaBtn": {
+    "message": "WhatsApp Web megnyitása"
+  },
+  "mainTitle": {
+    "message": "WA Adatvédelem"
+  },
+  "lockWaTitle": {
+    "message": "WA zárolása (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Zárolás inaktivitás után"
+  },
+  "customTime": {
+    "message": "Egyéni idő"
+  },
+  "blurIntensityTitle": {
+    "message": "Elmosás Intenzitás"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profilkép elmosása"
+  },
+  "profilePicBlurDesc": {
+    "message": "Profilkép elmosása a csevegésben**"
+  },
+  "userNameBlurTitle": {
+    "message": "Felhasználónév/Csoport elmosása"
+  },
+  "blurLastMsgTitle": {
+    "message": "Utolsó üzenet elmosása"
+  },
+  "chatsBlurTitle": {
+    "message": "Csevegések elmosása"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Média előnézet elmosása"
+  },
+  "blurWholeWaTitle": {
+    "message": "Teljes WA elmosása tétlenség esetén"
+  },
+  "idleTimeText": {
+    "message": "Tétlenségi idő (5 mp)"
+  },
+  "textInputBlurTitle": {
+    "message": "Szövegbevitel elmosása"
+  },
+  "reviewBtn": {
+    "message": "Értékelj minket"
+  },
+  "supportBtn": {
+    "message": "Támogasd a fejlesztést❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Kérjük, add meg a kívánt tétlenségi időt (percben):"
+  },
+  "errorValidNumber": {
+    "message": "Kérjük, érvényes percet adj meg."
+  },
+  "lockInactivityBase": {
+    "message": "Zárolás inaktivitás után"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Add meg a tétlenségi időt percben (pl. 0.5 30 mp-hez, 1 1 perchez):"
+  },
+  "idleTimeBase": {
+    "message": "Tétlenségi idő"
+  },
+  "promptSetPass": {
+    "message": "Állítsd be az új WhatsApp zárolási jelszavad:"
+  },
+  "promptConfirmPass": {
+    "message": "Erősítsd meg az új jelszavad:"
+  },
+  "errorPassMismatch": {
+    "message": "A jelszavak nem egyeznek! A zárolás nem engedélyezett."
+  },
+  "promptDisableLock": {
+    "message": "Add meg a jelszavad a WhatsApp zárolás kikapcsolásához:"
+  },
+  "errorWrongPass": {
+    "message": "Helytelen jelszó!"
+  },
+  "promptDisableExt": {
+    "message": "Add meg a jelszavad a bővítmény kikapcsolásához:"
+  },
+  "lockScreenTitle": {
+    "message": "A WhatsApp zárolva van"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Jelszó megadása"
+  },
+  "lockScreenBtn": {
+    "message": "Feloldás"
+  },
+  "lockScreenError": {
+    "message": "Helytelen jelszó!"
+  },
+  "reviewPromptTitle": {
+    "message": "Tetszik a WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Értékeléseid segítenek fenntartani ezt a kiegészítőt és új adatvédelmi eszközöket fejleszteni. Kevesebb mint egy percet vesz igénybe!"
+  },
+  "reviewNowBtn": {
+    "message": "Értékelés"
+  },
+  "reviewLaterBtn": {
+    "message": "Később"
+  }
+}

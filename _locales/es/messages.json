@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Privacidad WhatsApp Web: Bloquear Chat, Difuminar Mensajes"
+  },
+  "extDesc": {
+    "message": "Herramienta de privacidad para WhatsApp Web. Bloquea WhatsApp, difumina mensajes y medios, revela al pasar el ratón. ¡Gratis y sin anuncios!"
+  },
+  "popupTitle": {
+    "message": "Ajustes de Privacidad"
+  },
+  "madeWith": {
+    "message": "Hecho con ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp no encontrado"
+  },
+  "waNotFoundDesc": {
+    "message": "Abre WhatsApp Web para usar esta extensión y controlar tu privacidad."
+  },
+  "openWaBtn": {
+    "message": "Abrir WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Privacidad WA"
+  },
+  "lockWaTitle": {
+    "message": "Bloquear WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Bloquear por Inactividad"
+  },
+  "customTime": {
+    "message": "Tiempo Personalizado"
+  },
+  "blurIntensityTitle": {
+    "message": "Intensidad Desenfoque"
+  },
+  "profilePicBlurTitle": {
+    "message": "Desenfoque Foto de Perfil"
+  },
+  "profilePicBlurDesc": {
+    "message": "Desenfoque de Foto de Perfil en Chat**"
+  },
+  "userNameBlurTitle": {
+    "message": "Desenfoque Nombre Usuario/Grupo"
+  },
+  "blurLastMsgTitle": {
+    "message": "Desenfoque Último Mensaje"
+  },
+  "chatsBlurTitle": {
+    "message": "Desenfoque de Chats"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Desenfoque Vista Previa Medios"
+  },
+  "blurWholeWaTitle": {
+    "message": "Desenfoque WA Completo en Inactividad"
+  },
+  "idleTimeText": {
+    "message": "Tiempo de Inactividad (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Desenfoque Entrada de Texto"
+  },
+  "reviewBtn": {
+    "message": "Califícanos"
+  },
+  "supportBtn": {
+    "message": "Apoyar el Desarrollo❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Introduce el tiempo de inactividad deseado (en minutos):"
+  },
+  "errorValidNumber": {
+    "message": "Introduce un número de minutos válido."
+  },
+  "lockInactivityBase": {
+    "message": "Bloquear por Inactividad"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Introduce el tiempo de inactividad en minutos (ej. 0.5 para 30s, 1 para 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Tiempo de Inactividad"
+  },
+  "promptSetPass": {
+    "message": "Establece tu nueva contraseña para Bloqueo de WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Confirma tu nueva contraseña:"
+  },
+  "errorPassMismatch": {
+    "message": "¡Las contraseñas no coinciden! Bloqueo no activado."
+  },
+  "promptDisableLock": {
+    "message": "Introduce tu contraseña para desactivar el Bloqueo de WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "¡Contraseña incorrecta!"
+  },
+  "promptDisableExt": {
+    "message": "Introduce tu contraseña para desactivar la extensión:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp Bloqueado"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Introduce Contraseña"
+  },
+  "lockScreenBtn": {
+    "message": "Desbloquear"
+  },
+  "lockScreenError": {
+    "message": "¡Contraseña Incorrecta!"
+  },
+  "reviewPromptTitle": {
+    "message": "¿Te gusta WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Tus valoraciones nos ayudan a mantener esta extensión y crear nuevas herramientas de privacidad. ¡Solo toma un minuto!"
+  },
+  "reviewNowBtn": {
+    "message": "Calificar"
+  },
+  "reviewLaterBtn": {
+    "message": "Más tarde"
+  }
+}

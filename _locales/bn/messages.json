@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "হোয়াটসঅ্যাপ ওয়েব গোপনীয়তা: চ্যাট লক, মেসেজ ঝাপসা"
+  },
+  "extDesc": {
+    "message": "১০০% ফ্রি, বিজ্ঞাপনমুক্ত হোয়াটসঅ্যাপ ওয়েব গোপনীয়তা টুল। হোয়াটসঅ্যাপ লক, মেসেজ ও মিডিয়া ঝাপসা, টাইপিং লুকান।"
+  },
+  "popupTitle": {
+    "message": "গোপনীয়তা সেটিংস"
+  },
+  "madeWith": {
+    "message": "❤️ দিয়ে তৈরি"
+  },
+  "waNotFoundTitle": {
+    "message": "হোয়াটসঅ্যাপ পাওয়া যায়নি"
+  },
+  "waNotFoundDesc": {
+    "message": "এই এক্সটেনশন ব্যবহার করতে এবং আপনার গোপনীয়তা নিয়ন্ত্রণ করতে হোয়াটসঅ্যাপ ওয়েব খুলুন।"
+  },
+  "openWaBtn": {
+    "message": "হোয়াটসঅ্যাপ ওয়েব খুলুন"
+  },
+  "mainTitle": {
+    "message": "WA গোপনীয়তা"
+  },
+  "lockWaTitle": {
+    "message": "WA লক করুন (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "নিষ্ক্রিয়তার পর লক"
+  },
+  "customTime": {
+    "message": "কাস্টম সময়"
+  },
+  "blurIntensityTitle": {
+    "message": "ঝাপসা তীব্রতা"
+  },
+  "profilePicBlurTitle": {
+    "message": "প্রোফাইল ছবি ঝাপসা"
+  },
+  "profilePicBlurDesc": {
+    "message": "চ্যাটে প্রোফাইল ছবি ঝাপসা করুন**"
+  },
+  "userNameBlurTitle": {
+    "message": "ব্যবহারকারীর নাম/গ্রুপ ঝাপসা"
+  },
+  "blurLastMsgTitle": {
+    "message": "শেষ মেসেজ ঝাপসা"
+  },
+  "chatsBlurTitle": {
+    "message": "চ্যাট ঝাপসা"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "মিডিয়া প্রিভিউ ঝাপসা"
+  },
+  "blurWholeWaTitle": {
+    "message": "নিষ্ক্রিয় থাকলে পুরো WA ঝাপসা"
+  },
+  "idleTimeText": {
+    "message": "নিষ্ক্রিয় সময় (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "টেক্সট ইনপুট ঝাপসা"
+  },
+  "reviewBtn": {
+    "message": "আমাদের রেটিং দিন"
+  },
+  "supportBtn": {
+    "message": "উন্নয়নে সহায়তা করুন❤️"
+  },
+  "promptCustomIdle": {
+    "message": "আপনার পছন্দসই নিষ্ক্রিয় সময় (মিনিটে) লিখুন:"
+  },
+  "errorValidNumber": {
+    "message": "অনুগ্রহ করে মিনিটের একটি বৈধ সংখ্যা লিখুন।"
+  },
+  "lockInactivityBase": {
+    "message": "নিষ্ক্রিয়তার পর লক"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "নিষ্ক্রিয় সময় মিনিটে লিখুন (যেমন, ৩০ সেকেন্ডের জন্য ০.৫, ১ মিনিটের জন্য ১):"
+  },
+  "idleTimeBase": {
+    "message": "নিষ্ক্রিয় সময়"
+  },
+  "promptSetPass": {
+    "message": "আপনার নতুন হোয়াটসঅ্যাপ লক পাসওয়ার্ড সেট করুন:"
+  },
+  "promptConfirmPass": {
+    "message": "আপনার নতুন পাসওয়ার্ড নিশ্চিত করুন:"
+  },
+  "errorPassMismatch": {
+    "message": "পাসওয়ার্ড মেলেনি! লক সক্রিয় করা হয়নি।"
+  },
+  "promptDisableLock": {
+    "message": "হোয়াটসঅ্যাপ লক নিষ্ক্রিয় করতে আপনার পাসওয়ার্ড লিখুন:"
+  },
+  "errorWrongPass": {
+    "message": "ভুল পাসওয়ার্ড!"
+  },
+  "promptDisableExt": {
+    "message": "এক্সটেনশন নিষ্ক্রিয় করতে আপনার পাসওয়ার্ড লিখুন:"
+  },
+  "lockScreenTitle": {
+    "message": "হোয়াটসঅ্যাপ লক করা হয়েছে"
+  },
+  "lockScreenPlaceholder": {
+    "message": "পাসওয়ার্ড লিখুন"
+  },
+  "lockScreenBtn": {
+    "message": "আনলক করুন"
+  },
+  "lockScreenError": {
+    "message": "ভুল পাসওয়ার্ড!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy উপভোগ করছেন?"
+  },
+  "reviewPromptDesc": {
+    "message": "আপনার রেটিং আমাদের এই এক্সটেনশনটি উন্নত করতে এবং নতুন গোপনীয়তা টুল তৈরি করতে সাহায্য করে। এক মিনিটেরও কম সময় লাগবে!"
+  },
+  "reviewNowBtn": {
+    "message": "এখন রেটিং দিন"
+  },
+  "reviewLaterBtn": {
+    "message": "পরে রেটিং দিন"
+  }
+}

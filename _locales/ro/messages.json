@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Confidențialitate WA Web: Blocare Chat, Estompare"
+  },
+  "extDesc": {
+    "message": "Instrument GRATUIT pentru confidențialitate WhatsApp Web. Blochează, estompează mesaje/media, ascunde tastarea. Fără reclame!"
+  },
+  "popupTitle": {
+    "message": "Setări de Confidențialitate"
+  },
+  "madeWith": {
+    "message": "Realizat cu ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp nu a fost găsit"
+  },
+  "waNotFoundDesc": {
+    "message": "Deschide WhatsApp Web pentru a folosi extensia și a-ți controla confidențialitatea."
+  },
+  "openWaBtn": {
+    "message": "Deschide WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Confidențialitate WA"
+  },
+  "lockWaTitle": {
+    "message": "Blocare WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Blocare la Inactivitate"
+  },
+  "customTime": {
+    "message": "Timp Personalizat"
+  },
+  "blurIntensityTitle": {
+    "message": "Intensitate Estompare"
+  },
+  "profilePicBlurTitle": {
+    "message": "Estompare Poză Profil"
+  },
+  "profilePicBlurDesc": {
+    "message": "Estompează poza de profil în chat**"
+  },
+  "userNameBlurTitle": {
+    "message": "Estompare Nume Utilizator/Grup"
+  },
+  "blurLastMsgTitle": {
+    "message": "Estompare Ultimul Mesaj"
+  },
+  "chatsBlurTitle": {
+    "message": "Estompare Conversații"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Estompare Previzualizare Media"
+  },
+  "blurWholeWaTitle": {
+    "message": "Estompare WA Complet la Inactivitate"
+  },
+  "idleTimeText": {
+    "message": "Timp de Inactivitate (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Estompare Câmp Text"
+  },
+  "reviewBtn": {
+    "message": "Scrie-ne o Recenzie"
+  },
+  "supportBtn": {
+    "message": "Susține Dezvoltarea ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Introduceți timpul de inactivitate dorit (în minute):"
+  },
+  "errorValidNumber": {
+    "message": "Introduceți un număr valid de minute."
+  },
+  "lockInactivityBase": {
+    "message": "Blocare la Inactivitate"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Introduceți timpul de inactivitate în minute (ex: 0.5 pentru 30s, 1 pentru 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Timp de Inactivitate"
+  },
+  "promptSetPass": {
+    "message": "Setează noua parolă pentru Blocare WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Confirmă noua parolă:"
+  },
+  "errorPassMismatch": {
+    "message": "Parolele nu se potrivesc! Blocarea nu a fost activată."
+  },
+  "promptDisableLock": {
+    "message": "Introduceți parola pentru a dezactiva Blocarea WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Parolă incorectă!"
+  },
+  "promptDisableExt": {
+    "message": "Introduceți parola pentru a dezactiva extensia:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp este Blocat"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Introduceți Parola"
+  },
+  "lockScreenBtn": {
+    "message": "Deblocare"
+  },
+  "lockScreenError": {
+    "message": "Parolă Incorectă!"
+  },
+  "reviewPromptTitle": {
+    "message": "Îți place WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Evaluările tale ne ajută să menținem această extensie și să creăm noi instrumente de confidențialitate. Durează mai puțin de un minut!"
+  },
+  "reviewNowBtn": {
+    "message": "Evaluează"
+  },
+  "reviewLaterBtn": {
+    "message": "Mai târziu"
+  }
+}

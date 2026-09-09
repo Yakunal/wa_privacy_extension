@@ -1,0 +1,13 @@
+﻿# Development / AI tooling
+.gemini/
+.github/
+*.crx
+*.zip
+
+# Operating System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Chrome metadata (from unpacked CRX)
+_metadata/

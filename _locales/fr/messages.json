@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Confidentialité WhatsApp Web: Verrou, Flou Messages & Médias"
+  },
+  "extDesc": {
+    "message": "Outil gratuit et sans pub pour la confidentialité WhatsApp Web. Verrouillez WhatsApp, floutez messages/médias, défloutez au survol, masquez la saisie."
+  },
+  "popupTitle": {
+    "message": "Paramètres de confidentialité"
+  },
+  "madeWith": {
+    "message": "Fait avec ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp introuvable"
+  },
+  "waNotFoundDesc": {
+    "message": "Ouvrez WhatsApp Web pour utiliser cette extension et gérer votre confidentialité."
+  },
+  "openWaBtn": {
+    "message": "Ouvrir WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Confidentialité WA"
+  },
+  "lockWaTitle": {
+    "message": "Verrouiller WA (Ctrl+Maj+L)"
+  },
+  "lockInactivity": {
+    "message": "Verrouiller après inactivité"
+  },
+  "customTime": {
+    "message": "Temps personnalisé"
+  },
+  "blurIntensityTitle": {
+    "message": "Intensité du flou"
+  },
+  "profilePicBlurTitle": {
+    "message": "Flouter photo de profil"
+  },
+  "profilePicBlurDesc": {
+    "message": "Flouter la photo de profil dans le chat**"
+  },
+  "userNameBlurTitle": {
+    "message": "Flouter nom utilisateur/groupe"
+  },
+  "blurLastMsgTitle": {
+    "message": "Flouter dernier message"
+  },
+  "chatsBlurTitle": {
+    "message": "Flouter les discussions"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Flouter aperçu média"
+  },
+  "blurWholeWaTitle": {
+    "message": "Flouter tout WA si inactif"
+  },
+  "idleTimeText": {
+    "message": "Temps d'inactivité (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Flouter saisie de texte"
+  },
+  "reviewBtn": {
+    "message": "Évaluez-nous"
+  },
+  "supportBtn": {
+    "message": "Soutenir le développement ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Veuillez entrer le temps d'inactivité souhaité (en minutes) :"
+  },
+  "errorValidNumber": {
+    "message": "Veuillez entrer un nombre de minutes valide."
+  },
+  "lockInactivityBase": {
+    "message": "Verrouiller après inactivité"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Entrez le temps d'inactivité en minutes (ex: 0.5 pour 30s, 1 pour 1m) :"
+  },
+  "idleTimeBase": {
+    "message": "Temps d'inactivité"
+  },
+  "promptSetPass": {
+    "message": "Définissez votre nouveau mot de passe de verrouillage WhatsApp :"
+  },
+  "promptConfirmPass": {
+    "message": "Confirmez votre nouveau mot de passe :"
+  },
+  "errorPassMismatch": {
+    "message": "Les mots de passe ne correspondent pas ! Verrouillage non activé."
+  },
+  "promptDisableLock": {
+    "message": "Entrez votre mot de passe pour désactiver le verrouillage WhatsApp :"
+  },
+  "errorWrongPass": {
+    "message": "Mot de passe incorrect !"
+  },
+  "promptDisableExt": {
+    "message": "Entrez votre mot de passe pour désactiver l'extension :"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp est verrouillé"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Entrez le mot de passe"
+  },
+  "lockScreenBtn": {
+    "message": "Déverrouiller"
+  },
+  "lockScreenError": {
+    "message": "Mot de passe incorrect !"
+  },
+  "reviewPromptTitle": {
+    "message": "Vous aimez WA Privacy ?"
+  },
+  "reviewPromptDesc": {
+    "message": "Vos évaluations nous aident à maintenir cette extension et à développer de nouveaux outils de confidentialité. Cela prend moins d'une minute !"
+  },
+  "reviewNowBtn": {
+    "message": "Noter"
+  },
+  "reviewLaterBtn": {
+    "message": "Plus tard"
+  }
+}

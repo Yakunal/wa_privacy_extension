@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web: Chats sperren & Medien blurren"
+  },
+  "extDesc": {
+    "message": "Kostenloses WhatsApp Web Datenschutz-Tool. WhatsApp sperren, Nachrichten & Medien blurren. Hovern zum Aufdecken. Tippen verbergen."
+  },
+  "popupTitle": {
+    "message": "Datenschutz-Einstellungen"
+  },
+  "madeWith": {
+    "message": "Mit ❤️ gemacht"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp nicht gefunden"
+  },
+  "waNotFoundDesc": {
+    "message": "Öffne WhatsApp Web, um diese Erweiterung zu nutzen und deine Privatsphäre zu schützen."
+  },
+  "openWaBtn": {
+    "message": "WhatsApp Web öffnen"
+  },
+  "mainTitle": {
+    "message": "WA Datenschutz"
+  },
+  "lockWaTitle": {
+    "message": "WA sperren (Strg+Umschalt+L)"
+  },
+  "lockInactivity": {
+    "message": "Sperren nach Inaktivität"
+  },
+  "customTime": {
+    "message": "Benutzerdefinierte Zeit"
+  },
+  "blurIntensityTitle": {
+    "message": "Unschärfe-Intensität"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profilbild unscharf"
+  },
+  "profilePicBlurDesc": {
+    "message": "Profilbild im Chat unscharf machen**"
+  },
+  "userNameBlurTitle": {
+    "message": "Benutzer-/Gruppennamen unscharf"
+  },
+  "blurLastMsgTitle": {
+    "message": "Letzte Nachricht unscharf"
+  },
+  "chatsBlurTitle": {
+    "message": "Chats unscharf"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Medienvorschau unscharf"
+  },
+  "blurWholeWaTitle": {
+    "message": "Ganzes WA bei Inaktivität unscharf"
+  },
+  "idleTimeText": {
+    "message": "Inaktivitätszeit (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Texteingabe unscharf"
+  },
+  "reviewBtn": {
+    "message": "Bewerten Sie uns"
+  },
+  "supportBtn": {
+    "message": "Entwicklung unterstützen ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Bitte geben Sie die gewünschte Inaktivitätszeit (in Minuten) ein:"
+  },
+  "errorValidNumber": {
+    "message": "Bitte geben Sie eine gültige Minutenzahl ein."
+  },
+  "lockInactivityBase": {
+    "message": "Sperren nach Inaktivität"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Inaktivitätszeit in Minuten eingeben (z.B. 0,5 für 30s, 1 für 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Inaktivitätszeit"
+  },
+  "promptSetPass": {
+    "message": "Legen Sie Ihr neues WhatsApp-Sperrpasswort fest:"
+  },
+  "promptConfirmPass": {
+    "message": "Bestätigen Sie Ihr neues Passwort:"
+  },
+  "errorPassMismatch": {
+    "message": "Passwörter stimmen nicht überein! Sperre nicht aktiviert."
+  },
+  "promptDisableLock": {
+    "message": "Geben Sie Ihr Passwort ein, um die WhatsApp-Sperre zu deaktivieren:"
+  },
+  "errorWrongPass": {
+    "message": "Falsches Passwort!"
+  },
+  "promptDisableExt": {
+    "message": "Geben Sie Ihr Passwort ein, um die Erweiterung zu deaktivieren:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp ist gesperrt"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Passwort eingeben"
+  },
+  "lockScreenBtn": {
+    "message": "Entsperren"
+  },
+  "lockScreenError": {
+    "message": "Falsches Passwort!"
+  },
+  "reviewPromptTitle": {
+    "message": "Gefällt Ihnen WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Ihre Bewertung hilft uns, diese Erweiterung zu pflegen und neue Datenschutz-Tools zu entwickeln. Es dauert weniger als eine Minute!"
+  },
+  "reviewNowBtn": {
+    "message": "Bewerten"
+  },
+  "reviewLaterBtn": {
+    "message": "Später"
+  }
+}

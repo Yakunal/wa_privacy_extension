@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Защита: Заключване, Скриване на чат"
+  },
+  "extDesc": {
+    "message": "Безплатно, без реклами. Защита за WhatsApp Web: заключване, замъгляване на чатове и медия, скриване на писане. Разкриване при посочване."
+  },
+  "popupTitle": {
+    "message": "Настройки за поверителност"
+  },
+  "madeWith": {
+    "message": "Създадено с ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp не е намерен"
+  },
+  "waNotFoundDesc": {
+    "message": "Отворете WhatsApp Web, за да използвате разширението и да контролирате поверителността си."
+  },
+  "openWaBtn": {
+    "message": "Отвори WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Поверителност"
+  },
+  "lockWaTitle": {
+    "message": "Заключи WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Заключване при неактивност"
+  },
+  "customTime": {
+    "message": "Персонализирано време"
+  },
+  "blurIntensityTitle": {
+    "message": "Интензитет на замъгляване"
+  },
+  "profilePicBlurTitle": {
+    "message": "Замъгляване на профилна снимка"
+  },
+  "profilePicBlurDesc": {
+    "message": "Замъгляване на профилна снимка в чата"
+  },
+  "userNameBlurTitle": {
+    "message": "Замъгляване на име/група"
+  },
+  "blurLastMsgTitle": {
+    "message": "Замъгляване на последно съобщение"
+  },
+  "chatsBlurTitle": {
+    "message": "Замъгляване на чатове"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Замъгляване на медиен преглед"
+  },
+  "blurWholeWaTitle": {
+    "message": "Замъгляване на целия WA при неактивност"
+  },
+  "idleTimeText": {
+    "message": "Време на неактивност (5с)"
+  },
+  "textInputBlurTitle": {
+    "message": "Замъгляване на текстово поле"
+  },
+  "reviewBtn": {
+    "message": "Оцени ни"
+  },
+  "supportBtn": {
+    "message": "Подкрепи разработката ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Моля, въведете желаното време на неактивност (в минути):"
+  },
+  "errorValidNumber": {
+    "message": "Моля, въведете валиден брой минути."
+  },
+  "lockInactivityBase": {
+    "message": "Заключване при неактивност"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Въведете време на неактивност в минути (напр. 0.5 за 30с, 1 за 1м):"
+  },
+  "idleTimeBase": {
+    "message": "Време на неактивност"
+  },
+  "promptSetPass": {
+    "message": "Задайте нова парола за заключване на WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Потвърдете новата си парола:"
+  },
+  "errorPassMismatch": {
+    "message": "Паролите не съвпадат! Заключването не е активирано."
+  },
+  "promptDisableLock": {
+    "message": "Въведете паролата си, за да деактивирате заключването на WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Грешна парола!"
+  },
+  "promptDisableExt": {
+    "message": "Въведете паролата си, за да деактивирате разширението:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp е заключен"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Въведете парола"
+  },
+  "lockScreenBtn": {
+    "message": "Отключи"
+  },
+  "lockScreenError": {
+    "message": "Грешна парола!"
+  },
+  "reviewPromptTitle": {
+    "message": "Харесвате ли WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Вашите оценки ни помагат да поддържаме това разширение и да създаваме нови инструменти за поверителност. Отнема по-малко от минута!"
+  },
+  "reviewNowBtn": {
+    "message": "Оцени сега"
+  },
+  "reviewLaterBtn": {
+    "message": "По-късно"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Maxfiylik: Chat Qulfi, Xabarlarni Xiralashtirish"
+  },
+  "extDesc": {
+    "message": "100% bepul, reklamasiz WhatsApp Web maxfiylik vositasi. WhatsAppni qulflash, xabarlarni xiralashtirish, ustiga olib borish bilan aniqlash va yozishni yashirish."
+  },
+  "popupTitle": {
+    "message": "Maxfiylik Sozlamalari"
+  },
+  "madeWith": {
+    "message": "❤️ bilan yaratilgan"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp topilmadi"
+  },
+  "waNotFoundDesc": {
+    "message": "Ushbu kengaytmadan foydalanish va maxfiyligingizni boshqarish uchun WhatsApp Webni oching."
+  },
+  "openWaBtn": {
+    "message": "WhatsApp Webni ochish"
+  },
+  "mainTitle": {
+    "message": "WA Maxfiylik"
+  },
+  "lockWaTitle": {
+    "message": "WAni qulflash (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Faolsizlikdan so'ng qulflash"
+  },
+  "customTime": {
+    "message": "Maxsus vaqt"
+  },
+  "blurIntensityTitle": {
+    "message": "Xiralashtirish darajasi"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profil rasmini xiralashtirish"
+  },
+  "profilePicBlurDesc": {
+    "message": "Chatdagi profil rasmini xiralashtirish"
+  },
+  "userNameBlurTitle": {
+    "message": "Foydalanuvchi nomi/Guruhni xiralashtirish"
+  },
+  "blurLastMsgTitle": {
+    "message": "Oxirgi xabarni xiralashtirish"
+  },
+  "chatsBlurTitle": {
+    "message": "Chatlarni xiralashtirish"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Media oldindan ko'rishni xiralashtirish"
+  },
+  "blurWholeWaTitle": {
+    "message": "Bo'sh turganida butun WAni xiralashtirish"
+  },
+  "idleTimeText": {
+    "message": "Bo'sh vaqt (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Matn kiritishni xiralashtirish"
+  },
+  "reviewBtn": {
+    "message": "Bizni baholang"
+  },
+  "supportBtn": {
+    "message": "Rivojlanishni qo'llab-quvvatlang ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Iltimos, kerakli bo'sh vaqtni kiriting (daqiqalarda):"
+  },
+  "errorValidNumber": {
+    "message": "Iltimos, daqiqalarning to'g'ri sonini kiriting."
+  },
+  "lockInactivityBase": {
+    "message": "Faolsizlikdan so'ng qulflash"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Bo'sh vaqtni daqiqalarda kiriting (masalan, 0.5 - 30s, 1 - 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Bo'sh vaqt"
+  },
+  "promptSetPass": {
+    "message": "Yangi WhatsApp Qulf parolingizni o'rnating:"
+  },
+  "promptConfirmPass": {
+    "message": "Yangi parolingizni tasdiqlang:"
+  },
+  "errorPassMismatch": {
+    "message": "Parollar mos kelmadi! Qulf yoqilmadi."
+  },
+  "promptDisableLock": {
+    "message": "WhatsApp Qulfini o'chirish uchun parolingizni kiriting:"
+  },
+  "errorWrongPass": {
+    "message": "Noto'g'ri parol!"
+  },
+  "promptDisableExt": {
+    "message": "Kengaytmani o'chirish uchun parolingizni kiriting:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp qulflangan"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Parolni kiriting"
+  },
+  "lockScreenBtn": {
+    "message": "Qulfni ochish"
+  },
+  "lockScreenError": {
+    "message": "Noto'g'ri parol!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy yoqdimi?"
+  },
+  "reviewPromptDesc": {
+    "message": "Sizning baholaringiz ushbu kengaytmani qo'llab-quvvatlash va yangi maxfiylik vositalarini yaratishimizga yordam beradi. Bir daqiqadan kamroq vaqt oladi!"
+  },
+  "reviewNowBtn": {
+    "message": "Baholash"
+  },
+  "reviewLaterBtn": {
+    "message": "Keyinroq"
+  }
+}

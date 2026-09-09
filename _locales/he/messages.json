@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "הרחבת פרטיות לוואטסאפ ווב: נעילה, טשטוש והסתרת צ'אטים"
+  },
+  "extDesc": {
+    "message": "כלי חינמי לוואטסאפ ווב: הגן על פרטיותך! נעל וואטסאפ, טשטש הודעות ומדיה, הסתר הקלדה. פשוט ויעיל."
+  },
+  "popupTitle": {
+    "message": "הגדרות פרטיות"
+  },
+  "madeWith": {
+    "message": "נוצר באהבה ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "וואטסאפ לא נמצא"
+  },
+  "waNotFoundDesc": {
+    "message": "פתח את וואטסאפ ווב כדי להשתמש בהרחבה זו ולשלוט בפרטיותך."
+  },
+  "openWaBtn": {
+    "message": "פתח וואטסאפ ווב"
+  },
+  "mainTitle": {
+    "message": "פרטיות WA"
+  },
+  "lockWaTitle": {
+    "message": "נעל WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "נעל לאחר חוסר פעילות"
+  },
+  "customTime": {
+    "message": "זמן מותאם אישית"
+  },
+  "blurIntensityTitle": {
+    "message": "עוצמת טשטוש"
+  },
+  "profilePicBlurTitle": {
+    "message": "טשטוש תמונת פרופיל"
+  },
+  "profilePicBlurDesc": {
+    "message": "טשטש תמונת פרופיל בצ'אט**"
+  },
+  "userNameBlurTitle": {
+    "message": "טשטוש שם משתמש/קבוצה"
+  },
+  "blurLastMsgTitle": {
+    "message": "טשטוש הודעה אחרונה"
+  },
+  "chatsBlurTitle": {
+    "message": "טשטוש צ'אטים"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "טשטוש תצוגה מקדימה של מדיה"
+  },
+  "blurWholeWaTitle": {
+    "message": "טשטוש כל WA בחוסר פעילות"
+  },
+  "idleTimeText": {
+    "message": "זמן חוסר פעילות (5 שניות)"
+  },
+  "textInputBlurTitle": {
+    "message": "טשטוש תיבת קלט טקסט"
+  },
+  "reviewBtn": {
+    "message": "דרג אותנו"
+  },
+  "supportBtn": {
+    "message": "תמוך בפיתוח❤️"
+  },
+  "promptCustomIdle": {
+    "message": "הזן את זמן חוסר הפעילות הרצוי (בדקות):"
+  },
+  "errorValidNumber": {
+    "message": "הזן מספר דקות חוקי."
+  },
+  "lockInactivityBase": {
+    "message": "נעל לאחר חוסר פעילות"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "הזן זמן חוסר פעילות בדקות (לדוגמה: 0.5 ל-30 שנ', 1 לדקה):"
+  },
+  "idleTimeBase": {
+    "message": "זמן חוסר פעילות"
+  },
+  "promptSetPass": {
+    "message": "הגדר סיסמה חדשה לנעילת וואטסאפ:"
+  },
+  "promptConfirmPass": {
+    "message": "אשר את הסיסמה החדשה שלך:"
+  },
+  "errorPassMismatch": {
+    "message": "הסיסמאות אינן תואמות! הנעילה לא הופעלה."
+  },
+  "promptDisableLock": {
+    "message": "הזן את הסיסמה שלך כדי לבטל את נעילת וואטסאפ:"
+  },
+  "errorWrongPass": {
+    "message": "סיסמה שגויה!"
+  },
+  "promptDisableExt": {
+    "message": "הזן את הסיסמה שלך כדי לבטל את ההרחבה:"
+  },
+  "lockScreenTitle": {
+    "message": "וואטסאפ נעול"
+  },
+  "lockScreenPlaceholder": {
+    "message": "הזן סיסמה"
+  },
+  "lockScreenBtn": {
+    "message": "בטל נעילה"
+  },
+  "lockScreenError": {
+    "message": "סיסמה שגויה!"
+  },
+  "reviewPromptTitle": {
+    "message": "נהנים מ-WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "הדירוג שלכם עוזר לנו לתחזק את התוסף ולפתח כלי פרטיות חדשים. זה לוקח פחות מדקה!"
+  },
+  "reviewNowBtn": {
+    "message": "דרג עכשיו"
+  },
+  "reviewLaterBtn": {
+    "message": "דרג מאוחר יותר"
+  }
+}

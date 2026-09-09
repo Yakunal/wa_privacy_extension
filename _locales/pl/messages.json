@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "Prywatność WhatsApp Web: Blokada, Rozmycie"
+  },
+  "extDesc": {
+    "message": "Darmowe narzędzie prywatności dla WhatsApp Web. Blokuj czaty, rozmywaj wiadomości i media, ukrywaj pisanie. Chroń swoją prywatność!"
+  },
+  "popupTitle": {
+    "message": "Ustawienia Prywatności"
+  },
+  "madeWith": {
+    "message": "Stworzono z ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp nie znaleziono"
+  },
+  "waNotFoundDesc": {
+    "message": "Otwórz WhatsApp Web, aby używać tego rozszerzenia i kontrolować swoją prywatność."
+  },
+  "openWaBtn": {
+    "message": "Otwórz WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "Prywatność WA"
+  },
+  "lockWaTitle": {
+    "message": "Blokada WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Blokuj po bezczynności"
+  },
+  "customTime": {
+    "message": "Własny czas"
+  },
+  "blurIntensityTitle": {
+    "message": "Intensywność rozmycia"
+  },
+  "profilePicBlurTitle": {
+    "message": "Rozmycie zdjęcia profilowego"
+  },
+  "profilePicBlurDesc": {
+    "message": "Rozmyj zdjęcie profilowe w czacie**"
+  },
+  "userNameBlurTitle": {
+    "message": "Rozmycie nazwy użytkownika/grupy"
+  },
+  "blurLastMsgTitle": {
+    "message": "Rozmyj ostatnią wiadomość"
+  },
+  "chatsBlurTitle": {
+    "message": "Rozmycie czatów"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Rozmycie podglądu mediów"
+  },
+  "blurWholeWaTitle": {
+    "message": "Rozmyj cały WA podczas bezczynności"
+  },
+  "idleTimeText": {
+    "message": "Czas bezczynności (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Rozmycie pola tekstowego"
+  },
+  "reviewBtn": {
+    "message": "Oceń nas"
+  },
+  "supportBtn": {
+    "message": "Wesprzyj rozwój ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Podaj żądany czas bezczynności (w minutach):"
+  },
+  "errorValidNumber": {
+    "message": "Wprowadź prawidłową liczbę minut."
+  },
+  "lockInactivityBase": {
+    "message": "Blokuj po bezczynności"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Podaj czas bezczynności w minutach (np. 0.5 dla 30s, 1 dla 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Czas bezczynności"
+  },
+  "promptSetPass": {
+    "message": "Ustaw nowe hasło do blokady WhatsApp:"
+  },
+  "promptConfirmPass": {
+    "message": "Potwierdź nowe hasło:"
+  },
+  "errorPassMismatch": {
+    "message": "Hasła nie pasują! Blokada nie została włączona."
+  },
+  "promptDisableLock": {
+    "message": "Wprowadź hasło, aby wyłączyć blokadę WhatsApp:"
+  },
+  "errorWrongPass": {
+    "message": "Nieprawidłowe hasło!"
+  },
+  "promptDisableExt": {
+    "message": "Wprowadź hasło, aby wyłączyć rozszerzenie:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp jest zablokowany"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Wprowadź hasło"
+  },
+  "lockScreenBtn": {
+    "message": "Odblokuj"
+  },
+  "lockScreenError": {
+    "message": "Nieprawidłowe hasło!"
+  },
+  "reviewPromptTitle": {
+    "message": "Podoba Ci się WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Twoje oceny pomagają nam rozwijać to rozszerzenie i tworzyć nowe narzędzia prywatności. Zajmie to mniej niż minutę!"
+  },
+  "reviewNowBtn": {
+    "message": "Oceń teraz"
+  },
+  "reviewLaterBtn": {
+    "message": "Oceń później"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "واٹس ایپ ویب پرائیویسی: چیٹ لاک، بلر میسجز"
+  },
+  "extDesc": {
+    "message": "واٹس ایپ ویب کے لیے 100% مفت پرائیویسی ٹول۔ واٹس ایپ لاک کریں، پیغامات اور میڈیا بلر کریں، ٹائپنگ چھپائیں۔"
+  },
+  "popupTitle": {
+    "message": "رازداری کی ترتیبات"
+  },
+  "madeWith": {
+    "message": "محبت سے بنایا گیا ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "واٹس ایپ نہیں ملا"
+  },
+  "waNotFoundDesc": {
+    "message": "اس ایکسٹینشن کو استعمال کرنے اور اپنی رازداری کو کنٹرول کرنے کے لیے واٹس ایپ ویب کھولیں۔"
+  },
+  "openWaBtn": {
+    "message": "واٹس ایپ ویب کھولیں"
+  },
+  "mainTitle": {
+    "message": "WA پرائیویسی"
+  },
+  "lockWaTitle": {
+    "message": "WA لاک کریں (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "غیرفعالیت کے بعد لاک کریں"
+  },
+  "customTime": {
+    "message": "اپنی مرضی کا وقت"
+  },
+  "blurIntensityTitle": {
+    "message": "بلر کی شدت"
+  },
+  "profilePicBlurTitle": {
+    "message": "پروفائل تصویر بلر"
+  },
+  "profilePicBlurDesc": {
+    "message": "چیٹ میں پروفائل تصویر بلر کریں**"
+  },
+  "userNameBlurTitle": {
+    "message": "صارف نام/گروپ بلر"
+  },
+  "blurLastMsgTitle": {
+    "message": "آخری پیغام بلر کریں"
+  },
+  "chatsBlurTitle": {
+    "message": "چیٹس بلر"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "میڈیا پریویو بلر"
+  },
+  "blurWholeWaTitle": {
+    "message": "غیرفعالیت پر پورا WA بلر کریں"
+  },
+  "idleTimeText": {
+    "message": "غیرفعالیت کا وقت (5س)"
+  },
+  "textInputBlurTitle": {
+    "message": "ٹیکسٹ ان پٹ بلر"
+  },
+  "reviewBtn": {
+    "message": "ہمیں ریویو دیں"
+  },
+  "supportBtn": {
+    "message": "ڈویلپمنٹ کو سپورٹ کریں ❤️"
+  },
+  "promptCustomIdle": {
+    "message": "براہ کرم اپنا مطلوبہ غیرفعالیت کا وقت (منٹ میں) درج کریں:"
+  },
+  "errorValidNumber": {
+    "message": "براہ کرم منٹ کی درست تعداد درج کریں۔"
+  },
+  "lockInactivityBase": {
+    "message": "غیرفعالیت کے بعد لاک کریں"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "غیرفعالیت کا وقت منٹ میں درج کریں (مثلاً 30س کے لیے 0.5، 1م کے لیے 1):"
+  },
+  "idleTimeBase": {
+    "message": "غیرفعالیت کا وقت"
+  },
+  "promptSetPass": {
+    "message": "اپنا نیا واٹس ایپ لاک پاس ورڈ سیٹ کریں:"
+  },
+  "promptConfirmPass": {
+    "message": "اپنے نئے پاس ورڈ کی تصدیق کریں:"
+  },
+  "errorPassMismatch": {
+    "message": "پاس ورڈز مطابقت نہیں رکھتے! لاک فعال نہیں ہوا۔"
+  },
+  "promptDisableLock": {
+    "message": "واٹس ایپ لاک کو غیر فعال کرنے کے لیے اپنا پاس ورڈ درج کریں:"
+  },
+  "errorWrongPass": {
+    "message": "غلط پاس ورڈ!"
+  },
+  "promptDisableExt": {
+    "message": "ایکسٹینشن کو غیر فعال کرنے کے لیے اپنا پاس ورڈ درج کریں:"
+  },
+  "lockScreenTitle": {
+    "message": "واٹس ایپ لاک ہے"
+  },
+  "lockScreenPlaceholder": {
+    "message": "پاس ورڈ درج کریں"
+  },
+  "lockScreenBtn": {
+    "message": "ان لاک کریں"
+  },
+  "lockScreenError": {
+    "message": "غلط پاس ورڈ!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA پرائیویسی پسند آئی؟"
+  },
+  "reviewPromptDesc": {
+    "message": "آپ کی ریٹنگز ہمیں اس ایکسٹینشن کو برقرار رکھنے اور نئے پرائیویسی ٹولز بنانے میں مدد کرتی ہیں۔ اس میں ایک منٹ سے بھی کم وقت لگے گا!"
+  },
+  "reviewNowBtn": {
+    "message": "ریویو کریں"
+  },
+  "reviewLaterBtn": {
+    "message": "بعد میں"
+  }
+}

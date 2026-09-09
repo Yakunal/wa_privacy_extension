@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "වට්ස්ඇප් වෙබ් පෞද්ගලිකත්වය: චැට් අගුළු, පණිවිඩ බොඳ"
+  },
+  "extDesc": {
+    "message": "100% නොමිලේ, දැන්වීම් නැති වට්ස්ඇප් වෙබ් පෞද්ගලිකත්ව මෙවලම. වට්ස්ඇප් අගුළු දමන්න, පණිවිඩ සහ මාධ්‍ය බොඳ කරන්න, ටයිප් කිරීම සඟවන්න."
+  },
+  "popupTitle": {
+    "message": "පෞද්ගලිකත්ව සැකසුම්"
+  },
+  "madeWith": {
+    "message": "❤️ සමඟින් නිර්මාණය කරන ලදී"
+  },
+  "waNotFoundTitle": {
+    "message": "වට්ස්ඇප් හමු නොවීය"
+  },
+  "waNotFoundDesc": {
+    "message": "මෙම දිගුව භාවිතා කිරීමට සහ ඔබේ පෞද්ගලිකත්වය පාලනය කිරීමට වට්ස්ඇප් වෙබ් විවෘත කරන්න."
+  },
+  "openWaBtn": {
+    "message": "වට්ස්ඇප් වෙබ් විවෘත කරන්න"
+  },
+  "mainTitle": {
+    "message": "WA පෞද්ගලිකත්වය"
+  },
+  "lockWaTitle": {
+    "message": "WA අගුළු දමන්න (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "අක්‍රියතාවයෙන් පසු අගුළු දමන්න"
+  },
+  "customTime": {
+    "message": "අභිරුචි වේලාව"
+  },
+  "blurIntensityTitle": {
+    "message": "බොඳවීමේ තීව්‍රතාව"
+  },
+  "profilePicBlurTitle": {
+    "message": "පැතිකඩ පින්තූරය බොඳ කිරීම"
+  },
+  "profilePicBlurDesc": {
+    "message": "චැට් එකේ පැතිකඩ පින්තූරය බොඳ කරන්න**"
+  },
+  "userNameBlurTitle": {
+    "message": "පරිශීලක නාමය/කණ්ඩායම බොඳ කිරීම"
+  },
+  "blurLastMsgTitle": {
+    "message": "අවසන් පණිවිඩය බොඳ කරන්න"
+  },
+  "chatsBlurTitle": {
+    "message": "චැට් බොඳ කිරීම"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "මාධ්‍ය පෙරදසුන බොඳ කිරීම"
+  },
+  "blurWholeWaTitle": {
+    "message": "අක්‍රියව සිටින විට සම්පූර්ණ WA බොඳ කරන්න"
+  },
+  "idleTimeText": {
+    "message": "අක්‍රිය කාලය (තත්පර 5)"
+  },
+  "textInputBlurTitle": {
+    "message": "පෙළ ආදානය බොඳ කිරීම"
+  },
+  "reviewBtn": {
+    "message": "අපව සමාලෝචනය කරන්න"
+  },
+  "supportBtn": {
+    "message": "සංවර්ධනයට සහය වන්න❤️"
+  },
+  "promptCustomIdle": {
+    "message": "කරුණාකර ඔබට අවශ්‍ය අක්‍රිය කාලය (මිනිත්තු වලින්) ඇතුළත් කරන්න:"
+  },
+  "errorValidNumber": {
+    "message": "කරුණාකර වලංගු මිනිත්තු ගණනක් ඇතුළත් කරන්න."
+  },
+  "lockInactivityBase": {
+    "message": "අක්‍රියතාවයෙන් පසු අගුළු දමන්න"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "අක්‍රිය කාලය මිනිත්තු වලින් ඇතුළත් කරන්න (උදා: තත්පර 30 සඳහා 0.5, මිනිත්තු 1 සඳහා 1):"
+  },
+  "idleTimeBase": {
+    "message": "අක්‍රිය කාලය"
+  },
+  "promptSetPass": {
+    "message": "ඔබේ නව වට්ස්ඇප් අගුළු මුරපදය සකසන්න:"
+  },
+  "promptConfirmPass": {
+    "message": "ඔබේ නව මුරපදය තහවුරු කරන්න:"
+  },
+  "errorPassMismatch": {
+    "message": "මුරපද නොගැලපේ! අගුළු දැමීම සක්‍රිය නොකළේය."
+  },
+  "promptDisableLock": {
+    "message": "වට්ස්ඇප් අගුළු දැමීම අක්‍රිය කිරීමට ඔබේ මුරපදය ඇතුළත් කරන්න:"
+  },
+  "errorWrongPass": {
+    "message": "වැරදි මුරපදය!"
+  },
+  "promptDisableExt": {
+    "message": "දිගුව අක්‍රිය කිරීමට ඔබේ මුරපදය ඇතුළත් කරන්න:"
+  },
+  "lockScreenTitle": {
+    "message": "වට්ස්ඇප් අගුළු දමා ඇත"
+  },
+  "lockScreenPlaceholder": {
+    "message": "මුරපදය ඇතුළත් කරන්න"
+  },
+  "lockScreenBtn": {
+    "message": "අගුළු හරින්න"
+  },
+  "lockScreenError": {
+    "message": "වැරදි මුරපදය!"
+  },
+  "reviewPromptTitle": {
+    "message": "WA Privacy භුක්ති විඳිනවාද?"
+  },
+  "reviewPromptDesc": {
+    "message": "ඔබගේ ශ්‍රේණිගත කිරීම් මෙම දිගුව පවත්වා ගැනීමටත්, නව පෞද්ගලිකත්ව මෙවලම් තැනීමටත් අපට උපකාරී වේ. එයට විනාඩියකටත් අඩු කාලයක් ගතවේ!"
+  },
+  "reviewNowBtn": {
+    "message": "දැන් සමාලෝචනය කරන්න"
+  },
+  "reviewLaterBtn": {
+    "message": "පසුව සමාලෝචනය කරන්න"
+  }
+}

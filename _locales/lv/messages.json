@@ -1,0 +1,128 @@
+{
+  "extName": {
+    "message": "WhatsApp Web Privātums: Bloķēt Čatu, Izpludināt Ziņas"
+  },
+  "extDesc": {
+    "message": "100% Bezmaksas, bez reklāmām WhatsApp Web privātuma rīks. Bloķējiet WhatsApp, izpludiniet ziņas un medijus, paslēpiet rakstīšanu."
+  },
+  "popupTitle": {
+    "message": "Privātuma iestatījumi"
+  },
+  "madeWith": {
+    "message": "Radīts ar ❤️"
+  },
+  "waNotFoundTitle": {
+    "message": "WhatsApp nav atrasts"
+  },
+  "waNotFoundDesc": {
+    "message": "Atveriet WhatsApp Web, lai izmantotu šo paplašinājumu un kontrolētu savu privātumu."
+  },
+  "openWaBtn": {
+    "message": "Atvērt WhatsApp Web"
+  },
+  "mainTitle": {
+    "message": "WA Privātums"
+  },
+  "lockWaTitle": {
+    "message": "Bloķēt WA (Ctrl+Shift+L)"
+  },
+  "lockInactivity": {
+    "message": "Bloķēt pēc neaktivitātes"
+  },
+  "customTime": {
+    "message": "Pielāgots laiks"
+  },
+  "blurIntensityTitle": {
+    "message": "Izpludināšanas intensitāte"
+  },
+  "profilePicBlurTitle": {
+    "message": "Profilbildes izpludināšana"
+  },
+  "profilePicBlurDesc": {
+    "message": "Izpludināt profilbildi čatā**"
+  },
+  "userNameBlurTitle": {
+    "message": "Lietotājvārda/grupas izpludināšana"
+  },
+  "blurLastMsgTitle": {
+    "message": "Izpludināt pēdējo ziņu"
+  },
+  "chatsBlurTitle": {
+    "message": "Čatu izpludināšana"
+  },
+  "mediaPreviewBlurTitle": {
+    "message": "Mediju priekšskatījuma izpludināšana"
+  },
+  "blurWholeWaTitle": {
+    "message": "Izpludināt visu WA dīkstāvē"
+  },
+  "idleTimeText": {
+    "message": "Dīkstāves laiks (5s)"
+  },
+  "textInputBlurTitle": {
+    "message": "Teksta ievades izpludināšana"
+  },
+  "reviewBtn": {
+    "message": "Novērtējiet mūs"
+  },
+  "supportBtn": {
+    "message": "Atbalstīt izstrādi❤️"
+  },
+  "promptCustomIdle": {
+    "message": "Lūdzu, ievadiet vēlamo dīkstāves laiku (minūtēs):"
+  },
+  "errorValidNumber": {
+    "message": "Lūdzu, ievadiet derīgu minūšu skaitu."
+  },
+  "lockInactivityBase": {
+    "message": "Bloķēt pēc neaktivitātes"
+  },
+  "promptCustomIdleSeconds": {
+    "message": "Ievadiet dīkstāves laiku minūtēs (piem., 0.5 – 30s, 1 – 1m):"
+  },
+  "idleTimeBase": {
+    "message": "Dīkstāves laiks"
+  },
+  "promptSetPass": {
+    "message": "Iestatiet savu jauno WhatsApp bloķēšanas paroli:"
+  },
+  "promptConfirmPass": {
+    "message": "Apstipriniet savu jauno paroli:"
+  },
+  "errorPassMismatch": {
+    "message": "Paroles nesakrīt! Bloķēšana nav iespējota."
+  },
+  "promptDisableLock": {
+    "message": "Ievadiet savu paroli, lai atspējotu WhatsApp bloķēšanu:"
+  },
+  "errorWrongPass": {
+    "message": "Nepareiza parole!"
+  },
+  "promptDisableExt": {
+    "message": "Ievadiet savu paroli, lai atspējotu paplašinājumu:"
+  },
+  "lockScreenTitle": {
+    "message": "WhatsApp ir bloķēts"
+  },
+  "lockScreenPlaceholder": {
+    "message": "Ievadiet paroli"
+  },
+  "lockScreenBtn": {
+    "message": "Atbloķēt"
+  },
+  "lockScreenError": {
+    "message": "Nepareiza parole!"
+  },
+  "reviewPromptTitle": {
+    "message": "Patīk WA Privacy?"
+  },
+  "reviewPromptDesc": {
+    "message": "Jūsu vērtējumi palīdz mums uzturēt šo paplašinājumu un veidot jaunus privātuma rīkus. Tas aizņem mazāk par minūti!"
+  },
+  "reviewNowBtn": {
+    "message": "Novērtēt"
+  },
+  "reviewLaterBtn": {
+    "message": "Atlikt"
+  }
+}
