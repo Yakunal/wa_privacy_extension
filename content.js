@@ -57,18 +57,517 @@ function injectBlurStyles() {
     if (!el) {
         el = document.createElement('style');
         el.id = 'wa-privacy-styles';
-        (document.head || document.documentElement).appendChild(el);
+        const target = document.head || document.documentElement;
+        if (target) target.appendChild(el);
     }
+    if (!isExtensionEnabled) {
+        el.textContent = '';
+        return;
+    }
+
     const ratio = blurIntensityValue / 10;
     const n = (MAX_NORMAL_BLUR  * ratio).toFixed(1);
     const i = (MAX_INTENSE_BLUR * ratio).toFixed(1);
-    el.textContent = `
-        [data-wap-blur="n"]               { filter: blur(${n}px) !important; transition: filter 0.15s ease !important; }
-        [data-wap-blur="i"]               { filter: blur(${i}px) !important; transition: filter 0.15s ease !important; }
-        [data-wap-blur="row"]             { filter: blur(${n}px) !important; transition: filter 0.15s ease !important; }
-        [data-wap-blur][data-wap-hov]     { filter: blur(0px)    !important; }
+
+    let css = `
+        /* Base attribute-based blur rules */
+        [data-wap-blur="n"]:not([data-wap-hov]):not(:hover)   { filter: blur(${n}px) !important; }
+        [data-wap-blur="i"]:not([data-wap-hov]):not(:hover)   { filter: blur(${i}px) !important; }
+        [data-wap-blur="row"]:not([data-wap-hov]):not(:hover) { filter: blur(${n}px) !important; }
+        [data-wap-blur][data-wap-hov],
+        [data-wap-blur]:hover             { filter: blur(0px)    !important; transition: filter 0.1s ease !important; }
         body[data-wap-whole-blur="true"] #app { filter: blur(${i}px) !important; transition: filter 0.3s ease !important; }
     `;
+
+    // 1. Profile Picture Blur (Chat list, Sidebar header, Active Chat Header, Drawers, Status, Dialogs)
+    if (isDPBlurEnabled || isIntenseBlurEnabled) {
+        const dpBlurPx = isIntenseBlurEnabled ? i : n;
+
+        // If DP Blur is enabled, blur profile pictures in chat list, headers, drawers, dialogs
+        if (isDPBlurEnabled) {
+            css += `
+            /* Profile Pictures: PPS CDN, Meta CDNs, Chat list, Drawers, Status, Dialogs */
+            img[src*="pps.whatsapp.net"]:not([data-wap-hov]),
+            img[src*="whatsapp.net"]:not([data-wap-hov]),
+            img[src*="fbcdn.net"]:not([data-wap-hov]),
+            img[src^="blob:"]:not([data-wap-hov]),
+            image[href*="whatsapp.net"]:not([data-wap-hov]),
+            image[href*="fbcdn.net"]:not([data-wap-hov]),
+            image[href^="blob:"]:not([data-wap-hov]),
+            image[*|href*="whatsapp.net"]:not([data-wap-hov]),
+            image[*|href*="fbcdn.net"]:not([data-wap-hov]),
+            image[*|href^="blob:"]:not([data-wap-hov]),
+            image[xlink\\:href*="whatsapp.net"]:not([data-wap-hov]),
+            image[xlink\\:href*="fbcdn.net"]:not([data-wap-hov]),
+            image[xlink\\:href^="blob:"]:not([data-wap-hov]),
+
+            /* Chat list avatars (#pane-side): image elements in standard, status ring, and disappearing message avatars */
+            #pane-side [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            #pane-side [data-testid*="avatar"] img:not([data-wap-hov]),
+            #pane-side [data-testid*="avatar"] image:not([data-wap-hov]),
+            #pane-side [data-testid*="status"] img:not([data-wap-hov]),
+            #pane-side [data-testid*="status"] image:not([data-wap-hov]),
+            #pane-side [data-testid="status-v3-avatar"] img:not([data-wap-hov]),
+            #pane-side [data-testid="status-v3-avatar"] image:not([data-wap-hov]),
+            #pane-side button[aria-label*="status" i] img:not([data-wap-hov]),
+            #pane-side button[aria-label*="status" i] image:not([data-wap-hov]),
+            #pane-side div[role="button"][aria-label*="status" i] img:not([data-wap-hov]),
+            #pane-side div[role="button"][aria-label*="status" i] image:not([data-wap-hov]),
+            #pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            #pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            #pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            #pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            #pane-side div[role="gridcell"]:first-child img:not([data-wap-hov]):not([class*="emoji"]):not([data-plain-text]),
+            #pane-side div[role="gridcell"]:first-child image:not([data-wap-hov]),
+            #pane-side [role="row"] > div > div:first-child img:not([data-wap-hov]):not([class*="emoji"]):not([data-plain-text]),
+            #pane-side [role="row"] > div > div:first-child image:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] canvas:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] div[style*="background-image"]:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] span[data-icon*="default"]:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] span[data-icon="community"]:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] span[data-icon="newsletter"]:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] span[data-icon="avatar"]:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] span[data-icon="avatar-ph"]:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] span[data-icon="bot"]:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] [data-testid="default-user"]:not([data-wap-hov]),
+            #pane-side [data-testid="cell-frame-icon"] [data-testid="default-group"]:not([data-wap-hov]),
+            header [role="button"] img:not([data-wap-hov]),
+            header [role="button"] image:not([data-wap-hov]),
+            header [role="button"] span[data-icon]:not([data-wap-hov]),
+            header [data-testid="chat-avatar"] img:not([data-wap-hov]),
+            header [data-testid="chat-avatar"] image:not([data-wap-hov]),
+            header [data-testid*="avatar"] img:not([data-wap-hov]),
+            header [data-testid*="avatar"] image:not([data-wap-hov]),
+            header img[src*="whatsapp.net"]:not([data-wap-hov]),
+            header img[src*="fbcdn.net"]:not([data-wap-hov]),
+            header img[src^="blob:"]:not([data-wap-hov]),
+            div[data-testid="status-item"] [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            div[data-testid="status-item"] [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            div[data-testid="channel-item"] img:not([data-wap-hov]),
+            div[data-testid="channel-item"] image:not([data-wap-hov]),
+            div[data-testid="community-item"] img:not([data-wap-hov]),
+            div[data-testid="community-item"] image:not([data-wap-hov]),
+            [data-testid*="drawer"] [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            [data-testid*="drawer"] [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            [data-testid*="drawer"] [data-testid="cell-frame-icon"] canvas:not([data-wap-hov]),
+            [data-testid*="drawer"] span[data-icon*="default"]:not([data-wap-hov]),
+            [data-testid*="drawer"] span[data-icon="avatar"]:not([data-wap-hov]),
+            [data-testid*="drawer"] img:not([data-wap-hov]):not([data-testid*="media-"] img):not([data-testid*="gallery"] img),
+            [data-testid*="drawer"] image:not([data-wap-hov]),
+            [data-testid="chat-info-drawer"] img:not([data-wap-hov]):not([data-testid*="media-"] img),
+            [data-testid="chat-info-drawer"] image:not([data-wap-hov]),
+            [data-testid="chat-info-drawer"] canvas:not([data-wap-hov]),
+            [data-testid="chat-info-drawer"] span[data-icon*="default"]:not([data-wap-hov]),
+            [data-testid="drawer-left"] img:not([data-wap-hov]),
+            [data-testid="drawer-left"] image:not([data-wap-hov]),
+            [data-testid="drawer-right"] img:not([data-wap-hov]):not([data-testid*="media-"] img),
+            [data-testid="drawer-right"] image:not([data-wap-hov]),
+            [data-testid="drawer-right"] canvas:not([data-wap-hov]),
+            [data-testid="drawer-right"] span[data-icon*="default"]:not([data-wap-hov]),
+            [data-testid="contact-info"] img:not([data-wap-hov]),
+            [data-testid="contact-info"] image:not([data-wap-hov]),
+            [data-testid="group-info-drawer"] img:not([data-wap-hov]):not([data-testid*="media-"] img),
+            [data-testid="group-info-drawer"] image:not([data-wap-hov]),
+            div[role="region"] [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            div[role="region"] [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            div[role="dialog"] [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            div[role="dialog"] [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            div[role="dialog"] [data-testid*="avatar"] img:not([data-wap-hov]),
+            div[role="dialog"] [data-testid*="avatar"] image:not([data-wap-hov]),
+            div[role="dialog"] img[src*="pps.whatsapp.net"]:not([data-wap-hov]),
+            div[role="dialog"] img[src*="whatsapp.net"]:not([data-wap-hov]),
+            div[role="dialog"] img[src*="fbcdn.net"]:not([data-wap-hov]),
+            div[role="dialog"] img[src^="blob:"]:not([data-wap-hov]),
+            div[role="dialog"] image:not([data-wap-hov]),
+            div[data-testid="popover"] [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            div[data-testid="popover"] [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            div[data-testid="popover"] img:not([data-wap-hov]),
+            div[data-testid="popover"] image:not([data-wap-hov]),
+            div[data-testid="visual-preview-modal"] img:not([data-wap-hov]),
+            div[data-testid="visual-preview-modal"] image:not([data-wap-hov]) {
+                filter: blur(${n}px) !important;
+            }
+
+            /* Profile Pictures Hover Reveal: ONLY when hovering directly on the avatar / icon container */
+            [data-wap-dp][data-wap-hov],
+            [data-wap-dp]:hover,
+            #pane-side [data-wap-dp][data-wap-hov],
+            #pane-side [data-wap-dp]:hover,
+            #pane-side img[data-wap-hov],
+            #pane-side image[data-wap-hov],
+            #pane-side [data-testid="cell-frame-icon"] image[data-wap-hov],
+            #pane-side [data-testid="cell-frame-icon"] img[data-wap-hov],
+            #pane-side [data-testid="cell-frame-icon"][data-wap-hov] img,
+            #pane-side [data-testid="cell-frame-icon"][data-wap-hov] image,
+            #pane-side [data-testid="cell-frame-icon"] [data-wap-hov],
+            #pane-side button[aria-label*="status" i] image[data-wap-hov],
+            #pane-side button[aria-label*="status" i] img[data-wap-hov],
+            #pane-side button[aria-label*="status" i][data-wap-hov] image,
+            #pane-side button[aria-label*="status" i][data-wap-hov] img,
+            #pane-side button[aria-label*="status" i]:hover image,
+            #pane-side button[aria-label*="status" i]:hover img,
+            #pane-side div[role="button"][aria-label*="status" i] image[data-wap-hov],
+            #pane-side div[role="button"][aria-label*="status" i] img[data-wap-hov],
+            #pane-side div[role="button"][aria-label*="status" i][data-wap-hov] image,
+            #pane-side div[role="button"][aria-label*="status" i][data-wap-hov] img,
+            #pane-side div[role="button"][aria-label*="status" i]:hover image,
+            #pane-side div[role="button"][aria-label*="status" i]:hover img,
+            #pane-side [role="row"] > div > div:first-child image[data-wap-hov],
+            #pane-side [role="row"] > div > div:first-child img[data-wap-hov],
+            #pane-side [role="row"] > div > div:first-child[data-wap-hov] image,
+            #pane-side [role="row"] > div > div:first-child[data-wap-hov] img,
+            #pane-side [role="row"] > div > div:first-child:hover image,
+            #pane-side [role="row"] > div > div:first-child:hover img,
+            #pane-side [role="row"] [data-testid="cell-frame-icon"] image[data-wap-hov],
+            #pane-side [role="row"] [data-testid="cell-frame-icon"] img[data-wap-hov],
+            #pane-side [role="row"] [data-testid="cell-frame-icon"][data-wap-hov] image,
+            #pane-side [role="row"] [data-testid="cell-frame-icon"][data-wap-hov] img,
+            #pane-side [role="row"] [data-testid="cell-frame-icon"]:hover image,
+            #pane-side [role="row"] [data-testid="cell-frame-icon"]:hover img,
+            #pane-side [role="row"] button[aria-label*="status" i] image[data-wap-hov],
+            #pane-side [role="row"] button[aria-label*="status" i] img[data-wap-hov],
+            #pane-side [role="row"] button[aria-label*="status" i][data-wap-hov] image,
+            #pane-side [role="row"] button[aria-label*="status" i][data-wap-hov] img,
+            #pane-side [role="row"] button[aria-label*="status" i]:hover image,
+            #pane-side [role="row"] button[aria-label*="status" i]:hover img,
+            #pane-side [role="row"] div[role="button"][aria-label*="status" i] image[data-wap-hov],
+            #pane-side [role="row"] div[role="button"][aria-label*="status" i] img[data-wap-hov],
+            #pane-side [role="row"] div[role="button"][aria-label*="status" i][data-wap-hov] image,
+            #pane-side [role="row"] div[role="button"][aria-label*="status" i][data-wap-hov] img,
+            #pane-side [role="row"] div[role="button"][aria-label*="status" i]:hover image,
+            #pane-side [role="row"] div[role="button"][aria-label*="status" i]:hover img,
+            #pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"] image[data-wap-hov],
+            #pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"] img[data-wap-hov],
+            #pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"][data-wap-hov] image,
+            #pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"][data-wap-hov] img,
+            #pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"]:hover image,
+            #pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"]:hover img,
+            #pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"] image[data-wap-hov],
+            #pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"] img[data-wap-hov],
+            #pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"][data-wap-hov] image,
+            #pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"][data-wap-hov] img,
+            #pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"]:hover image,
+            #pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"]:hover img,
+            #pane-side [data-testid*="avatar"][data-wap-hov] img,
+            #pane-side [data-testid*="avatar"][data-wap-hov] image,
+            #pane-side [data-testid="cell-frame-icon"] span[data-icon][data-wap-hov],
+            #pane-side [data-testid="cell-frame-icon"][data-wap-hov] span[data-icon],
+            #pane-side [data-testid="cell-frame-icon"][data-wap-hov] span,
+            #pane-side [data-testid="cell-frame-icon"][data-wap-hov] [data-testid="default-user"],
+            #pane-side [data-testid="cell-frame-icon"][data-wap-hov] [data-testid="default-group"],
+            #pane-side [data-testid="cell-frame-icon"] [data-testid="default-user"][data-wap-hov],
+            #pane-side [data-testid="cell-frame-icon"] [data-testid="default-group"][data-wap-hov],
+            #pane-side [data-testid="cell-frame-icon"] span[data-icon]:hover,
+            #pane-side [data-testid="cell-frame-icon"]:hover span[data-icon],
+            #pane-side [data-testid="cell-frame-icon"]:hover [data-testid="default-user"],
+            #pane-side [data-testid="cell-frame-icon"]:hover [data-testid="default-group"],
+            #main [data-wap-dp][data-wap-hov],
+            #main [data-wap-dp]:hover,
+            #main img[data-wap-hov],
+            #main image[data-wap-hov],
+            #main [data-testid="cell-frame-icon"][data-wap-hov] img,
+            #main [data-testid="cell-frame-icon"][data-wap-hov] image,
+            #main [data-testid*="avatar"][data-wap-hov] img,
+            #main [data-testid*="avatar"][data-wap-hov] image,
+            img[src*="pps.whatsapp.net"]:hover,
+            img[src*="whatsapp.net"]:hover,
+            img[src*="fbcdn.net"]:hover,
+            img[src^="blob:"]:hover,
+            image[href*="whatsapp.net"]:hover,
+            image[href*="fbcdn.net"]:hover,
+            image[*|href*="whatsapp.net"]:hover,
+            image[xlink\\:href*="whatsapp.net"]:hover,
+            #pane-side [data-testid="cell-frame-icon"]:hover img,
+            #pane-side [data-testid="cell-frame-icon"]:hover image,
+            #pane-side [data-testid="cell-frame-icon"]:hover canvas,
+            #pane-side [data-testid="cell-frame-icon"]:hover svg,
+            #pane-side [data-testid="cell-frame-icon"]:hover span,
+            #pane-side [data-testid="cell-frame-icon"]:hover div[style*="background-image"],
+            #pane-side [data-testid*="avatar"]:hover img,
+            #pane-side [data-testid*="avatar"]:hover image,
+            #pane-side [data-testid*="avatar"]:hover svg,
+            #pane-side [data-testid*="status"]:hover img,
+            #pane-side [data-testid*="status"]:hover image,
+            #pane-side [data-testid*="status"]:hover svg,
+            #pane-side [data-testid="status-v3-avatar"]:hover img,
+            #pane-side [data-testid="status-v3-avatar"]:hover image,
+            #pane-side [data-testid="status-v3-avatar"]:hover svg,
+            #pane-side button[aria-label*="status" i]:hover img,
+            #pane-side button[aria-label*="status" i]:hover image,
+            #pane-side div[role="button"][aria-label*="status" i]:hover img,
+            #pane-side div[role="button"][aria-label*="status" i]:hover image,
+            #pane-side [role="row"] > div > div:first-child:hover img,
+            #pane-side [role="row"] > div > div:first-child:hover image,
+            #pane-side div[role="gridcell"]:first-child:hover img,
+            #pane-side div[role="gridcell"]:first-child:hover image,
+            header [role="button"]:hover img,
+            header [role="button"]:hover image,
+            header [role="button"] span[data-icon]:hover,
+            header [data-testid*="avatar"]:hover img,
+            header [data-testid*="avatar"]:hover image,
+            div[data-testid="status-item"]:hover [data-testid="cell-frame-icon"] img,
+            div[data-testid="status-item"]:hover [data-testid="cell-frame-icon"] image,
+            div[data-testid="channel-item"]:hover img,
+            div[data-testid="channel-item"]:hover image,
+            div[data-testid="community-item"]:hover img,
+            div[data-testid="community-item"]:hover image,
+            [data-testid*="drawer"] [data-testid="cell-frame-icon"]:hover img,
+            [data-testid*="drawer"] [data-testid="cell-frame-icon"]:hover image,
+            [data-testid*="drawer"] img:hover,
+            [data-testid*="drawer"] image:hover,
+            [data-testid*="drawer"] span[data-icon]:hover,
+            div[role="dialog"] [data-testid="cell-frame-icon"]:hover img,
+            div[role="dialog"] [data-testid="cell-frame-icon"]:hover image,
+            div[role="dialog"] img:hover,
+            div[role="dialog"] image:hover,
+            div[data-testid="popover"]:hover img,
+            div[data-testid="popover"]:hover image,
+            div[data-testid="visual-preview-modal"]:hover img,
+            div[data-testid="visual-preview-modal"]:hover image {
+                filter: blur(0px) !important;
+                transition: filter 0.1s ease !important;
+            }
+            `;
+        }
+
+        // Active Chat Header Profile Picture (blurred if DP Blur OR Intense Blur is enabled)
+        css += `
+        /* Active Chat Header Profile Picture */
+        #main header [data-testid="cell-frame-icon"] img,
+        #main header [data-testid="cell-frame-icon"] image,
+        #main header [data-testid*="avatar"] img,
+        #main header [data-testid*="avatar"] image,
+        #main header [data-testid*="status"] img,
+        #main header [data-testid*="status"] image,
+        #main header [data-testid="status-v3-avatar"] img,
+        #main header [data-testid="status-v3-avatar"] image,
+        #main header button[aria-label*="status" i] img,
+        #main header button[aria-label*="status" i] image,
+        #main header div[role="button"][aria-label*="status" i] img,
+        #main header div[role="button"][aria-label*="status" i] image,
+        #main header img[src*="whatsapp.net"],
+        #main header img[src*="fbcdn.net"],
+        #main header img[src^="blob:"],
+        #main header [data-testid="chat-avatar"] img,
+        #main header [data-testid="chat-avatar"] image,
+        #main header canvas,
+        #main header [data-testid="cell-frame-icon"] span[data-icon],
+        #main header span[data-icon*="default"],
+        #main header span[data-icon="avatar"],
+        #main header span[data-icon="avatar-ph"],
+        #main header span[data-icon="community"],
+        #main header span[data-icon="newsletter"],
+        #main header [data-testid="default-user"],
+        #main header [data-testid="default-group"] {
+            filter: blur(${dpBlurPx}px) !important;
+        }
+
+        #main header [data-testid="cell-frame-icon"]:hover img,
+        #main header [data-testid="cell-frame-icon"]:hover image,
+        #main header [data-testid="cell-frame-icon"]:hover canvas,
+        #main header [data-testid="cell-frame-icon"]:hover svg,
+        #main header [data-testid*="avatar"]:hover img,
+        #main header [data-testid*="avatar"]:hover image,
+        #main header [data-testid*="avatar"]:hover svg,
+        #main header [data-testid="chat-avatar"]:hover img,
+        #main header [data-testid="chat-avatar"]:hover image,
+        #main header [role="button"]:hover img,
+        #main header [role="button"]:hover image {
+            filter: blur(0px) !important;
+            transition: filter 0.1s ease !important;
+        }
+        `;
+
+        // Profile Picture In Chat (Group sender avatars inside message containers)
+        if (isIntenseBlurEnabled || isDPBlurEnabled) {
+            const senderBlurPx = isIntenseBlurEnabled ? i : n;
+            css += `
+            /* Group message sender avatars */
+            #main [data-testid="msg-container"] [data-testid*="avatar"] img,
+            #main [data-testid="msg-container"] [data-testid*="avatar"] image,
+            #main [data-testid="msg-container"] [data-testid*="avatar"] span[data-icon],
+            #main [data-testid="msg-container"] [data-testid*="avatar"] canvas,
+            #main .message-in [data-testid*="avatar"] img,
+            #main .message-in [data-testid*="avatar"] image,
+            #main .message-in [data-testid*="avatar"] span[data-icon],
+            #main [data-testid="avatar"] img,
+            #main [data-testid="avatar"] image,
+            #main [data-testid="avatar"] span[data-icon] {
+                filter: blur(${senderBlurPx}px) !important;
+            }
+
+            #main [data-testid="msg-container"] [data-testid*="avatar"]:hover,
+            #main [data-testid="msg-container"] [data-testid*="avatar"] img:hover,
+            #main [data-testid="msg-container"] [data-testid*="avatar"] image:hover,
+            #main .message-in [data-testid*="avatar"]:hover,
+            #main .message-in [data-testid*="avatar"] img:hover,
+            #main .message-in [data-testid*="avatar"] image:hover,
+            #main [data-testid="avatar"]:hover,
+            #main [data-testid="avatar"] img:hover,
+            #main [data-testid="avatar"] image:hover {
+                filter: blur(0px) !important;
+                transition: filter 0.1s ease !important;
+            }
+            `;
+        }
+    }
+
+    // 2. Chats Blur (In-chat text messages)
+    if (isChatsBlurEnabled) {
+        css += `
+        /* In-chat text messages: instant Frame 0 blur */
+        #main .copyable-text:not(footer *),
+        #main span.selectable-text:not(footer *),
+        #main [data-testid="selectable-text"]:not(footer *),
+        #main [data-testid="msg-container"] [dir]:not(footer *):not([data-testid="cell-frame-title"] *),
+        #main div[role="row"] [dir="ltr"]:not(footer *):not(header *),
+        #main div[role="row"] [dir="rtl"]:not(footer *):not(header *),
+        #main [data-testid="msg-chat-bubble"] .copyable-text,
+        #main [data-testid="msg-chat-bubble"] span.selectable-text,
+        #main .message-in .copyable-text,
+        #main .message-out .copyable-text,
+        #main .message-in span.selectable-text,
+        #main .message-out span.selectable-text,
+        #main [data-id] .copyable-text,
+        #main [data-id] span.selectable-text {
+            filter: blur(${n}px) !important;
+            user-select: none !important;
+        }
+
+        /* In-chat text hover reveal */
+        #main [data-testid="msg-container"]:hover .copyable-text,
+        #main [data-testid="msg-container"]:hover span.selectable-text,
+        #main div[role="row"]:hover .copyable-text,
+        #main div[role="row"]:hover span.selectable-text,
+        #main div[role="row"]:hover [dir="ltr"],
+        #main div[role="row"]:hover [dir="rtl"],
+        #main [data-testid="msg-chat-bubble"]:hover .copyable-text,
+        #main [data-testid="msg-chat-bubble"]:hover span.selectable-text,
+        #main .copyable-text:hover,
+        #main span.selectable-text:hover,
+        #main [data-testid="selectable-text"]:hover {
+            filter: blur(0px) !important;
+            user-select: auto !important;
+            transition: filter 0.1s ease !important;
+        }
+        `;
+    }
+
+    // 3. Media Preview Blur
+    if (isMediaBlurEnabled) {
+        css += `
+        #main [data-testid="image-thumb"],
+        #main [data-testid="image-thumb"] img,
+        #main [data-testid="video-thumb"],
+        #main [data-testid="media-canvas"],
+        #main [data-testid="msg-container"] video,
+        #main video,
+        #main [data-testid="msg-container"] img[src^="blob:"]:not([data-testid*="avatar"]),
+        #main [data-testid="msg-container"] img[src^="data:image/"]:not([data-testid*="avatar"]),
+        #main [data-testid="msg-container"] div[style*="background-image"],
+        #main [data-testid="audio-player"],
+        #main [data-testid="ptt-waveform"],
+        #main [data-testid="sticker"],
+        #main img[src*="sticker"],
+        #main [data-testid="media-gallery"] img,
+        #main [data-testid="media-grid"] img {
+            filter: blur(${n}px) !important;
+        }
+
+        #main [data-testid="image-thumb"]:hover,
+        #main [data-testid="image-thumb"] img:hover,
+        #main [data-testid="video-thumb"]:hover,
+        #main [data-testid="media-canvas"]:hover,
+        #main [data-testid="msg-container"]:hover video,
+        #main [data-testid="msg-container"]:hover img[src^="blob:"],
+        #main [data-testid="msg-container"]:hover img[src^="data:image/"],
+        #main [data-testid="msg-container"]:hover div[style*="background-image"],
+        #main [data-testid="audio-player"]:hover,
+        #main [data-testid="ptt-waveform"]:hover,
+        #main [data-testid="sticker"]:hover,
+        #main video:hover {
+            filter: blur(0px) !important;
+            transition: filter 0.1s ease !important;
+        }
+        `;
+    }
+
+    // 4. User Name / Group Blur
+    if (isNameBlurEnabled) {
+        css += `
+        #pane-side [data-testid="cell-frame-title"],
+        #pane-side div[role="gridcell"] span[title],
+        #pane-side [role="row"] span[title],
+        #main header [data-testid="conversation-info-header-chat-title"],
+        #main header span[title],
+        #main header div[title],
+        #main header [data-testid="chat-title"],
+        [data-testid*="drawer"] [data-testid="contact-info-title"],
+        [data-testid*="drawer"] span[title],
+        [data-testid="contact-info"] [data-testid="contact-info-title"],
+        [data-testid="contact-info"] span[title],
+        #main [data-testid="msg-container"] span[data-testid*="author"],
+        #main [data-testid="msg-container"] [data-testid="author"],
+        #main div[role="row"] span[data-testid*="author"] {
+            filter: blur(${n}px) !important;
+            user-select: none !important;
+        }
+
+        #pane-side [data-testid="cell-frame-title"]:hover,
+        #pane-side div[role="gridcell"] span[title]:hover,
+        #pane-side [role="row"]:hover [data-testid="cell-frame-title"],
+        #main header [data-testid="conversation-info-header-chat-title"]:hover,
+        #main header span[title]:hover,
+        #main header div[title]:hover,
+        #main header [data-testid="chat-title"]:hover,
+        [data-testid*="drawer"] [data-testid="contact-info-title"]:hover,
+        [data-testid*="drawer"] span[title]:hover,
+        #main [data-testid="msg-container"] span[data-testid*="author"]:hover,
+        #main [data-testid="msg-container"]:hover span[data-testid*="author"] {
+            filter: blur(0px) !important;
+            user-select: auto !important;
+            transition: filter 0.1s ease !important;
+        }
+        `;
+    }
+
+    // 5. Blur Last Message
+    if (isLastMsgBlurEnabled) {
+        css += `
+        #pane-side [data-testid="last-msg-status"],
+        #pane-side [data-testid="cell-frame-sub-title"],
+        #pane-side [data-testid="cell-frame-sub-title"] span {
+            filter: blur(${n}px) !important;
+            user-select: none !important;
+        }
+
+        #pane-side [data-testid="last-msg-status"]:hover,
+        #pane-side [data-testid="cell-frame-sub-title"]:hover,
+        #pane-side [data-testid="cell-frame-sub-title"] span:hover,
+        #pane-side [role="row"]:hover [data-testid="cell-frame-sub-title"] {
+            filter: blur(0px) !important;
+            user-select: auto !important;
+            transition: filter 0.1s ease !important;
+        }
+        `;
+    }
+
+    // 6. Text Input Blur
+    if (isInputBlurEnabled) {
+        css += `
+        #main footer [contenteditable="true"]:not(:focus):not(:hover) {
+            filter: blur(${n}px) !important;
+        }
+        #main footer [contenteditable="true"]:focus,
+        #main footer [contenteditable="true"]:hover {
+            filter: blur(0px) !important;
+            transition: filter 0.1s ease !important;
+        }
+        `;
+    }
+
+    el.textContent = css;
 }
 
 // ============================================
@@ -79,7 +578,8 @@ const loadSettings = () => {
         'extensionEnabled', 'profilePictureBlur', 'intenseBlurFeature',
         'blurIntensity', 'lockWaToggle', 'lockInactivityFeature', 'inactivityTime',
         'intenseProfileBlur', 'blurLastMessage', 'userNameBlur', 'chatsBlur', 'blurOnIdle', 
-        'mediaPreviewBlur', 'wholeWaIdleTime'
+        'mediaPreviewBlur', 'wholeWaIdleTime',
+        'stealthHideOnline', 'stealthHideReceipts', 'stealthHideTyping'
     ], (result) => {
         isExtensionEnabled       = result.extensionEnabled !== false;
         isDPBlurEnabled          = result.profilePictureBlur === true;
@@ -93,12 +593,11 @@ const loadSettings = () => {
         blurIntensityValue       = result.blurIntensity !== undefined ? Number(result.blurIntensity) : 5;
         isWaLocked               = result.lockWaToggle === true;
         isAutoLockEnabled        = result.lockInactivityFeature === true;
-        // Add to the variables being loaded:
-isStealthOnlineEnabled   = result.stealthHideOnline === true;
-isStealthReceiptsEnabled = result.stealthHideReceipts === true;
-isStealthTypingEnabled   = result.stealthHideTyping === true;
+        isStealthOnlineEnabled   = result.stealthHideOnline === true;
+        isStealthReceiptsEnabled = result.stealthHideReceipts === true;
+        isStealthTypingEnabled   = result.stealthHideTyping === true;
 
-syncStealthToPage(); // Call this right before injectBlurStyles();
+        syncStealthToPage();
         
         inactivityTimeMs = (result.inactivityTime || 1) * 60 * 1000;
         
@@ -106,7 +605,12 @@ syncStealthToPage(); // Call this right before injectBlurStyles();
         wholeWaIdleTimeMs = savedIdleSeconds * 1000;
 
         injectBlurStyles();
-        if (isWaLocked && isExtensionEnabled) showLockScreen();
+        if (isWaLocked && isExtensionEnabled) {
+            if (document.body) showLockScreen();
+            else document.addEventListener('DOMContentLoaded', () => {
+                if (isWaLocked && isExtensionEnabled) showLockScreen();
+            });
+        }
         checkAndToggleBlur();
         resetInactivityTimer();
         resetWholeWaIdleTimer();
@@ -213,7 +717,8 @@ async function hashPassword(password) {
 // 3. CHECK AND TOGGLE ALL FEATURES
 // ============================================
 function checkAndToggleBlur() {
-    // BUG FIX: Check if ANY blur is active, not just DP blur
+    injectBlurStyles();
+
     const anyBlurEnabled = isDPBlurEnabled || isIntenseBlurEnabled || isNameBlurEnabled || 
                            isLastMsgBlurEnabled || isChatsBlurEnabled || isMediaBlurEnabled || isInputBlurEnabled;
 
@@ -223,11 +728,12 @@ function checkAndToggleBlur() {
         stopBlurring();
     }
 
-    if (isExtensionEnabled && isNameBlurEnabled)    applyNameBlur();    else removeNameBlur();
-    if (isExtensionEnabled && isLastMsgBlurEnabled) applyLastMsgBlur(); else removeLastMsgBlur();
-    if (isExtensionEnabled && isChatsBlurEnabled)   applyChatsBlur();   else removeChatsBlur();
-    if (isExtensionEnabled && isMediaBlurEnabled)   applyMediaBlur();   else removeMediaBlur();
-    if (isExtensionEnabled && isInputBlurEnabled)   applyInputBlur();   else removeInputBlur();
+    if (isExtensionEnabled && (isDPBlurEnabled || isIntenseBlurEnabled)) applyBlur();        else removeBlur();
+    if (isExtensionEnabled && isNameBlurEnabled)                        applyNameBlur();    else removeNameBlur();
+    if (isExtensionEnabled && isLastMsgBlurEnabled)                     applyLastMsgBlur(); else removeLastMsgBlur();
+    if (isExtensionEnabled && isChatsBlurEnabled)                       applyChatsBlur();   else removeChatsBlur();
+    if (isExtensionEnabled && isMediaBlurEnabled)                       applyMediaBlur();   else removeMediaBlur();
+    if (isExtensionEnabled && isInputBlurEnabled)                       applyInputBlur();   else removeInputBlur();
 }
 
 // ============================================
@@ -236,141 +742,371 @@ function checkAndToggleBlur() {
 function attachHover(el, handledKey = 'privacyHandled') {
     if (el.dataset[handledKey]) return;
     el.dataset[handledKey] = 'true';
-    el.addEventListener('mouseenter', () => el.setAttribute('data-wap-hov', ''));
-    el.addEventListener('mouseleave', () => el.removeAttribute('data-wap-hov'));
+    el.addEventListener('mouseenter', () => {
+        el.setAttribute('data-wap-hov', '');
+        el.style.setProperty('filter', 'blur(0px)', 'important');
+    });
+    el.addEventListener('mouseleave', () => {
+        el.removeAttribute('data-wap-hov');
+        el.style.removeProperty('filter');
+    });
 }
 
 // ============================================
 // 4. PROFILE PICTURE BLUR
 // ============================================
-// Replace your existing applyBlur function in content.js:
 function applyBlur() {
-    if (!isExtensionEnabled || !isDPBlurEnabled) { removeBlur(); return; }
-    injectBlurStyles();
+    if (!isExtensionEnabled || (!isDPBlurEnabled && !isIntenseBlurEnabled)) { removeBlur(); return; }
 
-    // FIX 1: Broaden the selector to catch Meta CDNs
-    document.querySelectorAll('img[src*="whatsapp.net"], img[src*="fbcdn.net"], img[src^="blob:"], img[src^="data:image/"]').forEach(img => {
-        
-        // FIX 2: Define isPPS to include the new Meta image hosting domains
-        const isPPS  = img.src.includes('pps.whatsapp.net') || img.src.includes('fbcdn.net') || img.src.includes('whatsapp.net/v/t');
-        const inChat = img.closest('#main');
+    // 1. Profile picture images across WhatsApp Web (both <img> and SVG <image>)
+    const imgSelectors = [
+        'img[src*="pps.whatsapp.net"]',
+        'img[src*="whatsapp.net"]',
+        'img[src*="fbcdn.net"]',
+        'image[href*="whatsapp.net"]',
+        'image[href*="fbcdn.net"]',
+        'image[*|href*="whatsapp.net"]',
+        'image[*|href*="fbcdn.net"]',
+        'image[xlink\\:href*="whatsapp.net"]',
+        'image[xlink\\:href*="fbcdn.net"]',
+        '#pane-side [data-testid="cell-frame-icon"] img',
+        '#pane-side [data-testid="cell-frame-icon"] image',
+        '#pane-side [data-testid*="avatar"] img',
+        '#pane-side [data-testid*="avatar"] image',
+        '#pane-side [data-testid*="status"] img',
+        '#pane-side [data-testid*="status"] image',
+        '#pane-side [data-testid="status-v3-avatar"] img',
+        '#pane-side [data-testid="status-v3-avatar"] image',
+        '#pane-side button[aria-label*="status" i] img',
+        '#pane-side button[aria-label*="status" i] image',
+        '#pane-side div[role="button"][aria-label*="status" i] img',
+        '#pane-side div[role="button"][aria-label*="status" i] image',
+        '#pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"] img',
+        '#pane-side [role="row"]:has([data-icon*="ephemeral"]) [data-testid="cell-frame-icon"] image',
+        '#pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"] img',
+        '#pane-side [role="row"]:has([data-icon*="disappearing"]) [data-testid="cell-frame-icon"] image',
+        '#pane-side div[role="gridcell"]:first-child img:not([class*="emoji"]):not([data-plain-text])',
+        '#pane-side div[role="gridcell"]:first-child image',
+        '#pane-side [role="row"] > div > div:first-child img:not([class*="emoji"]):not([data-plain-text])',
+        '#pane-side [role="row"] > div > div:first-child image',
+        '#main header [data-testid="cell-frame-icon"] img',
+        '#main header [data-testid="cell-frame-icon"] image',
+        '#main header [data-testid*="avatar"] img',
+        '#main header [data-testid*="avatar"] image',
+        '#main header [data-testid*="status"] img',
+        '#main header [data-testid*="status"] image',
+        '#main header [data-testid="status-v3-avatar"] img',
+        '#main header [data-testid="status-v3-avatar"] image',
+        '#main header button[aria-label*="status" i] img',
+        '#main header button[aria-label*="status" i] image',
+        '#main header div[role="button"][aria-label*="status" i] img',
+        '#main header div[role="button"][aria-label*="status" i] image',
+        '#main header [data-testid="chat-avatar"] img',
+        '#main header [data-testid="chat-avatar"] image',
+        '#main header img[src*="whatsapp.net"]',
+        '#main header img[src*="fbcdn.net"]',
+        '#main header img[src^="blob:"]',
+        '#main [data-testid="msg-container"] [data-testid*="avatar"] img',
+        '#main [data-testid="msg-container"] [data-testid*="avatar"] image',
+        '#main .message-in [data-testid*="avatar"] img',
+        '#main .message-in [data-testid*="avatar"] image',
+        '#main [data-testid="avatar"] img',
+        '#main [data-testid="avatar"] image',
+        'header [role="button"] img',
+        'header [role="button"] image',
+        'div[data-testid="status-item"] [data-testid="cell-frame-icon"] img',
+        'div[data-testid="status-item"] [data-testid="cell-frame-icon"] image',
+        'div[data-testid="channel-item"] img',
+        'div[data-testid="channel-item"] image',
+        'div[data-testid="community-item"] img',
+        'div[data-testid="community-item"] image',
+        '[data-testid*="drawer"] [data-testid="cell-frame-icon"] img',
+        '[data-testid*="drawer"] [data-testid="cell-frame-icon"] image',
+        '[data-testid*="drawer"] [data-testid*="avatar"] img',
+        '[data-testid*="drawer"] [data-testid*="avatar"] image',
+        '[data-testid*="drawer"] img:not([data-testid*="media-"] img):not([data-testid*="gallery"] img)',
+        '[data-testid*="drawer"] image',
+        'div[role="dialog"] [data-testid="cell-frame-icon"] img',
+        'div[role="dialog"] [data-testid="cell-frame-icon"] image',
+        'div[role="dialog"] [data-testid*="avatar"] img',
+        'div[role="dialog"] [data-testid*="avatar"] image',
+        'div[role="dialog"] img[src*="pps.whatsapp.net"]',
+        'div[role="dialog"] img[src*="whatsapp.net"]',
+        'div[role="dialog"] img[src*="fbcdn.net"]',
+        'div[role="dialog"] img[src^="blob:"]',
+        'div[role="dialog"] image',
+        'div[data-testid="popover"] [data-testid="cell-frame-icon"] img',
+        'div[data-testid="popover"] [data-testid="cell-frame-icon"] image',
+        'div[data-testid="popover"] img',
+        'div[data-testid="popover"] image',
+        'div[data-testid="visual-preview-modal"] img',
+        'div[data-testid="visual-preview-modal"] image'
+    ];
 
-        if (isPPS && img.width > 100) {
-            if (isDPBlurEnabled) img.setAttribute('data-wap-blur', 'n');
-            else                 img.removeAttribute('data-wap-blur');
+    document.querySelectorAll(imgSelectors.join(', ')).forEach(img => {
+        if (img.dataset.wapDp) return;
+
+        const src = img.src || img.getAttribute('href') || img.getAttribute('xlink:href') || (img.href?.baseVal ? img.href.baseVal : '') || '';
+        const isMetaCdn = src.includes('pps.whatsapp.net') || src.includes('whatsapp.net') || src.includes('fbcdn.net') || src.startsWith('blob:');
+
+        let imgWidth = 0;
+        if (typeof img.width === 'number') {
+            imgWidth = img.width;
+        } else if (img.width && typeof img.width.baseVal?.value === 'number') {
+            imgWidth = img.width.baseVal.value;
+        } else if (img.offsetWidth) {
+            imgWidth = img.offsetWidth;
+        }
+
+        // Skip tiny emoji or status icons if not PPS/Meta CDN
+        if (imgWidth > 0 && imgWidth < 20 && !isMetaCdn) return;
+
+        const inHeader = img.closest('header');
+        const inMain = img.closest('#main');
+        const inMsg = inMain && !inHeader;
+
+        // Shared chat media photos should NOT be treated as DP
+        if (inMsg) {
+            const isAvatar = img.closest('[data-testid*="avatar"]') || (imgWidth > 0 && imgWidth <= 40) || isMetaCdn;
+            if (!isAvatar) return;
+        }
+
+        let shouldBlur = false;
+        let blurType = 'n';
+
+        if (inHeader && inMain) {
+            // Active chat header avatar: blur if DP Blur OR Intense Blur is enabled
+            shouldBlur = isDPBlurEnabled || isIntenseBlurEnabled;
+            blurType = isIntenseBlurEnabled ? 'i' : 'n';
+        } else if (inMsg) {
+            // Group chat message sender avatar
+            shouldBlur = isIntenseBlurEnabled || isDPBlurEnabled;
+            blurType = isIntenseBlurEnabled ? 'i' : 'n';
+        } else {
+            // Chat list, sidebar header, drawers, status, dialogs
+            shouldBlur = isDPBlurEnabled;
+            blurType = 'n';
+        }
+
+        if (shouldBlur) {
+            img.setAttribute('data-wap-blur', blurType);
+            img.setAttribute('data-wap-dp', '');
             attachHover(img);
-            return;
+
+            // Also attach hover on avatar container so hovering the status ring or clock badge area unblurs the photo
+            const avatarContainer = img.closest('[data-testid="cell-frame-icon"]') ||
+                                    img.closest('[data-testid="status-v3-avatar"]') ||
+                                    img.closest('button[aria-label*="status" i]') ||
+                                    img.closest('div[role="button"][aria-label*="status" i]') ||
+                                    img.closest('[data-testid*="avatar"]');
+            if (avatarContainer && !avatarContainer.dataset.avatarHoverHandled) {
+                avatarContainer.dataset.avatarHoverHandled = 'true';
+                avatarContainer.addEventListener('mouseenter', () => {
+                    avatarContainer.setAttribute('data-wap-hov', '');
+                    img.setAttribute('data-wap-hov', '');
+                    img.style.setProperty('filter', 'blur(0px)', 'important');
+                });
+                avatarContainer.addEventListener('mouseleave', () => {
+                    avatarContainer.removeAttribute('data-wap-hov');
+                    img.removeAttribute('data-wap-hov');
+                    img.style.removeProperty('filter');
+                });
+            }
         }
-
-        if (img.width > 0 && img.width < 25) return;
-        if (!isPPS && img.width > 100) return; 
-
-        if (!isPPS && !inChat) {
-            const r = img.getBoundingClientRect();
-            if (r.left === 0 && r.top === 0 && r.width === 0) {
-                if (!img.closest('#pane-side')) return;
-            } else if (r.left > 660) return;
-        }
-
-        if (inChat && !isPPS) return; 
-
-        const shouldBlur = inChat ? isIntenseBlurEnabled : isDPBlurEnabled;
-        if (shouldBlur) img.setAttribute('data-wap-blur', inChat ? 'i' : 'n');
-        else            img.removeAttribute('data-wap-blur');
-        attachHover(img);
     });
 
-    // Leave canvas and background-image logic exactly as it was
-    document.querySelectorAll('canvas').forEach(canvas => {
-        if (canvas.width > 150 || canvas.height > 150 || canvas.closest('#main')) return;
-        const container = canvas.parentElement;
-        if (!container) return;
-        if (isDPBlurEnabled) container.setAttribute('data-wap-blur', 'n');
-        else                 container.removeAttribute('data-wap-blur');
-        attachHover(container, 'canvasHoverHandled');
+    // 2. Default avatar placeholders & silhouettes (SVGs, icons) when NO photo exists
+    const defaultSelectors = [
+        '#pane-side [data-testid="cell-frame-icon"] span[data-icon*="default"]',
+        '#pane-side [data-testid="cell-frame-icon"] span[data-icon="community"]',
+        '#pane-side [data-testid="cell-frame-icon"] span[data-icon="newsletter"]',
+        '#pane-side [data-testid="cell-frame-icon"] span[data-icon="avatar"]',
+        '#pane-side [data-testid="cell-frame-icon"] span[data-icon="avatar-ph"]',
+        '#pane-side [data-testid="cell-frame-icon"] span[data-icon="bot"]',
+        '#pane-side [data-testid="cell-frame-icon"] [data-testid="default-user"]',
+        '#pane-side [data-testid="cell-frame-icon"] [data-testid="default-group"]',
+        'header [role="button"] span[data-icon]',
+        '[data-testid*="drawer"] [data-testid="cell-frame-icon"] span[data-icon*="default"]',
+        '[data-testid*="drawer"] span[data-icon*="default"]',
+        '[data-testid*="drawer"] span[data-icon="avatar"]',
+        'div[role="dialog"] [data-testid="cell-frame-icon"] span[data-icon*="default"]',
+        'div[role="dialog"] span[data-icon*="default"]'
+    ];
+    if (isDPBlurEnabled || isIntenseBlurEnabled) {
+        defaultSelectors.push(
+            '#main header [data-testid="cell-frame-icon"] span[data-icon*="default"]',
+            '#main header [data-testid="cell-frame-icon"] span[data-icon="avatar"]',
+            '#main header [data-testid="cell-frame-icon"] span[data-icon="avatar-ph"]',
+            '#main header [data-testid="cell-frame-icon"] span[data-icon="community"]',
+            '#main header [data-testid="cell-frame-icon"] span[data-icon="newsletter"]',
+            '#main header [data-testid="default-user"]',
+            '#main header [data-testid="default-group"]',
+            '#main [data-testid="msg-container"] [data-testid*="avatar"] span[data-icon]'
+        );
+    }
+    document.querySelectorAll(defaultSelectors.join(', ')).forEach(el => {
+        if (el.dataset.wapDp) return;
+        const inMain = el.closest('#main');
+        el.setAttribute('data-wap-blur', inMain && isIntenseBlurEnabled ? 'i' : 'n');
+        el.setAttribute('data-wap-dp', '');
+        attachHover(el);
+        const container = el.closest('[data-testid="cell-frame-icon"]') || el.closest('[data-testid*="avatar"]') || el.closest('[data-testid*="drawer"]');
+        if (container && !container.dataset.avatarHoverHandled) {
+            container.dataset.avatarHoverHandled = 'true';
+            container.addEventListener('mouseenter', () => {
+                container.setAttribute('data-wap-hov', '');
+                el.setAttribute('data-wap-hov', '');
+                el.style.setProperty('filter', 'blur(0px)', 'important');
+            });
+            container.addEventListener('mouseleave', () => {
+                container.removeAttribute('data-wap-hov');
+                el.removeAttribute('data-wap-hov');
+                el.style.removeProperty('filter');
+            });
+        }
     });
 
-    document.querySelectorAll('div[style*="background-image"]').forEach(div => {
-        if (div.closest('#main')) return;
-        const r = div.getBoundingClientRect();
-        if (r.width > 0 && r.left > 660) return;
-        if (r.width > 25 && r.width < 100 && r.height > 25 && r.height < 100) {
-            if (isDPBlurEnabled) div.setAttribute('data-wap-blur', 'n');
-            else                 div.removeAttribute('data-wap-blur');
-            attachHover(div, 'bgImgHoverHandled');
+    // 3. Fallback for SVG placeholders inside cell-frame-icon (ONLY if no photo img/image exists)
+    document.querySelectorAll('#pane-side [data-testid="cell-frame-icon"] svg, header [data-testid="cell-frame-icon"] svg').forEach(svg => {
+        if (svg.dataset.wapDp) return;
+        if (svg.querySelector('image')) return; // handled by image selector
+        const container = svg.closest('[data-testid="cell-frame-icon"]');
+        if (container && (container.querySelector('img') || container.querySelector('image'))) return; // real photo exists; don't blur status ring
+
+        const inMain = svg.closest('#main');
+        svg.setAttribute('data-wap-blur', inMain && isIntenseBlurEnabled ? 'i' : 'n');
+        svg.setAttribute('data-wap-dp', '');
+        attachHover(svg);
+        if (container && !container.dataset.avatarHoverHandled) {
+            container.dataset.avatarHoverHandled = 'true';
+            container.addEventListener('mouseenter', () => {
+                container.setAttribute('data-wap-hov', '');
+                svg.setAttribute('data-wap-hov', '');
+                svg.style.setProperty('filter', 'blur(0px)', 'important');
+            });
+            container.addEventListener('mouseleave', () => {
+                container.removeAttribute('data-wap-hov');
+                svg.removeAttribute('data-wap-hov');
+                svg.style.removeProperty('filter');
+            });
+        }
+    });
+
+    // 4. Avatar Canvases & Background-images
+    document.querySelectorAll('#pane-side canvas, header canvas, #pane-side [data-testid="cell-frame-icon"] canvas, [data-testid*="drawer"] canvas').forEach(canvas => {
+        if (canvas.dataset.wapDp) return;
+        if (canvas.width > 150 || canvas.height > 150) return;
+        canvas.setAttribute('data-wap-blur', 'n');
+        canvas.setAttribute('data-wap-dp', '');
+        attachHover(canvas, 'canvasHoverHandled');
+        const container = canvas.closest('[data-testid="cell-frame-icon"]');
+        if (container && !container.dataset.avatarHoverHandled) {
+            container.dataset.avatarHoverHandled = 'true';
+            container.addEventListener('mouseenter', () => {
+                container.setAttribute('data-wap-hov', '');
+                canvas.setAttribute('data-wap-hov', '');
+                canvas.style.setProperty('filter', 'blur(0px)', 'important');
+            });
+            container.addEventListener('mouseleave', () => {
+                container.removeAttribute('data-wap-hov');
+                canvas.removeAttribute('data-wap-hov');
+                canvas.style.removeProperty('filter');
+            });
+        }
+    });
+
+    document.querySelectorAll('#pane-side [data-testid="cell-frame-icon"] div[style*="background-image"], header div[style*="background-image"], [data-testid*="drawer"] [data-testid="cell-frame-icon"] div[style*="background-image"]').forEach(div => {
+        if (div.dataset.wapDp) return;
+        div.setAttribute('data-wap-blur', 'n');
+        div.setAttribute('data-wap-dp', '');
+        attachHover(div, 'bgImgHoverHandled');
+        const container = div.closest('[data-testid="cell-frame-icon"]');
+        if (container && !container.dataset.avatarHoverHandled) {
+            container.dataset.avatarHoverHandled = 'true';
+            container.addEventListener('mouseenter', () => {
+                container.setAttribute('data-wap-hov', '');
+                div.setAttribute('data-wap-hov', '');
+                div.style.setProperty('filter', 'blur(0px)', 'important');
+            });
+            container.addEventListener('mouseleave', () => {
+                container.removeAttribute('data-wap-hov');
+                div.removeAttribute('data-wap-hov');
+                div.style.removeProperty('filter');
+            });
         }
     });
 }
 
 function removeBlur() {
-    document.querySelectorAll('[data-wap-blur="n"], [data-wap-blur="i"]').forEach(el => {
-        if (!el.dataset.wapRow && !el.dataset.wapName && !el.dataset.wapMsg && !el.dataset.wapMedia) {
-            el.removeAttribute('data-wap-blur');
-            el.removeAttribute('data-wap-hov');
-        }
+    document.querySelectorAll('[data-wap-dp]').forEach(el => {
+        el.removeAttribute('data-wap-blur');
+        el.removeAttribute('data-wap-hov');
+        el.removeAttribute('data-wap-dp');
+        el.style.removeProperty('filter');
+    });
+    document.querySelectorAll('[data-wap-hov]').forEach(el => {
+        el.removeAttribute('data-wap-hov');
+        el.style.removeProperty('filter');
     });
 }
-
-// ============================================
-// 5. NAME / GROUP BLUR
-// ============================================
-
 
 // ============================================
 // 5. NAME / GROUP BLUR
 // ============================================
 function applyNameBlur() {
     if (!isExtensionEnabled || !isNameBlurEnabled) { removeNameBlur(); return; }
-    injectBlurStyles();
 
     // 1. Left Pane Chat List Names
-    document.querySelectorAll('span[title], div[title]').forEach(el => {
-        if (el.closest('#main')) return; // Skip main chat here
-        
-        const r = el.getBoundingClientRect();
-        if (r.width === 0 || r.height === 0 || r.left > 660) return;
+    const paneSide = document.getElementById('pane-side');
+    if (paneSide) {
+        paneSide.querySelectorAll('[data-testid="cell-frame-title"], div[role="gridcell"] span[title], [role="row"] span[title]').forEach(el => {
+            if (el.dataset.wapName) return;
+            el.setAttribute('data-wap-blur', 'n');
+            el.setAttribute('data-wap-name', '');
+            el.style.userSelect = 'none';
+            attachHover(el, 'nameBlurHandled');
+        });
+    }
 
-        const fs = parseFloat(window.getComputedStyle(el).fontSize);
-        if (fs < 14.5) return;
-
-        el.setAttribute('data-wap-blur', 'n');
-        el.setAttribute('data-wap-name', '');
-        el.style.userSelect = 'none';
-        attachHover(el, 'nameBlurHandled');
-    });
-
-    // 2. Main Chat Header (The Nuclear Option)
-    // Grab the direct children of the header
-    const mainHeaderBoxes = document.querySelectorAll('#main header > div');
-    
-    // As long as the header has its usual structure, the 2nd item is the Name/Status container
-    if (mainHeaderBoxes.length >= 2) {
-        const infoContainer = mainHeaderBoxes[1]; 
-        
-        // Ensure we aren't accidentally grabbing a button container
-        if (infoContainer && !infoContainer.querySelector('button')) {
-            infoContainer.setAttribute('data-wap-blur', 'n');
-            infoContainer.setAttribute('data-wap-name', '');
-            
-            // Hardware acceleration hack: forces the browser to render the blur correctly
-            // even if WA uses weird flexbox or inline-display rules inside this div.
-            infoContainer.style.transform = 'translateZ(0)'; 
-            
-            attachHover(infoContainer, 'nameBlurHandled');
+    // 2. Main Chat Header
+    const mainHeader = document.querySelector('#main header');
+    if (mainHeader) {
+        mainHeader.querySelectorAll('[data-testid="conversation-info-header-chat-title"], span[title], div[title], [data-testid="chat-title"]').forEach(el => {
+            if (el.dataset.wapName) return;
+            el.setAttribute('data-wap-blur', 'n');
+            el.setAttribute('data-wap-name', '');
+            attachHover(el, 'nameBlurHandled');
+        });
+        const mainHeaderBoxes = mainHeader.querySelectorAll(':scope > div');
+        if (mainHeaderBoxes.length >= 2) {
+            const infoContainer = mainHeaderBoxes[1];
+            if (infoContainer && !infoContainer.querySelector('button') && !infoContainer.dataset.wapName) {
+                infoContainer.setAttribute('data-wap-blur', 'n');
+                infoContainer.setAttribute('data-wap-name', '');
+                infoContainer.style.transform = 'translateZ(0)';
+                attachHover(infoContainer, 'nameBlurHandled');
+            }
         }
     }
 
-    // 3. Absolute Fallback (Just in case WA drastically changes their header layout)
-    document.querySelectorAll('#main header [data-testid="conversation-info-header-chat-title"]').forEach(el => {
+    // 3. Contact / Group Info Drawer
+    document.querySelectorAll('[data-testid*="drawer"] [data-testid="contact-info-title"], [data-testid*="drawer"] span[title], [data-testid="contact-info"] [data-testid="contact-info-title"], [data-testid="contact-info"] span[title]').forEach(el => {
+        if (el.dataset.wapName) return;
         el.setAttribute('data-wap-blur', 'n');
         el.setAttribute('data-wap-name', '');
-        
-        // Inline elements often ignore filters. Force it to behave.
-        if (window.getComputedStyle(el).display === 'inline') {
-            el.style.display = 'inline-block';
-        }
         attachHover(el, 'nameBlurHandled');
     });
+
+    // 4. Group Message Sender Names in Chat
+    const mainEl = document.getElementById('main');
+    if (mainEl) {
+        mainEl.querySelectorAll('[data-testid="msg-container"] span[data-testid*="author"], [data-testid="msg-container"] [data-testid="author"], div[role="row"] span[data-testid*="author"]').forEach(el => {
+            if (el.dataset.wapName) return;
+            el.setAttribute('data-wap-blur', 'n');
+            el.setAttribute('data-wap-name', '');
+            attachHover(el, 'nameBlurHandled');
+        });
+    }
 }
 
 function removeNameBlur() {
@@ -387,43 +1123,17 @@ function removeNameBlur() {
 // ============================================
 function applyLastMsgBlur() {
     if (!isExtensionEnabled || !isLastMsgBlurEnabled) { removeLastMsgBlur(); return; }
-    injectBlurStyles();
 
-    document.querySelectorAll('span').forEach(span => {
-        if (span.dataset.wapMsg) return;
-        if (span.closest('#main')) return;
-        if (span.closest('button, [role="tab"], [role="tablist"], [data-testid="search-container"], header')) return;
+    const paneSide = document.getElementById('pane-side');
+    if (!paneSide) return;
 
-        const r = span.getBoundingClientRect();
-        if (r.width === 0 || r.height === 0) return;
-        if (r.right > 660) return;  
-        if (r.left < 60)  return;   
-
-        const text = span.textContent.trim();
-        if (!text) return;
-        if (r.width < 30 && /^\d+$/.test(text)) return;
-        if (r.right > 580 && text.length < 10) return;
-
-        const fs = parseFloat(window.getComputedStyle(span).fontSize);
-        if (fs >= 14.5) return;
-
-        let row = span.parentElement;
-        while (row && row !== document.body) {
-            const rr = row.getBoundingClientRect();
-            if (rr.height >= 50 && rr.width >= 180) break;
-            row = row.parentElement;
-        }
-        if (!row || row === document.body) return;
-
-        const rr = row.getBoundingClientRect();
-        const midY = rr.top + rr.height / 2;
-
-        if (r.top < midY) return;
-
-        span.setAttribute('data-wap-blur', 'n');
-        span.setAttribute('data-wap-msg', '');
-        span.style.userSelect = 'none';
-        attachHover(span, 'msgBlurHandled');
+    // Fast query for last message containers and second row in chat list
+    paneSide.querySelectorAll('[data-testid="last-msg-status"], [data-testid="cell-frame-sub-title"], [data-testid="cell-frame-sub-title"] span').forEach(el => {
+        if (el.dataset.wapMsg) return;
+        el.setAttribute('data-wap-blur', 'n');
+        el.setAttribute('data-wap-msg', '');
+        el.style.userSelect = 'none';
+        attachHover(el, 'msgBlurHandled');
     });
 }
 
@@ -439,51 +1149,16 @@ function removeLastMsgBlur() {
 // ============================================
 // 7. CHATS BLUR (text messages inside open chat)
 // ============================================
-
-
 function applyChatsBlur() {
     if (!isExtensionEnabled || !isChatsBlurEnabled) { removeChatsBlur(); return; }
-    injectBlurStyles();
 
-    // HELPER: Upgraded to catch lazy-loaded images and ignore emojis safely
-    const containsMedia = (element) => {
-        // 1. Check for standard media tags
-        if (element.querySelector('video, canvas, audio')) return true;
-        
-        // 2. Check for images, strictly ignoring WhatsApp's native emojis
-        const hasRealImage = Array.from(element.querySelectorAll('img')).some(img => {
-            const src = img.src || '';
-            // Emojis contain 'emoji' or 'apple' in the URL. Everything else (stickers, photos) is real media.
-            return !src.includes('whatsapp.net/emoji/') && !src.includes('/img/apple/');
-        });
+    const mainEl = document.getElementById('main');
+    if (!mainEl) return;
 
-        // 3. Check for link preview thumbnails (which use CSS background images)
-        const hasBgImage = element.querySelector('div[style*="background-image"]');
-
-        return hasRealImage || hasBgImage;
-    };
-
-    // --- NEW: THE CLEANUP PASS ---
-    // If a message was previously blurred as text, but a lazy-loaded photo 
-    // suddenly popped in, instantly remove the text blur!
-    document.querySelectorAll('#main [data-wap-row]').forEach(el => {
-        if (el.tagName !== 'SPAN' && containsMedia(el)) {
-            el.removeAttribute('data-wap-blur');
-            el.removeAttribute('data-wap-row');
-            el.removeAttribute('data-wap-hov');
-        }
-    });
-
-    // 1. Target standard text messages and specific caption text
-    document.querySelectorAll('#main .copyable-text, #main span.selectable-text').forEach(el => {
+    // 1. Standard text message containers and spans
+    mainEl.querySelectorAll('.copyable-text, span.selectable-text, [data-testid="selectable-text"]').forEach(el => {
         if (el.dataset.wapRow) return;
-        if (el.closest('footer')) return; // Ignore the typing input box
-        
-        // Skip blurring this specific text wrapper if it's housing media
-        if (el.tagName !== 'SPAN' && containsMedia(el)) return;
-
-        const r = el.getBoundingClientRect();
-        if (r.width === 0 || r.height === 0) return;
+        if (el.closest('footer')) return; // Ignore typing input
 
         el.setAttribute('data-wap-blur', 'n');
         el.setAttribute('data-wap-row', '');
@@ -491,31 +1166,25 @@ function applyChatsBlur() {
         attachHover(el, 'chatRowHandled');
     });
 
-    // 2. Fallback for outer message bubbles
-    document.querySelectorAll('#main [data-testid="msg-container"]').forEach(container => {
-        if (container.dataset.wapRow) return;
-        if (container.closest('footer')) return;
-        
-        // If the bubble contains media, DO NOT apply Chat Blur to the whole box.
-        if (containsMedia(container)) return;
+    // 2. Fallback for message row text nodes with dir="ltr" or dir="rtl"
+    mainEl.querySelectorAll('div[role="row"] span[dir="ltr"], div[role="row"] span[dir="rtl"]').forEach(el => {
+        if (el.dataset.wapRow) return;
+        if (el.closest('footer') || el.closest('header')) return;
+        if (el.closest('[data-testid="cell-frame-title"]') || el.closest('[data-testid*="author"]')) return;
 
-        const hasText = container.querySelector('.copyable-text, span[dir]');
-        if (!hasText) return;
-        if (container.querySelector('[data-wap-row]')) return; 
-
-        const r = container.getBoundingClientRect();
-        if (r.width === 0 || r.height === 0) return;
-
-        container.setAttribute('data-wap-blur', 'n');
-        container.setAttribute('data-wap-row', '');
-        attachHover(container, 'chatRowHandled');
+        el.setAttribute('data-wap-blur', 'n');
+        el.setAttribute('data-wap-row', '');
+        el.style.userSelect = 'none';
+        attachHover(el, 'chatRowHandled');
     });
 }
+
 function removeChatsBlur() {
     document.querySelectorAll('[data-wap-row]').forEach(el => {
         el.removeAttribute('data-wap-blur');
         el.removeAttribute('data-wap-hov');
         el.removeAttribute('data-wap-row');
+        el.style.userSelect = '';
     });
 }
 
@@ -524,24 +1193,29 @@ function removeChatsBlur() {
 // ============================================
 function applyMediaBlur() {
     if (!isExtensionEnabled || !isMediaBlurEnabled) { removeMediaBlur(); return; }
-    injectBlurStyles();
 
-    document.querySelectorAll('#main img[src^="blob:"], #main img[src^="data:image/"]').forEach(img => {
-        if (img.width > 0 && img.width < 50) return; 
+    const mainEl = document.getElementById('main');
+    if (!mainEl) return;
+
+    mainEl.querySelectorAll('img[src^="blob:"], img[src^="data:image/"]').forEach(img => {
+        if (img.dataset.wapMedia || img.dataset.wapDp) return;
+        if (img.closest('[data-testid*="avatar"]') || (img.width > 0 && img.width < 50)) return;
         img.setAttribute('data-wap-blur', 'n');
         img.setAttribute('data-wap-media', '');
         attachHover(img, 'mediaBlurHandled');
     });
 
-    document.querySelectorAll('#main video').forEach(video => {
+    mainEl.querySelectorAll('video, [data-testid="video-thumb"], [data-testid="media-canvas"]').forEach(video => {
+        if (video.dataset.wapMedia) return;
         video.setAttribute('data-wap-blur', 'n');
         video.setAttribute('data-wap-media', '');
         attachHover(video, 'mediaVideoHandled');
     });
 
-    document.querySelectorAll('#main div[style*="background-image"]').forEach(div => {
-        const r = div.getBoundingClientRect();
-        if (r.width < 50 || r.height < 50) return; 
+    mainEl.querySelectorAll('div[style*="background-image"]').forEach(div => {
+        if (div.dataset.wapMedia || div.dataset.wapDp) return;
+        // Avoid synchronous getBoundingClientRect reflow; use offsetWidth/offsetHeight
+        if (div.offsetWidth > 0 && (div.offsetWidth < 50 || div.offsetHeight < 50)) return;
         div.setAttribute('data-wap-blur', 'n');
         div.setAttribute('data-wap-media', '');
         attachHover(div, 'mediaBgHandled');
@@ -645,28 +1319,61 @@ function runAllBlur() {
     if (isInputBlurEnabled)   applyInputBlur();
 }
 
-// In content.js, update your startBlurring function:
+let blurScheduled = false;
+let lastBlurTime = 0;
+const BLUR_THROTTLE_MS = 50;
+
+function scheduleRunAllBlur() {
+    if (blurScheduled) return;
+    blurScheduled = true;
+
+    const now = (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
+    const timeSinceLast = now - lastBlurTime;
+
+    const execute = () => {
+        blurScheduled = false;
+        lastBlurTime = (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
+        runAllBlur();
+    };
+
+    if (timeSinceLast >= BLUR_THROTTLE_MS) {
+        if (typeof requestAnimationFrame === 'function') {
+            requestAnimationFrame(execute);
+        } else {
+            setTimeout(execute, 0);
+        }
+    } else {
+        const delay = BLUR_THROTTLE_MS - timeSinceLast;
+        setTimeout(() => {
+            if (typeof requestAnimationFrame === 'function') {
+                requestAnimationFrame(execute);
+            } else {
+                execute();
+            }
+        }, delay);
+    }
+}
+
 function startBlurring() {
     runAllBlur(); 
     if (observer) observer.disconnect();
 
     observer = new MutationObserver(() => {
-        clearTimeout(window.blurTimeout);
-        window.blurTimeout = setTimeout(runAllBlur, 120);
+        scheduleRunAllBlur();
     });
 
-    if (document.body) { 
-        observer.observe(document.body, {
+    const targetNode = document.body || document.documentElement;
+    if (targetNode) { 
+        observer.observe(targetNode, {
             childList: true,
             subtree: true,
             attributes: true,
-            // FIX: Added 'class' so we catch lazy-loaded images
-            attributeFilter: ['src', 'style', 'class'] 
+            attributeFilter: ['src', 'href', 'xlink:href', 'style', 'class'] 
         });
     }
 
     if (!window.blurInterval) {
-        window.blurInterval = setInterval(runAllBlur, 1000);
+        window.blurInterval = setInterval(runAllBlur, 1500);
     }
 }
 function stopBlurring() {
@@ -814,11 +1521,15 @@ document.addEventListener('keydown', (event) => {
     }
 });
 // ============================================
-// BUG FIX: WAIT FOR DOM TO LOAD
+// INITIALIZATION
 // ============================================
-// If we run loadSettings at "document_start", document.body is null and the observer crashes.
+// Start loading settings immediately at document_start so CSS rules are injected before WhatsApp Web paints
+loadSettings();
+
+// When DOM finishes loading, ensure lock screen and DOM-dependent blur passes run
 if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', loadSettings);
-} else {
-    loadSettings();
+    document.addEventListener('DOMContentLoaded', () => {
+        if (isWaLocked && isExtensionEnabled) showLockScreen();
+        checkAndToggleBlur();
+    });
 }
