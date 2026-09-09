@@ -38,9 +38,6 @@
   "profilePicBlurTitle": {
     "message": "Flouter photo de profil"
   },
-  "profilePicBlurDesc": {
-    "message": "Flouter la photo de profil dans le chat**"
-  },
   "userNameBlurTitle": {
     "message": "Flouter nom utilisateur/groupe"
   },

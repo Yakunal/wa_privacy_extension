@@ -22,7 +22,6 @@ function syncStealthToPage() {
 // ============================================
 let isExtensionEnabled       = true;
 let isDPBlurEnabled          = false;  // Profile Picture Blur        (storage: profilePictureBlur)
-let isIntenseBlurEnabled     = false;  // Blur DP In Chat             (storage: intenseBlurFeature)
 let isNameBlurEnabled        = false;  // User Name/Group Blur        (storage: intenseProfileBlur)
 let isLastMsgBlurEnabled     = false;  // Blur Last Message           (storage: blurLastMessage)
 let isChatsBlurEnabled       = false;  // Chats Blur (row)            (storage: userNameBlur)
@@ -79,13 +78,9 @@ function injectBlurStyles() {
         body[data-wap-whole-blur="true"] #app { filter: blur(${i}px) !important; transition: filter 0.3s ease !important; }
     `;
 
-    // 1. Profile Picture Blur (Chat list, Sidebar header, Active Chat Header, Drawers, Status, Dialogs)
-    if (isDPBlurEnabled || isIntenseBlurEnabled) {
-        const dpBlurPx = isIntenseBlurEnabled ? i : n;
-
-        // If DP Blur is enabled, blur profile pictures in chat list, headers, drawers, dialogs
-        if (isDPBlurEnabled) {
-            css += `
+    // 1. Profile Picture Blur (Chat list, Sidebar header, Active Chat Header, Drawers, Status, Dialogs, In-chat sender avatars)
+    if (isDPBlurEnabled) {
+        css += `
             /* Profile Pictures: PPS CDN, Meta CDNs, Chat list, Drawers, Status, Dialogs */
             img[src*="pps.whatsapp.net"]:not([data-wap-hov]),
             img[src*="whatsapp.net"]:not([data-wap-hov]),
@@ -328,62 +323,53 @@ function injectBlurStyles() {
                 filter: blur(0px) !important;
                 transition: filter 0.1s ease !important;
             }
-            `;
-        }
 
-        // Active Chat Header Profile Picture (blurred if DP Blur OR Intense Blur is enabled)
-        css += `
-        /* Active Chat Header Profile Picture */
-        #main header [data-testid="cell-frame-icon"] img,
-        #main header [data-testid="cell-frame-icon"] image,
-        #main header [data-testid*="avatar"] img,
-        #main header [data-testid*="avatar"] image,
-        #main header [data-testid*="status"] img,
-        #main header [data-testid*="status"] image,
-        #main header [data-testid="status-v3-avatar"] img,
-        #main header [data-testid="status-v3-avatar"] image,
-        #main header button[aria-label*="status" i] img,
-        #main header button[aria-label*="status" i] image,
-        #main header div[role="button"][aria-label*="status" i] img,
-        #main header div[role="button"][aria-label*="status" i] image,
-        #main header img[src*="whatsapp.net"],
-        #main header img[src*="fbcdn.net"],
-        #main header img[src^="blob:"],
-        #main header [data-testid="chat-avatar"] img,
-        #main header [data-testid="chat-avatar"] image,
-        #main header canvas,
-        #main header [data-testid="cell-frame-icon"] span[data-icon],
-        #main header span[data-icon*="default"],
-        #main header span[data-icon="avatar"],
-        #main header span[data-icon="avatar-ph"],
-        #main header span[data-icon="community"],
-        #main header span[data-icon="newsletter"],
-        #main header [data-testid="default-user"],
-        #main header [data-testid="default-group"] {
-            filter: blur(${dpBlurPx}px) !important;
-        }
+            /* Active Chat Header Profile Picture */
+            #main header [data-testid="cell-frame-icon"] img,
+            #main header [data-testid="cell-frame-icon"] image,
+            #main header [data-testid*="avatar"] img,
+            #main header [data-testid*="avatar"] image,
+            #main header [data-testid*="status"] img,
+            #main header [data-testid*="status"] image,
+            #main header [data-testid="status-v3-avatar"] img,
+            #main header [data-testid="status-v3-avatar"] image,
+            #main header button[aria-label*="status" i] img,
+            #main header button[aria-label*="status" i] image,
+            #main header div[role="button"][aria-label*="status" i] img,
+            #main header div[role="button"][aria-label*="status" i] image,
+            #main header img[src*="whatsapp.net"],
+            #main header img[src*="fbcdn.net"],
+            #main header img[src^="blob:"],
+            #main header [data-testid="chat-avatar"] img,
+            #main header [data-testid="chat-avatar"] image,
+            #main header canvas,
+            #main header [data-testid="cell-frame-icon"] span[data-icon],
+            #main header span[data-icon*="default"],
+            #main header span[data-icon="avatar"],
+            #main header span[data-icon="avatar-ph"],
+            #main header span[data-icon="community"],
+            #main header span[data-icon="newsletter"],
+            #main header [data-testid="default-user"],
+            #main header [data-testid="default-group"] {
+                filter: blur(${n}px) !important;
+            }
 
-        #main header [data-testid="cell-frame-icon"]:hover img,
-        #main header [data-testid="cell-frame-icon"]:hover image,
-        #main header [data-testid="cell-frame-icon"]:hover canvas,
-        #main header [data-testid="cell-frame-icon"]:hover svg,
-        #main header [data-testid*="avatar"]:hover img,
-        #main header [data-testid*="avatar"]:hover image,
-        #main header [data-testid*="avatar"]:hover svg,
-        #main header [data-testid="chat-avatar"]:hover img,
-        #main header [data-testid="chat-avatar"]:hover image,
-        #main header [role="button"]:hover img,
-        #main header [role="button"]:hover image {
-            filter: blur(0px) !important;
-            transition: filter 0.1s ease !important;
-        }
-        `;
+            #main header [data-testid="cell-frame-icon"]:hover img,
+            #main header [data-testid="cell-frame-icon"]:hover image,
+            #main header [data-testid="cell-frame-icon"]:hover canvas,
+            #main header [data-testid="cell-frame-icon"]:hover svg,
+            #main header [data-testid*="avatar"]:hover img,
+            #main header [data-testid*="avatar"]:hover image,
+            #main header [data-testid*="avatar"]:hover svg,
+            #main header [data-testid="chat-avatar"]:hover img,
+            #main header [data-testid="chat-avatar"]:hover image,
+            #main header [role="button"]:hover img,
+            #main header [role="button"]:hover image {
+                filter: blur(0px) !important;
+                transition: filter 0.1s ease !important;
+            }
 
-        // Profile Picture In Chat (Group sender avatars inside message containers)
-        if (isIntenseBlurEnabled || isDPBlurEnabled) {
-            const senderBlurPx = isIntenseBlurEnabled ? i : n;
-            css += `
-            /* Group message sender avatars */
+            /* Profile Picture In Chat (Group sender avatars inside message containers) */
             #main [data-testid="msg-container"] [data-testid*="avatar"] img,
             #main [data-testid="msg-container"] [data-testid*="avatar"] image,
             #main [data-testid="msg-container"] [data-testid*="avatar"] span[data-icon],
@@ -394,7 +380,7 @@ function injectBlurStyles() {
             #main [data-testid="avatar"] img,
             #main [data-testid="avatar"] image,
             #main [data-testid="avatar"] span[data-icon] {
-                filter: blur(${senderBlurPx}px) !important;
+                filter: blur(${n}px) !important;
             }
 
             #main [data-testid="msg-container"] [data-testid*="avatar"]:hover,
@@ -409,8 +395,7 @@ function injectBlurStyles() {
                 filter: blur(0px) !important;
                 transition: filter 0.1s ease !important;
             }
-            `;
-        }
+        `;
     }
 
     // 2. Chats Blur (In-chat text messages)
@@ -575,7 +560,7 @@ function injectBlurStyles() {
 // ============================================
 const loadSettings = () => {
     chrome.storage.local.get([
-        'extensionEnabled', 'profilePictureBlur', 'intenseBlurFeature',
+        'extensionEnabled', 'profilePictureBlur',
         'blurIntensity', 'lockWaToggle', 'lockInactivityFeature', 'inactivityTime',
         'intenseProfileBlur', 'blurLastMessage', 'userNameBlur', 'chatsBlur', 'blurOnIdle', 
         'mediaPreviewBlur', 'wholeWaIdleTime',
@@ -583,7 +568,6 @@ const loadSettings = () => {
     ], (result) => {
         isExtensionEnabled       = result.extensionEnabled !== false;
         isDPBlurEnabled          = result.profilePictureBlur === true;
-        isIntenseBlurEnabled     = result.intenseBlurFeature === true;
         isNameBlurEnabled        = result.intenseProfileBlur === true;
         isLastMsgBlurEnabled     = result.blurLastMessage === true;
         isChatsBlurEnabled       = result.userNameBlur === true;
@@ -651,9 +635,6 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     } else if (action === 'profilePictureBlur') {
         isDPBlurEnabled = enabled;
 
-    } else if (action === 'intenseBlurFeature') {
-        isIntenseBlurEnabled = enabled;
-
     } else if (action === 'intenseProfileBlur') {
         isNameBlurEnabled = enabled;
 
@@ -719,7 +700,7 @@ async function hashPassword(password) {
 function checkAndToggleBlur() {
     injectBlurStyles();
 
-    const anyBlurEnabled = isDPBlurEnabled || isIntenseBlurEnabled || isNameBlurEnabled || 
+    const anyBlurEnabled = isDPBlurEnabled || isNameBlurEnabled || 
                            isLastMsgBlurEnabled || isChatsBlurEnabled || isMediaBlurEnabled || isInputBlurEnabled;
 
     if (isExtensionEnabled && anyBlurEnabled) {
@@ -728,7 +709,7 @@ function checkAndToggleBlur() {
         stopBlurring();
     }
 
-    if (isExtensionEnabled && (isDPBlurEnabled || isIntenseBlurEnabled)) applyBlur();        else removeBlur();
+    if (isExtensionEnabled && isDPBlurEnabled) applyBlur();        else removeBlur();
     if (isExtensionEnabled && isNameBlurEnabled)                        applyNameBlur();    else removeNameBlur();
     if (isExtensionEnabled && isLastMsgBlurEnabled)                     applyLastMsgBlur(); else removeLastMsgBlur();
     if (isExtensionEnabled && isChatsBlurEnabled)                       applyChatsBlur();   else removeChatsBlur();
@@ -756,7 +737,7 @@ function attachHover(el, handledKey = 'privacyHandled') {
 // 4. PROFILE PICTURE BLUR
 // ============================================
 function applyBlur() {
-    if (!isExtensionEnabled || (!isDPBlurEnabled && !isIntenseBlurEnabled)) { removeBlur(); return; }
+    if (!isExtensionEnabled || !isDPBlurEnabled) { removeBlur(); return; }
 
     // 1. Profile picture images across WhatsApp Web (both <img> and SVG <image>)
     const imgSelectors = [
@@ -871,25 +852,8 @@ function applyBlur() {
             if (!isAvatar) return;
         }
 
-        let shouldBlur = false;
-        let blurType = 'n';
-
-        if (inHeader && inMain) {
-            // Active chat header avatar: blur if DP Blur OR Intense Blur is enabled
-            shouldBlur = isDPBlurEnabled || isIntenseBlurEnabled;
-            blurType = isIntenseBlurEnabled ? 'i' : 'n';
-        } else if (inMsg) {
-            // Group chat message sender avatar
-            shouldBlur = isIntenseBlurEnabled || isDPBlurEnabled;
-            blurType = isIntenseBlurEnabled ? 'i' : 'n';
-        } else {
-            // Chat list, sidebar header, drawers, status, dialogs
-            shouldBlur = isDPBlurEnabled;
-            blurType = 'n';
-        }
-
-        if (shouldBlur) {
-            img.setAttribute('data-wap-blur', blurType);
+        if (isDPBlurEnabled) {
+            img.setAttribute('data-wap-blur', 'n');
             img.setAttribute('data-wap-dp', '');
             attachHover(img);
 
@@ -932,7 +896,7 @@ function applyBlur() {
         'div[role="dialog"] [data-testid="cell-frame-icon"] span[data-icon*="default"]',
         'div[role="dialog"] span[data-icon*="default"]'
     ];
-    if (isDPBlurEnabled || isIntenseBlurEnabled) {
+    if (isDPBlurEnabled) {
         defaultSelectors.push(
             '#main header [data-testid="cell-frame-icon"] span[data-icon*="default"]',
             '#main header [data-testid="cell-frame-icon"] span[data-icon="avatar"]',
@@ -946,8 +910,7 @@ function applyBlur() {
     }
     document.querySelectorAll(defaultSelectors.join(', ')).forEach(el => {
         if (el.dataset.wapDp) return;
-        const inMain = el.closest('#main');
-        el.setAttribute('data-wap-blur', inMain && isIntenseBlurEnabled ? 'i' : 'n');
+        el.setAttribute('data-wap-blur', 'n');
         el.setAttribute('data-wap-dp', '');
         attachHover(el);
         const container = el.closest('[data-testid="cell-frame-icon"]') || el.closest('[data-testid*="avatar"]') || el.closest('[data-testid*="drawer"]');
@@ -973,8 +936,7 @@ function applyBlur() {
         const container = svg.closest('[data-testid="cell-frame-icon"]');
         if (container && (container.querySelector('img') || container.querySelector('image'))) return; // real photo exists; don't blur status ring
 
-        const inMain = svg.closest('#main');
-        svg.setAttribute('data-wap-blur', inMain && isIntenseBlurEnabled ? 'i' : 'n');
+        svg.setAttribute('data-wap-blur', 'n');
         svg.setAttribute('data-wap-dp', '');
         attachHover(svg);
         if (container && !container.dataset.avatarHoverHandled) {
@@ -1311,7 +1273,7 @@ function refreshInputBlur() {
 // 10. OBSERVER LIFECYCLE
 // ============================================
 function runAllBlur() {
-    if (isDPBlurEnabled || isIntenseBlurEnabled) applyBlur();
+    if (isDPBlurEnabled)      applyBlur();
     if (isNameBlurEnabled)    applyNameBlur();
     if (isLastMsgBlurEnabled) applyLastMsgBlur();
     if (isChatsBlurEnabled)   applyChatsBlur();

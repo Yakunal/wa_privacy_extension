@@ -38,9 +38,6 @@
   "profilePicBlurTitle": {
     "message": "プロフィール画像ぼかし"
   },
-  "profilePicBlurDesc": {
-    "message": "チャット内のプロフィール画像をぼかす"
-  },
   "userNameBlurTitle": {
     "message": "ユーザー名/グループ名ぼかし"
   },

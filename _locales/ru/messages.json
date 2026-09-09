@@ -38,9 +38,6 @@
   "profilePicBlurTitle": {
     "message": "Размытие фото профиля"
   },
-  "profilePicBlurDesc": {
-    "message": "Размыть фото профиля в чате**"
-  },
   "userNameBlurTitle": {
     "message": "Размытие имени/группы"
   },

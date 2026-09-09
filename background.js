@@ -5,8 +5,7 @@ chrome.runtime.onInstalled.addListener((details) => {
         chrome.storage.local.set({
             extensionEnabled: true,       
             blurIntensity: 7,             
-            profilePictureBlur: true,     
-            intenseBlurFeature: true      
+            profilePictureBlur: true     
         });
 
         // 2. Refresh any already-open WhatsApp tabs so scripts inject properly

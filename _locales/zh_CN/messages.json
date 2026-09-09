@@ -38,9 +38,6 @@
   "profilePicBlurTitle": {
     "message": "头像模糊"
   },
-  "profilePicBlurDesc": {
-    "message": "聊天中模糊头像**"
-  },
   "userNameBlurTitle": {
     "message": "用户名/群组模糊"
   },

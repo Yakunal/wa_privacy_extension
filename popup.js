@@ -114,7 +114,6 @@ function attachEventListeners() {
     if (profileBlurCheckbox) {
         profileBlurCheckbox.addEventListener('change', (e) => {
             handleToggleChange('profilePictureBlur', e.target.checked);
-            updateDependencyUI(e.target.checked); 
         });
     }
 
@@ -283,7 +282,7 @@ function attachEventListeners() {
 
     const otherCheckboxes = [
         'stealthHideOnline', 'stealthHideReceipts', 'stealthHideTyping',
-        'intenseBlurFeature', 'lockInactivityFeature',
+        'lockInactivityFeature',
         'intenseProfileBlur', 'userNameBlur', 'chatsBlur', 
         'mediaPreviewBlur', 'blurOnIdle' , 'blurLastMessage'
     ];
@@ -323,25 +322,6 @@ function attachEventListeners() {
 // ============================================
 // LOGIC HANDLERS
 // ============================================
-
-function updateDependencyUI(isMainProfileBlurOn) {
-    const intenseCheckbox = document.getElementById('intenseBlurFeature');
-    const intenseContainer = intenseCheckbox?.closest('.mini-checkbox');
-    
-    if (intenseCheckbox && intenseContainer) {
-        if (isMainProfileBlurOn) {
-            intenseCheckbox.disabled = false;
-            intenseContainer.style.opacity = '1';
-            intenseContainer.style.cursor = 'pointer';
-        } else {
-            intenseCheckbox.disabled = true;
-            intenseCheckbox.checked = false; 
-            intenseContainer.style.opacity = '0.4';
-            intenseContainer.style.cursor = 'not-allowed';
-            handleToggleChange('intenseBlurFeature', false);
-        }
-    }
-}
 
 function handlePowerButton() {
     chrome.storage.local.get(['extensionEnabled', 'lockWaToggle', 'waPasswordHash'], async (result) => {
@@ -437,7 +417,7 @@ function loadSavedSettings() {
         updatePowerButtonUI(extensionEnabled);
 
         const ids = [
-            'profilePictureBlur', 'intenseBlurFeature', 'lockInactivityFeature',
+            'profilePictureBlur', 'lockInactivityFeature',
             'lockWaToggle', 'intenseProfileBlur', 'userNameBlur', 
             'chatsBlur', 'mediaPreviewBlur', 'blurOnIdle', 'blurLastMessage',
             'stealthHideOnline', 'stealthHideReceipts', 'stealthHideTyping'
@@ -450,8 +430,6 @@ function loadSavedSettings() {
 
         const intensity = document.getElementById('blurIntensity');
         if (intensity) intensity.value = result.blurIntensity || 5;
-
-        updateDependencyUI(!!result.profilePictureBlur);
 
         const inactivityText = document.getElementById('inactivityText');
         if (inactivityText) {

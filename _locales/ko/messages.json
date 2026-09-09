@@ -38,9 +38,6 @@
   "profilePicBlurTitle": {
     "message": "프로필 사진 블러"
   },
-  "profilePicBlurDesc": {
-    "message": "채팅에서 프로필 사진 블러**"
-  },
   "userNameBlurTitle": {
     "message": "사용자 이름/그룹 블러"
   },
