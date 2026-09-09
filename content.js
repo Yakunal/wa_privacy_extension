@@ -83,9 +83,9 @@ function injectBlurStyles() {
         css += `
             /* Profile Pictures: PPS CDN, Meta CDNs, Chat list, Drawers, Status, Dialogs */
             img[src*="pps.whatsapp.net"]:not([data-wap-hov]),
-            img[src*="whatsapp.net"]:not([data-wap-hov]),
-            img[src*="fbcdn.net"]:not([data-wap-hov]),
-            img[src^="blob:"]:not([data-wap-hov]),
+            img[src*="whatsapp.net"]:not([data-wap-hov]):not(#main [data-testid="msg-container"] img:not([data-testid*="avatar"]):not([data-testid="avatar"])),
+            img[src*="fbcdn.net"]:not([data-wap-hov]):not(#main [data-testid="msg-container"] img:not([data-testid*="avatar"]):not([data-testid="avatar"])),
+            img[src^="blob:"]:not([data-wap-hov]):not(#main [data-testid="msg-container"] img:not([data-testid*="avatar"]):not([data-testid="avatar"])),
             image[href*="whatsapp.net"]:not([data-wap-hov]),
             image[href*="fbcdn.net"]:not([data-wap-hov]),
             image[href^="blob:"]:not([data-wap-hov]),
@@ -325,32 +325,32 @@ function injectBlurStyles() {
             }
 
             /* Active Chat Header Profile Picture */
-            #main header [data-testid="cell-frame-icon"] img,
-            #main header [data-testid="cell-frame-icon"] image,
-            #main header [data-testid*="avatar"] img,
-            #main header [data-testid*="avatar"] image,
-            #main header [data-testid*="status"] img,
-            #main header [data-testid*="status"] image,
-            #main header [data-testid="status-v3-avatar"] img,
-            #main header [data-testid="status-v3-avatar"] image,
-            #main header button[aria-label*="status" i] img,
-            #main header button[aria-label*="status" i] image,
-            #main header div[role="button"][aria-label*="status" i] img,
-            #main header div[role="button"][aria-label*="status" i] image,
-            #main header img[src*="whatsapp.net"],
-            #main header img[src*="fbcdn.net"],
-            #main header img[src^="blob:"],
-            #main header [data-testid="chat-avatar"] img,
-            #main header [data-testid="chat-avatar"] image,
-            #main header canvas,
-            #main header [data-testid="cell-frame-icon"] span[data-icon],
-            #main header span[data-icon*="default"],
-            #main header span[data-icon="avatar"],
-            #main header span[data-icon="avatar-ph"],
-            #main header span[data-icon="community"],
-            #main header span[data-icon="newsletter"],
-            #main header [data-testid="default-user"],
-            #main header [data-testid="default-group"] {
+            #main header [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            #main header [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            #main header [data-testid*="avatar"] img:not([data-wap-hov]),
+            #main header [data-testid*="avatar"] image:not([data-wap-hov]),
+            #main header [data-testid*="status"] img:not([data-wap-hov]),
+            #main header [data-testid*="status"] image:not([data-wap-hov]),
+            #main header [data-testid="status-v3-avatar"] img:not([data-wap-hov]),
+            #main header [data-testid="status-v3-avatar"] image:not([data-wap-hov]),
+            #main header button[aria-label*="status" i] img:not([data-wap-hov]),
+            #main header button[aria-label*="status" i] image:not([data-wap-hov]),
+            #main header div[role="button"][aria-label*="status" i] img:not([data-wap-hov]),
+            #main header div[role="button"][aria-label*="status" i] image:not([data-wap-hov]),
+            #main header img[src*="whatsapp.net"]:not([data-wap-hov]),
+            #main header img[src*="fbcdn.net"]:not([data-wap-hov]),
+            #main header img[src^="blob:"]:not([data-wap-hov]),
+            #main header [data-testid="chat-avatar"] img:not([data-wap-hov]),
+            #main header [data-testid="chat-avatar"] image:not([data-wap-hov]),
+            #main header canvas:not([data-wap-hov]),
+            #main header [data-testid="cell-frame-icon"] span[data-icon]:not([data-wap-hov]),
+            #main header span[data-icon*="default"]:not([data-wap-hov]),
+            #main header span[data-icon="avatar"]:not([data-wap-hov]),
+            #main header span[data-icon="avatar-ph"]:not([data-wap-hov]),
+            #main header span[data-icon="community"]:not([data-wap-hov]),
+            #main header span[data-icon="newsletter"]:not([data-wap-hov]),
+            #main header [data-testid="default-user"]:not([data-wap-hov]),
+            #main header [data-testid="default-group"]:not([data-wap-hov]) {
                 filter: blur(${n}px) !important;
             }
 
@@ -358,40 +358,62 @@ function injectBlurStyles() {
             #main header [data-testid="cell-frame-icon"]:hover image,
             #main header [data-testid="cell-frame-icon"]:hover canvas,
             #main header [data-testid="cell-frame-icon"]:hover svg,
+            #main header [data-testid="cell-frame-icon"]:hover span,
+            #main header [data-testid="cell-frame-icon"]:hover [data-testid="default-user"],
+            #main header [data-testid="cell-frame-icon"]:hover [data-testid="default-group"],
             #main header [data-testid*="avatar"]:hover img,
             #main header [data-testid*="avatar"]:hover image,
             #main header [data-testid*="avatar"]:hover svg,
+            #main header [data-testid*="avatar"]:hover span,
             #main header [data-testid="chat-avatar"]:hover img,
             #main header [data-testid="chat-avatar"]:hover image,
+            #main header [data-testid="chat-avatar"]:hover span,
             #main header [role="button"]:hover img,
-            #main header [role="button"]:hover image {
+            #main header [role="button"]:hover image,
+            #main header [role="button"]:hover span,
+            #main header [role="button"]:hover [data-testid="default-user"],
+            #main header [role="button"]:hover [data-testid="default-group"] {
                 filter: blur(0px) !important;
                 transition: filter 0.1s ease !important;
             }
 
             /* Profile Picture In Chat (Group sender avatars inside message containers) */
-            #main [data-testid="msg-container"] [data-testid*="avatar"] img,
-            #main [data-testid="msg-container"] [data-testid*="avatar"] image,
-            #main [data-testid="msg-container"] [data-testid*="avatar"] span[data-icon],
-            #main [data-testid="msg-container"] [data-testid*="avatar"] canvas,
-            #main .message-in [data-testid*="avatar"] img,
-            #main .message-in [data-testid*="avatar"] image,
-            #main .message-in [data-testid*="avatar"] span[data-icon],
-            #main [data-testid="avatar"] img,
-            #main [data-testid="avatar"] image,
-            #main [data-testid="avatar"] span[data-icon] {
+            #main [data-testid="msg-container"] [data-testid*="avatar"] img:not([data-wap-hov]),
+            #main [data-testid="msg-container"] [data-testid*="avatar"] image:not([data-wap-hov]),
+            #main [data-testid="msg-container"] [data-testid*="avatar"] span[data-icon]:not([data-wap-hov]),
+            #main [data-testid="msg-container"] [data-testid*="avatar"] canvas:not([data-wap-hov]),
+            #main [data-testid="msg-container"] [data-testid*="avatar"] svg:not([data-wap-hov]),
+            #main [data-testid="msg-container"] [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            #main [data-testid="msg-container"] [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            #main .message-in [data-testid*="avatar"] img:not([data-wap-hov]),
+            #main .message-in [data-testid*="avatar"] image:not([data-wap-hov]),
+            #main .message-in [data-testid*="avatar"] span[data-icon]:not([data-wap-hov]),
+            #main .message-in [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
+            #main .message-in [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            #main [data-testid="avatar"] img:not([data-wap-hov]),
+            #main [data-testid="avatar"] image:not([data-wap-hov]),
+            #main [data-testid="avatar"] span[data-icon]:not([data-wap-hov]) {
                 filter: blur(${n}px) !important;
             }
 
             #main [data-testid="msg-container"] [data-testid*="avatar"]:hover,
-            #main [data-testid="msg-container"] [data-testid*="avatar"] img:hover,
-            #main [data-testid="msg-container"] [data-testid*="avatar"] image:hover,
+            #main [data-testid="msg-container"] [data-testid*="avatar"]:hover img,
+            #main [data-testid="msg-container"] [data-testid*="avatar"]:hover image,
+            #main [data-testid="msg-container"] [data-testid*="avatar"]:hover span,
+            #main [data-testid="msg-container"] [data-testid*="avatar"]:hover canvas,
+            #main [data-testid="msg-container"] [data-testid*="avatar"]:hover svg,
+            #main [data-testid="msg-container"] [data-testid="cell-frame-icon"]:hover img,
+            #main [data-testid="msg-container"] [data-testid="cell-frame-icon"]:hover image,
             #main .message-in [data-testid*="avatar"]:hover,
-            #main .message-in [data-testid*="avatar"] img:hover,
-            #main .message-in [data-testid*="avatar"] image:hover,
+            #main .message-in [data-testid*="avatar"]:hover img,
+            #main .message-in [data-testid*="avatar"]:hover image,
+            #main .message-in [data-testid*="avatar"]:hover span,
+            #main .message-in [data-testid="cell-frame-icon"]:hover img,
+            #main .message-in [data-testid="cell-frame-icon"]:hover image,
             #main [data-testid="avatar"]:hover,
-            #main [data-testid="avatar"] img:hover,
-            #main [data-testid="avatar"] image:hover {
+            #main [data-testid="avatar"]:hover img,
+            #main [data-testid="avatar"]:hover image,
+            #main [data-testid="avatar"]:hover span {
                 filter: blur(0px) !important;
                 transition: filter 0.1s ease !important;
             }
@@ -789,8 +811,12 @@ function applyBlur() {
         '#main header img[src^="blob:"]',
         '#main [data-testid="msg-container"] [data-testid*="avatar"] img',
         '#main [data-testid="msg-container"] [data-testid*="avatar"] image',
+        '#main [data-testid="msg-container"] [data-testid="cell-frame-icon"] img',
+        '#main [data-testid="msg-container"] [data-testid="cell-frame-icon"] image',
         '#main .message-in [data-testid*="avatar"] img',
         '#main .message-in [data-testid*="avatar"] image',
+        '#main .message-in [data-testid="cell-frame-icon"] img',
+        '#main .message-in [data-testid="cell-frame-icon"] image',
         '#main [data-testid="avatar"] img',
         '#main [data-testid="avatar"] image',
         'header [role="button"] img',
@@ -848,7 +874,12 @@ function applyBlur() {
 
         // Shared chat media photos should NOT be treated as DP
         if (inMsg) {
-            const isAvatar = img.closest('[data-testid*="avatar"]') || (imgWidth > 0 && imgWidth <= 40) || isMetaCdn;
+            if (img.closest('[data-testid="image-thumb"]') || img.closest('[data-testid="media-canvas"]')) return;
+            const isAvatar = img.closest('[data-testid*="avatar"]') || 
+                             img.closest('[data-testid="avatar"]') || 
+                             img.closest('[data-testid="cell-frame-icon"]') || 
+                             (imgWidth > 0 && imgWidth <= 40) || 
+                             src.includes('pps.whatsapp.net');
             if (!isAvatar) return;
         }
 
@@ -905,7 +936,9 @@ function applyBlur() {
             '#main header [data-testid="cell-frame-icon"] span[data-icon="newsletter"]',
             '#main header [data-testid="default-user"]',
             '#main header [data-testid="default-group"]',
-            '#main [data-testid="msg-container"] [data-testid*="avatar"] span[data-icon]'
+            '#main [data-testid="msg-container"] [data-testid*="avatar"] span[data-icon]',
+            '#main .message-in [data-testid*="avatar"] span[data-icon]',
+            '#main [data-testid="avatar"] span[data-icon]'
         );
     }
     document.querySelectorAll(defaultSelectors.join(', ')).forEach(el => {
@@ -930,7 +963,7 @@ function applyBlur() {
     });
 
     // 3. Fallback for SVG placeholders inside cell-frame-icon (ONLY if no photo img/image exists)
-    document.querySelectorAll('#pane-side [data-testid="cell-frame-icon"] svg, header [data-testid="cell-frame-icon"] svg').forEach(svg => {
+    document.querySelectorAll('#pane-side [data-testid="cell-frame-icon"] svg, header [data-testid="cell-frame-icon"] svg, #main [data-testid="msg-container"] [data-testid*="avatar"] svg, #main .message-in [data-testid*="avatar"] svg').forEach(svg => {
         if (svg.dataset.wapDp) return;
         if (svg.querySelector('image')) return; // handled by image selector
         const container = svg.closest('[data-testid="cell-frame-icon"]');
@@ -955,7 +988,7 @@ function applyBlur() {
     });
 
     // 4. Avatar Canvases & Background-images
-    document.querySelectorAll('#pane-side canvas, header canvas, #pane-side [data-testid="cell-frame-icon"] canvas, [data-testid*="drawer"] canvas').forEach(canvas => {
+    document.querySelectorAll('#pane-side canvas, header canvas, #pane-side [data-testid="cell-frame-icon"] canvas, [data-testid*="drawer"] canvas, #main [data-testid="msg-container"] [data-testid*="avatar"] canvas, #main .message-in [data-testid*="avatar"] canvas').forEach(canvas => {
         if (canvas.dataset.wapDp) return;
         if (canvas.width > 150 || canvas.height > 150) return;
         canvas.setAttribute('data-wap-blur', 'n');
@@ -977,7 +1010,7 @@ function applyBlur() {
         }
     });
 
-    document.querySelectorAll('#pane-side [data-testid="cell-frame-icon"] div[style*="background-image"], header div[style*="background-image"], [data-testid*="drawer"] [data-testid="cell-frame-icon"] div[style*="background-image"]').forEach(div => {
+    document.querySelectorAll('#pane-side [data-testid="cell-frame-icon"] div[style*="background-image"], header div[style*="background-image"], [data-testid*="drawer"] [data-testid="cell-frame-icon"] div[style*="background-image"], #main [data-testid="msg-container"] [data-testid*="avatar"] div[style*="background-image"], #main .message-in [data-testid*="avatar"] div[style*="background-image"]').forEach(div => {
         if (div.dataset.wapDp) return;
         div.setAttribute('data-wap-blur', 'n');
         div.setAttribute('data-wap-dp', '');
