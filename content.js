@@ -60,7 +60,7 @@ function injectBlurStyles() {
         if (target) target.appendChild(el);
     }
     if (!isExtensionEnabled) {
-        el.textContent = '';
+        if (el.textContent !== '') el.textContent = '';
         return;
     }
 
@@ -563,18 +563,45 @@ function injectBlurStyles() {
     // 6. Text Input Blur
     if (isInputBlurEnabled) {
         css += `
-        #main footer [contenteditable="true"]:not(:focus):not(:hover) {
+        /* Compose inputs when idle (not focused, not focused within, not hovered) */
+        #main footer [contenteditable="true"]:not(:focus):not(:focus-within):not(:hover),
+        #main footer div[role="textbox"]:not(:focus):not(:focus-within):not(:hover),
+        #main footer [data-testid="conversation-compose-box-input"]:not(:focus):not(:focus-within):not(:hover),
+        footer [data-testid="conversation-compose-box-input"]:not(:focus):not(:focus-within):not(:hover),
+        footer [contenteditable="true"]:not(:focus):not(:focus-within):not(:hover),
+        footer div[role="textbox"]:not(:focus):not(:focus-within):not(:hover) {
             filter: blur(${n}px) !important;
+            transition: filter 0.15s ease !important;
         }
+
+        /* Compose inputs when focused, active typing, or hovering to peek */
         #main footer [contenteditable="true"]:focus,
-        #main footer [contenteditable="true"]:hover {
+        #main footer [contenteditable="true"]:focus-within,
+        #main footer [contenteditable="true"]:hover,
+        #main footer div[role="textbox"]:focus,
+        #main footer div[role="textbox"]:focus-within,
+        #main footer div[role="textbox"]:hover,
+        #main footer [data-testid="conversation-compose-box-input"]:focus,
+        #main footer [data-testid="conversation-compose-box-input"]:focus-within,
+        #main footer [data-testid="conversation-compose-box-input"]:hover,
+        footer [data-testid="conversation-compose-box-input"]:focus,
+        footer [data-testid="conversation-compose-box-input"]:focus-within,
+        footer [data-testid="conversation-compose-box-input"]:hover,
+        footer [contenteditable="true"]:focus,
+        footer [contenteditable="true"]:focus-within,
+        footer [contenteditable="true"]:hover,
+        footer div[role="textbox"]:focus,
+        footer div[role="textbox"]:focus-within,
+        footer div[role="textbox"]:hover {
             filter: blur(0px) !important;
-            transition: filter 0.1s ease !important;
+            transition: filter 0.15s ease !important;
         }
         `;
     }
 
-    el.textContent = css;
+    if (el.textContent !== css) {
+        el.textContent = css;
+    }
 }
 
 // ============================================
@@ -867,6 +894,8 @@ function applyBlur() {
 
         // Skip tiny emoji or status icons if not PPS/Meta CDN
         if (imgWidth > 0 && imgWidth < 20 && !isMetaCdn) return;
+        // Skip any icons, emojis, or avatars in compose footer
+        if (img.closest('footer')) return;
 
         const inHeader = img.closest('header');
         const inMain = img.closest('#main');
@@ -1194,6 +1223,7 @@ function applyMediaBlur() {
 
     mainEl.querySelectorAll('img[src^="blob:"], img[src^="data:image/"]').forEach(img => {
         if (img.dataset.wapMedia || img.dataset.wapDp) return;
+        if (img.closest('footer')) return;
         if (img.closest('[data-testid*="avatar"]') || (img.width > 0 && img.width < 50)) return;
         img.setAttribute('data-wap-blur', 'n');
         img.setAttribute('data-wap-media', '');
@@ -1202,6 +1232,7 @@ function applyMediaBlur() {
 
     mainEl.querySelectorAll('video, [data-testid="video-thumb"], [data-testid="media-canvas"]').forEach(video => {
         if (video.dataset.wapMedia) return;
+        if (video.closest('footer')) return;
         video.setAttribute('data-wap-blur', 'n');
         video.setAttribute('data-wap-media', '');
         attachHover(video, 'mediaVideoHandled');
@@ -1209,6 +1240,7 @@ function applyMediaBlur() {
 
     mainEl.querySelectorAll('div[style*="background-image"]').forEach(div => {
         if (div.dataset.wapMedia || div.dataset.wapDp) return;
+        if (div.closest('footer')) return;
         // Avoid synchronous getBoundingClientRect reflow; use offsetWidth/offsetHeight
         if (div.offsetWidth > 0 && (div.offsetWidth < 50 || div.offsetHeight < 50)) return;
         div.setAttribute('data-wap-blur', 'n');
@@ -1228,78 +1260,187 @@ function removeMediaBlur() {
 // ============================================
 // 9. TEXT INPUT BLUR
 // ============================================
+const INPUT_SELECTORS = [
+    '#main footer [contenteditable="true"]',
+    '#main footer div[role="textbox"]',
+    '#main footer [data-testid="conversation-compose-box-input"]',
+    'footer [data-testid="conversation-compose-box-input"]',
+    'footer [contenteditable="true"]',
+    'footer div[role="textbox"]'
+];
+const INPUT_SELECTOR_STRING = INPUT_SELECTORS.join(', ');
+
 function applyInputBlur() {
     if (!isExtensionEnabled || !isInputBlurEnabled) { removeInputBlur(); return; }
     injectBlurStyles();
 
-    const input = document.querySelector('#main footer [contenteditable="true"]');
-    if (!input) return;
-    if (input.dataset.wapInputBlur) return;
+    const candidates = Array.from(document.querySelectorAll(INPUT_SELECTOR_STRING));
+    if (!candidates || candidates.length === 0) return;
 
-    input.dataset.wapInputBlur = 'true';
-    let typingMode = false; 
+    // Filter out buttons or ancestors if nested matching elements exist, targeting the leaf input elements
+    const inputs = candidates.filter(el =>
+        !el.closest('button, [role="button"]') &&
+        !el.matches('button, [role="button"]') &&
+        !el.querySelector(INPUT_SELECTOR_STRING)
+    );
 
-    const doBlur = () => {
-        const ratio = blurIntensityValue / 10;
-        const n = (MAX_NORMAL_BLUR * ratio).toFixed(1);
-        input.style.filter = `blur(${n}px)`;
-        input.style.transition = 'filter 0.2s ease';
-    };
+    inputs.forEach(input => {
+        if (input.dataset.wapInputBlur) return;
+        input.dataset.wapInputBlur = 'true';
 
-    const doClear = () => {
-        input.style.filter = 'blur(0px)';
-    };
+        let isFocused = false;
+        let isHovered = false;
 
-    const onMouseEnter = () => {
-        if (typingMode) return; 
-        doClear();
-    };
+        const doBlur = () => {
+            const ratio = blurIntensityValue / 10;
+            const n = (MAX_NORMAL_BLUR * ratio).toFixed(1);
+            input.style.filter = `blur(${n}px)`;
+            input.style.transition = 'filter 0.15s ease';
+        };
 
-    const onMouseLeave = () => {
-        typingMode = false; 
-        doBlur();
-    };
+        const doClear = () => {
+            input.style.filter = 'blur(0px)';
+            input.style.transition = 'filter 0.15s ease';
+        };
 
-    const onFocus = () => {
-        typingMode = true;  
-        doBlur();
-    };
+        const onMouseEnter = () => {
+            isHovered = true;
+            input._wapIsHovered = true;
+            doClear();
+        };
 
-    input.addEventListener('mouseenter', onMouseEnter);
-    input.addEventListener('mouseleave', onMouseLeave);
-    input.addEventListener('focus',      onFocus);
+        const onMouseLeave = () => {
+            isHovered = false;
+            input._wapIsHovered = false;
+            // If the element is currently focused (user is actively typing), DO NOT re-blur
+            const currentlyFocused = isFocused ||
+                document.activeElement === input ||
+                input.contains(document.activeElement);
+            if (currentlyFocused) {
+                return;
+            }
+            doBlur();
+        };
 
-    doBlur();
+        const onFocus = () => {
+            isFocused = true;
+            input._wapIsFocused = true;
+            // MUST unblur so the user can clearly see what they are typing
+            doClear();
+        };
 
-    input._wapMouseEnterHandler = onMouseEnter;
-    input._wapMouseLeaveHandler = onMouseLeave;
-    input._wapFocusHandler      = onFocus;
+        const onBlur = (event) => {
+            // If focus is still within input or its child nodes, do not blur
+            if (event && event.relatedTarget && (event.relatedTarget === input || input.contains(event.relatedTarget))) {
+                return;
+            }
+            if (document.activeElement === input || input.contains(document.activeElement)) {
+                return;
+            }
+            isFocused = false;
+            input._wapIsFocused = false;
+            // If mouse is still hovering over the input, stay unblurred (peek)
+            let currentlyHovered = isHovered;
+            try {
+                if (typeof input.matches === 'function' && input.matches(':hover')) {
+                    currentlyHovered = true;
+                }
+            } catch (e) {}
+            if (currentlyHovered) {
+                return;
+            }
+            doBlur();
+        };
+
+        input.addEventListener('mouseenter', onMouseEnter);
+        input.addEventListener('mouseleave', onMouseLeave);
+        input.addEventListener('focus',      onFocus);
+        input.addEventListener('blur',       onBlur);
+        input.addEventListener('focusin',    onFocus);
+        input.addEventListener('focusout',   onBlur);
+
+        input._wapMouseEnterHandler = onMouseEnter;
+        input._wapMouseLeaveHandler = onMouseLeave;
+        input._wapFocusHandler      = onFocus;
+        input._wapBlurHandler       = onBlur;
+
+        // Check current focus / hover state on mount or remount
+        const isCurrentlyFocused = document.activeElement === input || input.contains(document.activeElement);
+        let isCurrentlyHovered = false;
+        try {
+            isCurrentlyHovered = typeof input.matches === 'function' && input.matches(':hover');
+        } catch (e) {}
+
+        if (isCurrentlyFocused) {
+            isFocused = true;
+            input._wapIsFocused = true;
+            doClear();
+        } else if (isCurrentlyHovered) {
+            isHovered = true;
+            input._wapIsHovered = true;
+            doClear();
+        } else {
+            doBlur();
+        }
+    });
 }
 
 function removeInputBlur() {
-    const input = document.querySelector('#main footer [contenteditable="true"]');
-    if (input && input.dataset.wapInputBlur) {
+    const targets = new Set([
+        ...document.querySelectorAll('[data-wap-input-blur]'),
+        ...document.querySelectorAll(INPUT_SELECTOR_STRING)
+    ]);
+
+    targets.forEach(input => {
         input.style.filter = '';
         input.style.transition = '';
         if (input._wapMouseEnterHandler) input.removeEventListener('mouseenter', input._wapMouseEnterHandler);
         if (input._wapMouseLeaveHandler) input.removeEventListener('mouseleave', input._wapMouseLeaveHandler);
-        if (input._wapFocusHandler)      input.removeEventListener('focus',      input._wapFocusHandler);
+        if (input._wapFocusHandler) {
+            input.removeEventListener('focus',   input._wapFocusHandler);
+            input.removeEventListener('focusin', input._wapFocusHandler);
+        }
+        if (input._wapBlurHandler) {
+            input.removeEventListener('blur',     input._wapBlurHandler);
+            input.removeEventListener('focusout', input._wapBlurHandler);
+        }
         delete input.dataset.wapInputBlur;
+        input.removeAttribute('data-wap-input-blur');
         delete input._wapMouseEnterHandler;
         delete input._wapMouseLeaveHandler;
         delete input._wapFocusHandler;
-    }
+        delete input._wapBlurHandler;
+        delete input._wapIsFocused;
+        delete input._wapIsHovered;
+    });
 }
 
 function refreshInputBlur() {
     if (!isExtensionEnabled || !isInputBlurEnabled) return;
-    const input = document.querySelector('#main footer [contenteditable="true"]');
-    if (!input || !input.dataset.wapInputBlur) return;
     const ratio = blurIntensityValue / 10;
     const n = (MAX_NORMAL_BLUR * ratio).toFixed(1);
-    if (input.style.filter !== 'blur(0px)') {
-        input.style.filter = `blur(${n}px)`;
-    }
+
+    const candidates = Array.from(document.querySelectorAll(INPUT_SELECTOR_STRING));
+    candidates.forEach(input => {
+        if (!input.dataset.wapInputBlur) return;
+        const isCurrentlyFocused = input._wapIsFocused ||
+            document.activeElement === input ||
+            input.contains(document.activeElement);
+        let isCurrentlyHovered = input._wapIsHovered;
+        try {
+            if (typeof input.matches === 'function' && input.matches(':hover')) {
+                isCurrentlyHovered = true;
+            }
+        } catch (e) {}
+
+        if (!isCurrentlyFocused && !isCurrentlyHovered) {
+            input.style.filter = `blur(${n}px)`;
+            input.style.transition = 'filter 0.15s ease';
+        } else {
+            input.style.filter = 'blur(0px)';
+            input.style.transition = 'filter 0.15s ease';
+        }
+    });
 }
 
 // ============================================
