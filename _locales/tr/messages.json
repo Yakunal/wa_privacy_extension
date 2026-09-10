@@ -121,5 +121,8 @@
   },
   "reviewLaterBtn": {
     "message": "Sonra"
+  },
+  "versionText": {
+    "message": "version:1.5.0"
   }
 }

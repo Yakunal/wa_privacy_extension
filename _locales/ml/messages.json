@@ -121,5 +121,8 @@
   },
   "reviewLaterBtn": {
     "message": "പിന്നീട് അവലോകനം"
+  },
+  "versionText": {
+    "message": "version:1.5.0"
   }
 }

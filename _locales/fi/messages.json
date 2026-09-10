@@ -121,5 +121,8 @@
   },
   "reviewLaterBtn": {
     "message": "Myöhemmin"
+  },
+  "versionText": {
+    "message": "version:1.5.0"
   }
 }

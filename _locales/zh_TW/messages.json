@@ -121,5 +121,8 @@
   },
   "reviewLaterBtn": {
     "message": "稍後評論"
+  },
+  "versionText": {
+    "message": "version:1.5.0"
   }
 }

@@ -121,5 +121,8 @@
   },
   "reviewLaterBtn": {
     "message": "ਬਾਅਦ ਵਿੱਚ"
+  },
+  "versionText": {
+    "message": "version:1.5.0"
   }
 }

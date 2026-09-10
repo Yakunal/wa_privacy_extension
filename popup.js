@@ -92,6 +92,13 @@ function localizeUI() {
             element.textContent = translation;
         }
     });
+
+    const versionEl = document.querySelector('.version');
+    if (versionEl) {
+        const manifestVersion = chrome.runtime.getManifest()?.version || '1.5.0';
+        const translation = chrome.i18n.getMessage('versionText');
+        versionEl.textContent = translation || `version:${manifestVersion}`;
+    }
 }
 
 // ============================================
