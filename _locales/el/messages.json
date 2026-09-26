@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Λάθος Κωδικός Πρόσβασης!"
   },
-  "reviewPromptTitle": {
-    "message": "Απολαμβάνετε το WA Privacy;"
-  },
-  "reviewPromptDesc": {
-    "message": "Οι αξιολογήσεις σας μας βοηθούν να συντηρούμε αυτήν την επέκταση και να αναπτύσσουμε νέα εργαλεία απορρήτου. Διαρκεί λιγότερο από ένα λεπτό!"
-  },
-  "reviewNowBtn": {
-    "message": "Αξιολόγηση"
-  },
-  "reviewLaterBtn": {
-    "message": "Αργότερα"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

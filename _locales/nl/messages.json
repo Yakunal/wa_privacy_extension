@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Onjuist wachtwoord!"
   },
-  "reviewPromptTitle": {
-    "message": "Geniet je van WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Jouw beoordelingen helpen ons deze extensie te onderhouden en nieuwe privacytools te ontwikkelen. Het duurt minder dan een minuut!"
-  },
-  "reviewNowBtn": {
-    "message": "Nu beoordelen"
-  },
-  "reviewLaterBtn": {
-    "message": "Later beoordelen"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

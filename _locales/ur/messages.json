@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "غلط پاس ورڈ!"
   },
-  "reviewPromptTitle": {
-    "message": "WA پرائیویسی پسند آئی؟"
-  },
-  "reviewPromptDesc": {
-    "message": "آپ کی ریٹنگز ہمیں اس ایکسٹینشن کو برقرار رکھنے اور نئے پرائیویسی ٹولز بنانے میں مدد کرتی ہیں۔ اس میں ایک منٹ سے بھی کم وقت لگے گا!"
-  },
-  "reviewNowBtn": {
-    "message": "ریویو کریں"
-  },
-  "reviewLaterBtn": {
-    "message": "بعد میں"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

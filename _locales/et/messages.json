@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Vale parool!"
   },
-  "reviewPromptTitle": {
-    "message": "Meeldib WA Privaatsus?"
-  },
-  "reviewPromptDesc": {
-    "message": "Teie hinnangud aitavad meil seda laiendust hooldada ja uusi privaatsustööriistu luua. See võtab aega alla minuti!"
-  },
-  "reviewNowBtn": {
-    "message": "Hinda kohe"
-  },
-  "reviewLaterBtn": {
-    "message": "Hinda hiljem"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

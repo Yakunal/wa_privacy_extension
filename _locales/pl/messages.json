@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Nieprawidłowe hasło!"
   },
-  "reviewPromptTitle": {
-    "message": "Podoba Ci się WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Twoje oceny pomagają nam rozwijać to rozszerzenie i tworzyć nowe narzędzia prywatności. Zajmie to mniej niż minutę!"
-  },
-  "reviewNowBtn": {
-    "message": "Oceń teraz"
-  },
-  "reviewLaterBtn": {
-    "message": "Oceń później"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

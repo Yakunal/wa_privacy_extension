@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Погрешна лозинка!"
   },
-  "reviewPromptTitle": {
-    "message": "Уживате во WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Вашите оценки ни помагаат да ја одржуваме оваа екстензија и да градиме нови алатки за приватност. Потребна е помалку од една минута!"
-  },
-  "reviewNowBtn": {
-    "message": "Оцени сега"
-  },
-  "reviewLaterBtn": {
-    "message": "Оцени подоцна"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Napačno geslo!"
   },
-  "reviewPromptTitle": {
-    "message": "Vam je všeč Zasebnost WA?"
-  },
-  "reviewPromptDesc": {
-    "message": "Vaše ocene nam pomagajo vzdrževati to razširitev in razvijati nova orodja za zasebnost. Traja manj kot minuto!"
-  },
-  "reviewNowBtn": {
-    "message": "Oceni"
-  },
-  "reviewLaterBtn": {
-    "message": "Pozneje"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Неверный пароль!"
   },
-  "reviewPromptTitle": {
-    "message": "Нравится WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Ваши оценки помогают нам поддерживать это расширение и создавать новые инструменты конфиденциальности. Это займет меньше минуты!"
-  },
-  "reviewNowBtn": {
-    "message": "Оценить"
-  },
-  "reviewLaterBtn": {
-    "message": "Позже"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

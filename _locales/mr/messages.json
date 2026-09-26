@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "चुकीचा पासवर्ड!"
   },
-  "reviewPromptTitle": {
-    "message": "WA Privacy आवडले?"
-  },
-  "reviewPromptDesc": {
-    "message": "तुमच्या रेटिंगमुळे आम्हाला हे एक्स्टेंशन टिकवून ठेवण्यास आणि नवीन गोपनीयता साधने विकसित करण्यास मदत होते. याला एका मिनिटापेक्षा कमी वेळ लागतो!"
-  },
-  "reviewNowBtn": {
-    "message": "रेट करा"
-  },
-  "reviewLaterBtn": {
-    "message": "नंतर रेट करा"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

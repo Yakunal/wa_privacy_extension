@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Feil passord!"
   },
-  "reviewPromptTitle": {
-    "message": "Liker du WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Dine vurderinger hjelper oss å vedlikeholde utvidelsen og lage nye personvernverktøy. Det tar mindre enn ett minutt!"
-  },
-  "reviewNowBtn": {
-    "message": "Vurder nå"
-  },
-  "reviewLaterBtn": {
-    "message": "Vurder senere"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

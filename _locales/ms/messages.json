@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Kata Laluan Salah!"
   },
-  "reviewPromptTitle": {
-    "message": "Suka WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Penilaian anda membantu kami mengekalkan sambungan ini dan membina alat privasi baharu. Ia mengambil masa kurang daripada seminit!"
-  },
-  "reviewNowBtn": {
-    "message": "Nilai Sekarang"
-  },
-  "reviewLaterBtn": {
-    "message": "Nilai Kemudian"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

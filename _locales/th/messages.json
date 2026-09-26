@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "รหัสผ่านไม่ถูกต้อง!"
   },
-  "reviewPromptTitle": {
-    "message": "ชอบ WA Privacy ไหม?"
-  },
-  "reviewPromptDesc": {
-    "message": "คะแนนของคุณช่วยให้เราดูแลส่วนขยายนี้และสร้างเครื่องมือความเป็นส่วนตัวใหม่ๆ ใช้เวลาไม่ถึงนาที!"
-  },
-  "reviewNowBtn": {
-    "message": "ให้คะแนนเลย"
-  },
-  "reviewLaterBtn": {
-    "message": "ให้คะแนนทีหลัง"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

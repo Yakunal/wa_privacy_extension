@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "არასწორი პაროლი!"
   },
-  "reviewPromptTitle": {
-    "message": "მოგწონთ WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "თქვენი შეფასებები გვეხმარება გაფართოების შენარჩუნებასა და ახალი კონფიდენციალურობის ხელსაწყოების შექმნაში. ამას წუთზე ნაკლები დრო დასჭირდება!"
-  },
-  "reviewNowBtn": {
-    "message": "შეფასება"
-  },
-  "reviewLaterBtn": {
-    "message": "მოგვიანებით"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Mật khẩu không đúng!"
   },
-  "reviewPromptTitle": {
-    "message": "Bạn thích WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Đánh giá của bạn giúp chúng tôi duy trì tiện ích này và phát triển các công cụ bảo mật mới. Chỉ mất chưa đầy một phút!"
-  },
-  "reviewNowBtn": {
-    "message": "Đánh giá ngay"
-  },
-  "reviewLaterBtn": {
-    "message": "Đánh giá sau"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

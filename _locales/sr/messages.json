@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Pogrešna lozinka!"
   },
-  "reviewPromptTitle": {
-    "message": "Uživate u WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Vaše ocene nam pomažu da održavamo ovo proširenje i razvijamo nove alate za privatnost. Potrebno je manje od minuta!"
-  },
-  "reviewNowBtn": {
-    "message": "Oceni odmah"
-  },
-  "reviewLaterBtn": {
-    "message": "Oceni kasnije"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

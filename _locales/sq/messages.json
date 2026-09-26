@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Fjalëkalim i Gabuar!"
   },
-  "reviewPromptTitle": {
-    "message": "Po ju pëlqen WA Privatësia?"
-  },
-  "reviewPromptDesc": {
-    "message": "Vlerësimet tuaja na ndihmojnë të mirëmbajmë këtë shtesë dhe të ndërtojmë mjete të reja privatësie. Zgjat më pak se një minutë!"
-  },
-  "reviewNowBtn": {
-    "message": "Vlerëso Tani"
-  },
-  "reviewLaterBtn": {
-    "message": "Vlerëso Më Vonë"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

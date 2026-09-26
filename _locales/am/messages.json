@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "የተሳሳተ የይለፍ ቃል!"
   },
-  "reviewPromptTitle": {
-    "message": "WA Privacyን ወደውታል?"
-  },
-  "reviewPromptDesc": {
-    "message": "የእርስዎ ደረጃ አሰጣጦች ይህን ቅጥያ እንድንጠብቅና አዳዲስ የግላዊነት መሳሪያዎችን እንድንገነባ ይረዱናል። አንድ ደቂቃ እንኳን አይፈጅም!"
-  },
-  "reviewNowBtn": {
-    "message": "አሁን ይገምግሙ"
-  },
-  "reviewLaterBtn": {
-    "message": "በኋላ ይገምግሙ"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

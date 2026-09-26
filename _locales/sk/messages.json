@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Nesprávne heslo!"
   },
-  "reviewPromptTitle": {
-    "message": "Páči sa vám WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Vaše hodnotenia nám pomáhajú udržiavať toto rozšírenie a vytvárať nové nástroje na ochranu súkromia. Trvá to menej ako minútu!"
-  },
-  "reviewNowBtn": {
-    "message": "Ohodnotiť"
-  },
-  "reviewLaterBtn": {
-    "message": "Neskôr"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

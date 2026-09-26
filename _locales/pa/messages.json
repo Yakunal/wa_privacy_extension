@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "ਗਲਤ ਪਾਸਵਰਡ!"
   },
-  "reviewPromptTitle": {
-    "message": "WA Privacy ਦਾ ਆਨੰਦ ਮਾਣ ਰਹੇ ਹੋ?"
-  },
-  "reviewPromptDesc": {
-    "message": "ਤੁਹਾਡੀਆਂ ਰੇਟਿੰਗਾਂ ਇਸ ਐਕਸਟੈਂਸ਼ਨ ਨੂੰ ਬਣਾਈ ਰੱਖਣ ਅਤੇ ਨਵੇਂ ਗੋਪਨੀਯਤਾ ਟੂਲ ਬਣਾਉਣ ਵਿੱਚ ਸਾਡੀ ਮਦਦ ਕਰਦੀਆਂ ਹਨ। ਇਸ ਵਿੱਚ ਇੱਕ ਮਿੰਟ ਤੋਂ ਵੀ ਘੱਟ ਸਮਾਂ ਲੱਗਦਾ ਹੈ!"
-  },
-  "reviewNowBtn": {
-    "message": "ਸਮੀਖਿਆ ਕਰੋ"
-  },
-  "reviewLaterBtn": {
-    "message": "ਬਾਅਦ ਵਿੱਚ"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

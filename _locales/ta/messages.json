@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "தவறான கடவுச்சொல்!"
   },
-  "reviewPromptTitle": {
-    "message": "WA தனியுரிமை பிடித்திருக்கிறதா?"
-  },
-  "reviewPromptDesc": {
-    "message": "உங்கள் மதிப்பீடுகள் இந்த நீட்டிப்பை பராமரிக்கவும் புதிய தனியுரிமை கருவிகளை உருவாக்கவும் உதவுகின்றன. ஒரு நிமிடத்திற்கும் குறைவாகவே ஆகும்!"
-  },
-  "reviewNowBtn": {
-    "message": "மதிப்பாய்வு"
-  },
-  "reviewLaterBtn": {
-    "message": "பின்னர்"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

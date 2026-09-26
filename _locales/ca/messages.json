@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Contrasenya incorrecta!"
   },
-  "reviewPromptTitle": {
-    "message": "Gaudiu de WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Les vostres valoracions ens ajuden a mantenir aquesta extensió i a crear noves eines de privadesa. Triga menys d'un minut!"
-  },
-  "reviewNowBtn": {
-    "message": "Valora ara"
-  },
-  "reviewLaterBtn": {
-    "message": "Valora més tard"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

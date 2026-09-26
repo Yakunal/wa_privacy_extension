@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Neteisingas slaptažodis!"
   },
-  "reviewPromptTitle": {
-    "message": "Patinka WA Privatumas?"
-  },
-  "reviewPromptDesc": {
-    "message": "Jūsų įvertinimai padeda mums palaikyti šį plėtinį ir kurti naujus privatumo įrankius. Užtruksite mažiau nei minutę!"
-  },
-  "reviewNowBtn": {
-    "message": "Įvertinti"
-  },
-  "reviewLaterBtn": {
-    "message": "Vėliau"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

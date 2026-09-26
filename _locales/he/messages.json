@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "סיסמה שגויה!"
   },
-  "reviewPromptTitle": {
-    "message": "נהנים מ-WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "הדירוג שלכם עוזר לנו לתחזק את התוסף ולפתח כלי פרטיות חדשים. זה לוקח פחות מדקה!"
-  },
-  "reviewNowBtn": {
-    "message": "דרג עכשיו"
-  },
-  "reviewLaterBtn": {
-    "message": "דרג מאוחר יותר"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

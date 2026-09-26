@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Yanlış Şifre!"
   },
-  "reviewPromptTitle": {
-    "message": "WA Privacy'yi Beğeniyor musunuz?"
-  },
-  "reviewPromptDesc": {
-    "message": "Puanlarınız bu eklentiyi sürdürmemize ve yeni gizlilik araçları geliştirmemize yardımcı oluyor. Bir dakikadan az sürer!"
-  },
-  "reviewNowBtn": {
-    "message": "İncele"
-  },
-  "reviewLaterBtn": {
-    "message": "Sonra"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

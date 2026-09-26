@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "비밀번호가 틀렸습니다!"
   },
-  "reviewPromptTitle": {
-    "message": "WA Privacy가 마음에 드시나요?"
-  },
-  "reviewPromptDesc": {
-    "message": "회원님의 평가는 이 확장 프로그램 유지 및 새로운 개인 정보 보호 도구 개발에 도움이 됩니다. 1분도 채 걸리지 않습니다!"
-  },
-  "reviewNowBtn": {
-    "message": "평가하기"
-  },
-  "reviewLaterBtn": {
-    "message": "나중에"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

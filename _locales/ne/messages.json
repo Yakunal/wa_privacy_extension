@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "गलत पासवर्ड!"
   },
-  "reviewPromptTitle": {
-    "message": "WA गोपनीयता मन पर्दैछ?"
-  },
-  "reviewPromptDesc": {
-    "message": "तपाईंको मूल्याङ्कनले हामीलाई यो एक्सटेन्सन कायम राख्न र नयाँ गोपनीयता उपकरणहरू बनाउन मद्दत गर्छ। यसलाई एक मिनेट भन्दा कम लाग्छ!"
-  },
-  "reviewNowBtn": {
-    "message": "समीक्षा गर्नुहोस्"
-  },
-  "reviewLaterBtn": {
-    "message": "पछि समीक्षा"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

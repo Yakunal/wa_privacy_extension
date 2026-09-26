@@ -6,33 +6,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 1. RUN LOCALIZATION ENGINE ---
     localizeUI();
 
-    // --- 2. CHECK REVIEW ELIGIBILITY SYSTEM ---
+    // --- 2. CHECK WHATSAPP TABS ---
     const normalUi = document.getElementById('normal-ui');
     const notOpenUi = document.getElementById('not-open-ui');
-    const reviewUi = document.getElementById('review-ui');
-
-    chrome.storage.local.get(['reviewStatus', 'nextReviewTimestamp', 'installTimestamp'], (res) => {
-        const now = Date.now();
-        
-        // Setup initial install timestamp if it doesn't exist (triggers review panel after 3 days)
-      // Setup initial install timestamp (triggers review panel after 1 HOUR)
-        if (!res.installTimestamp) {
-            chrome.storage.local.set({ installTimestamp: now, nextReviewTimestamp: now + (60 * 60 * 1000) });
-            checkWhatsAppTabs();
-            return;
-        }
-
-        if (res.reviewStatus === 'completed') {
-            checkWhatsAppTabs();
-        } else if (res.nextReviewTimestamp && now >= res.nextReviewTimestamp) {
-            // Display the review screen instead of settings
-            if (normalUi) normalUi.style.display = 'none';
-            if (notOpenUi) notOpenUi.style.display = 'none';
-            if (reviewUi) reviewUi.style.display = 'flex';
-        } else {
-            checkWhatsAppTabs();
-        }
-    });
 
     function checkWhatsAppTabs() {
         chrome.tabs.query({ url: "*://web.whatsapp.com/*" }, (tabs) => {
@@ -46,29 +22,8 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- 3. REVIEW SCREEN BUTTON INTERACTION LOGIC ---
-    const reviewNowBtn = document.getElementById('review-now-btn');
-    const reviewLaterBtn = document.getElementById('review-later-btn');
+    checkWhatsAppTabs();
 
-    if (reviewNowBtn) {
-        reviewNowBtn.addEventListener('click', () => {
-            chrome.storage.local.set({ reviewStatus: 'completed' }, () => {
-                chrome.tabs.create({ url: 'https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf/reviews' });
-                if (reviewUi) reviewUi.style.display = 'none';
-                checkWhatsAppTabs();
-            });
-        });
-    }
-if (reviewLaterBtn) {
-        reviewLaterBtn.addEventListener('click', () => {
-            // Prompt again in exactly 3 days
-            const targetTime = Date.now() + (3 * 24 * 60 * 60 * 1000);
-            chrome.storage.local.set({ reviewStatus: 'later', nextReviewTimestamp: targetTime }, () => {
-                if (reviewUi) reviewUi.style.display = 'none';
-                checkWhatsAppTabs();
-            });
-        });
-    }
     // Event listener for the "Open WhatsApp Web" button
     const openWaBtn = document.getElementById('open-wa-btn');
     if (openWaBtn) {
@@ -95,7 +50,7 @@ function localizeUI() {
 
     const versionEl = document.querySelector('.version');
     if (versionEl) {
-        const manifestVersion = chrome.runtime.getManifest()?.version || '1.5.0';
+        const manifestVersion = chrome.runtime.getManifest()?.version || '1.6.0';
         const translation = chrome.i18n.getMessage('versionText');
         versionEl.textContent = translation || `version:${manifestVersion}`;
     }

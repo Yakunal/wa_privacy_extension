@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Mot de passe incorrect !"
   },
-  "reviewPromptTitle": {
-    "message": "Vous aimez WA Privacy ?"
-  },
-  "reviewPromptDesc": {
-    "message": "Vos évaluations nous aident à maintenir cette extension et à développer de nouveaux outils de confidentialité. Cela prend moins d'une minute !"
-  },
-  "reviewNowBtn": {
-    "message": "Noter"
-  },
-  "reviewLaterBtn": {
-    "message": "Plus tard"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

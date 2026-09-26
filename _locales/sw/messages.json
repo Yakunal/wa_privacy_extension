@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Nenosiri Si Sahihi!"
   },
-  "reviewPromptTitle": {
-    "message": "Unafurahia WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Ukadiriaji wako hutusaidia kudumisha kiendelezi hiki na kuunda zana mpya za faragha. Inachukua chini ya dakika moja!"
-  },
-  "reviewNowBtn": {
-    "message": "Kagua Sasa"
-  },
-  "reviewLaterBtn": {
-    "message": "Kagua Baadaye"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

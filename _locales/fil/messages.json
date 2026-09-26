@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Maling Password!"
   },
-  "reviewPromptTitle": {
-    "message": "Nasisiyahan sa WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Ang iyong mga rating ay nakakatulong sa amin na mapanatili ang extension na ito at makabuo ng mga bagong tool sa privacy. Wala pang isang minuto!"
-  },
-  "reviewNowBtn": {
-    "message": "Review Ngayon"
-  },
-  "reviewLaterBtn": {
-    "message": "Review Mamaya"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

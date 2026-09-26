@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "ভুল পাসওয়ার্ড!"
   },
-  "reviewPromptTitle": {
-    "message": "WA Privacy উপভোগ করছেন?"
-  },
-  "reviewPromptDesc": {
-    "message": "আপনার রেটিং আমাদের এই এক্সটেনশনটি উন্নত করতে এবং নতুন গোপনীয়তা টুল তৈরি করতে সাহায্য করে। এক মিনিটেরও কম সময় লাগবে!"
-  },
-  "reviewNowBtn": {
-    "message": "এখন রেটিং দিন"
-  },
-  "reviewLaterBtn": {
-    "message": "পরে রেটিং দিন"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

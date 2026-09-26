@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "తప్పు పాస్‌వర్డ్!"
   },
-  "reviewPromptTitle": {
-    "message": "WA గోప్యతను ఆస్వాదిస్తున్నారా?"
-  },
-  "reviewPromptDesc": {
-    "message": "మీ రేటింగ్‌లు ఈ ఎక్స్‌టెన్షన్‌ను నిర్వహించడానికి, కొత్త గోప్యతా సాధనాలను రూపొందించడానికి మాకు సహాయపడతాయి. నిమిషం లోపే పూర్తవుతుంది!"
-  },
-  "reviewNowBtn": {
-    "message": "సమీక్షించు"
-  },
-  "reviewLaterBtn": {
-    "message": "తర్వాత"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

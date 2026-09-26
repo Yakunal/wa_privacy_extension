@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Senha Incorreta!"
   },
-  "reviewPromptTitle": {
-    "message": "Gostando do WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Suas avaliações nos ajudam a manter esta extensão e a criar novas ferramentas de privacidade. Leva menos de um minuto!"
-  },
-  "reviewNowBtn": {
-    "message": "Avaliar"
-  },
-  "reviewLaterBtn": {
-    "message": "Depois"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

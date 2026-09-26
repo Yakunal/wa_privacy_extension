@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "തെറ്റായ പാസ്‌വേഡ്!"
   },
-  "reviewPromptTitle": {
-    "message": "WA Privacy ഇഷ്ടപ്പെട്ടോ?"
-  },
-  "reviewPromptDesc": {
-    "message": "നിങ്ങളുടെ റേറ്റിംഗുകൾ ഈ എക്സ്റ്റൻഷൻ നിലനിർത്താനും പുതിയ സ്വകാര്യതാ ടൂളുകൾ നിർമ്മിക്കാനും ഞങ്ങളെ സഹായിക്കുന്നു. ഒരു മിനിറ്റിൽ താഴെ മതി!"
-  },
-  "reviewNowBtn": {
-    "message": "ഇപ്പോൾ അവലോകനം"
-  },
-  "reviewLaterBtn": {
-    "message": "പിന്നീട് അവലോകനം"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

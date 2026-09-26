@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "වැරදි මුරපදය!"
   },
-  "reviewPromptTitle": {
-    "message": "WA Privacy භුක්ති විඳිනවාද?"
-  },
-  "reviewPromptDesc": {
-    "message": "ඔබගේ ශ්‍රේණිගත කිරීම් මෙම දිගුව පවත්වා ගැනීමටත්, නව පෞද්ගලිකත්ව මෙවලම් තැනීමටත් අපට උපකාරී වේ. එයට විනාඩියකටත් අඩු කාලයක් ගතවේ!"
-  },
-  "reviewNowBtn": {
-    "message": "දැන් සමාලෝචනය කරන්න"
-  },
-  "reviewLaterBtn": {
-    "message": "පසුව සමාලෝචනය කරන්න"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

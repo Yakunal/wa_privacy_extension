@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Parolă Incorectă!"
   },
-  "reviewPromptTitle": {
-    "message": "Îți place WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Evaluările tale ne ajută să menținem această extensie și să creăm noi instrumente de confidențialitate. Durează mai puțin de un minut!"
-  },
-  "reviewNowBtn": {
-    "message": "Evaluează"
-  },
-  "reviewLaterBtn": {
-    "message": "Mai târziu"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

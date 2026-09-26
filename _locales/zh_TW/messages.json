@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "密碼不正確！"
   },
-  "reviewPromptTitle": {
-    "message": "喜歡 WA Privacy 嗎？"
-  },
-  "reviewPromptDesc": {
-    "message": "您的評分有助於我們維護此擴充功能並開發新的隱私工具。只需不到一分鐘！"
-  },
-  "reviewNowBtn": {
-    "message": "立即評論"
-  },
-  "reviewLaterBtn": {
-    "message": "稍後評論"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

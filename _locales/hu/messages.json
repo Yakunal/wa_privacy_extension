@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Helytelen jelszó!"
   },
-  "reviewPromptTitle": {
-    "message": "Tetszik a WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Értékeléseid segítenek fenntartani ezt a kiegészítőt és új adatvédelmi eszközöket fejleszteni. Kevesebb mint egy percet vesz igénybe!"
-  },
-  "reviewNowBtn": {
-    "message": "Értékelés"
-  },
-  "reviewLaterBtn": {
-    "message": "Később"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

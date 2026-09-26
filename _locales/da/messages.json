@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "Forkert adgangskode!"
   },
-  "reviewPromptTitle": {
-    "message": "Nyder du WA Privacy?"
-  },
-  "reviewPromptDesc": {
-    "message": "Dine bedømmelser hjælper os med at vedligeholde denne udvidelse og udvikle nye privatlivsværktøjer. Det tager mindre end et minut!"
-  },
-  "reviewNowBtn": {
-    "message": "Anmeld nu"
-  },
-  "reviewLaterBtn": {
-    "message": "Senere"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }

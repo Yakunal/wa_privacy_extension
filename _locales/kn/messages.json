@@ -110,19 +110,7 @@
   "lockScreenError": {
     "message": "ತಪ್ಪಾದ ಪಾಸ್‌ವರ್ಡ್!"
   },
-  "reviewPromptTitle": {
-    "message": "WA ಗೌಪ್ಯತೆ ಇಷ್ಟವಾಯಿತೇ?"
-  },
-  "reviewPromptDesc": {
-    "message": "ನಿಮ್ಮ ರೇಟಿಂಗ್‌ಗಳು ಈ ವಿಸ್ತರಣೆಯನ್ನು ನಿರ್ವಹಿಸಲು ಮತ್ತು ಹೊಸ ಗೌಪ್ಯತೆ ಸಾಧನಗಳನ್ನು ನಿರ್ಮಿಸಲು ನಮಗೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ. ಇದು ಒಂದು ನಿಮಿಷಕ್ಕಿಂತ ಕಡಿಮೆ ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ!"
-  },
-  "reviewNowBtn": {
-    "message": "ಈಗ ವಿಮರ್ಶಿಸಿ"
-  },
-  "reviewLaterBtn": {
-    "message": "ನಂತರ ವಿಮರ್ಶಿಸಿ"
-  },
   "versionText": {
-    "message": "version:1.5.0"
+    "message": "version:1.6.0"
   }
 }
