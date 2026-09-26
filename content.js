@@ -21,11 +21,11 @@ function syncStealthToPage() {
 // STATE VARIABLES
 // ============================================
 let isExtensionEnabled       = true;
-let isDPBlurEnabled          = false;  // Profile Picture Blur        (storage: profilePictureBlur)
+let isDPBlurEnabled          = true;   // Profile Picture Blur        (storage: profilePictureBlur)
 let isNameBlurEnabled        = false;  // User Name/Group Blur        (storage: intenseProfileBlur)
-let isLastMsgBlurEnabled     = false;  // Blur Last Message           (storage: blurLastMessage)
-let isChatsBlurEnabled       = false;  // Chats Blur (row)            (storage: userNameBlur)
-let isMediaBlurEnabled       = false;  // Media Preview Blur          (storage: chatsBlur)
+let isLastMsgBlurEnabled     = true;   // Blur Last Message           (storage: blurLastMessage)
+let isChatsBlurEnabled       = true;   // Chats Blur (row)            (storage: userNameBlur)
+let isMediaBlurEnabled       = true;   // Media Preview Blur          (storage: chatsBlur)
 let isInputBlurEnabled       = false;  // Text Input Blur             (storage: blurOnIdle)
 let isWholeWaBlurIdleEnabled = false;  // Whole WA Idle Blur          (storage: mediaPreviewBlur)
 let blurIntensityValue       = 5;
@@ -616,11 +616,11 @@ const loadSettings = () => {
         'stealthHideOnline', 'stealthHideReceipts', 'stealthHideTyping'
     ], (result) => {
         isExtensionEnabled       = result.extensionEnabled !== false;
-        isDPBlurEnabled          = result.profilePictureBlur === true;
+        isDPBlurEnabled          = result.profilePictureBlur !== undefined ? result.profilePictureBlur === true : true;
         isNameBlurEnabled        = result.intenseProfileBlur === true;
-        isLastMsgBlurEnabled     = result.blurLastMessage === true;
-        isChatsBlurEnabled       = result.userNameBlur === true;
-        isMediaBlurEnabled       = result.chatsBlur === true;
+        isLastMsgBlurEnabled     = result.blurLastMessage !== undefined ? result.blurLastMessage === true : true;
+        isChatsBlurEnabled       = result.userNameBlur !== undefined ? result.userNameBlur === true : true;
+        isMediaBlurEnabled       = result.chatsBlur !== undefined ? result.chatsBlur === true : true;
         isInputBlurEnabled       = result.blurOnIdle === true;
         isWholeWaBlurIdleEnabled = result.mediaPreviewBlur === true; 
         blurIntensityValue       = result.blurIntensity !== undefined ? Number(result.blurIntensity) : 5;

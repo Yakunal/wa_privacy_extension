@@ -385,9 +385,17 @@ function loadSavedSettings() {
             'stealthHideOnline', 'stealthHideReceipts', 'stealthHideTyping'
         ];
 
+        const defaultTrueKeys = ['profilePictureBlur', 'userNameBlur', 'blurLastMessage', 'chatsBlur'];
+
         ids.forEach(id => {
             const el = document.getElementById(id);
-            if (el) el.checked = !!result[id];
+            if (el) {
+                if (result[id] !== undefined) {
+                    el.checked = !!result[id];
+                } else {
+                    el.checked = defaultTrueKeys.includes(id);
+                }
+            }
         });
 
         const intensity = document.getElementById('blurIntensity');
