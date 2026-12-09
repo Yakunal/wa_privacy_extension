@@ -1,116 +1,116 @@
 {
   "extName": {
-    "message": "Privasi WhatsApp Web: Kunci & Kabur Mesej"
+    "message": "WhatsApp Web ကိုယ်ရေးလုံခြုံမှု- ချတ်လော့ခ်နှင့် ဝေဝါးစေခြင်း"
   },
   "extDesc": {
-    "message": "Alat privasi WhatsApp Web 100% Percuma, Tiada Iklan. Kunci WhatsApp, kaburkan mesej & media, sembunyi menaip. Privasi chat anda terjamin!"
+    "message": "ကြော်ငြာမပါ 100% အခမဲ့ WhatsApp Web လုံခြုံရေးကိရိယာ။ ချတ်လော့ခ်ချပါ၊ စာနှင့်မီဒီယာဝေဝါးပြီး မောက်စ်တင်ကြည့်ပါ။"
   },
   "popupTitle": {
-    "message": "Tetapan Privasi"
+    "message": "ကိုယ်ရေးလုံခြုံမှု ဆက်တင်များ"
   },
   "madeWith": {
-    "message": "Dibuat Dengan ❤️"
+    "message": "❤️ ဖြင့် ဖန်တီးသည်"
   },
   "waNotFoundTitle": {
-    "message": "WhatsApp Tidak Ditemui"
+    "message": "WhatsApp မတွေ့ပါ"
   },
   "waNotFoundDesc": {
-    "message": "Buka WhatsApp Web untuk guna sambungan ini & kawal privasi anda."
+    "message": "ဤ extension ကိုအသုံးပြုရန် WhatsApp Web ကိုဖွင့်ပါ။"
   },
   "openWaBtn": {
-    "message": "Buka WhatsApp Web"
+    "message": "WhatsApp Web ဖွင့်ရန်"
   },
   "mainTitle": {
-    "message": "Privasi WA"
+    "message": "WA Privacy"
   },
   "lockWaTitle": {
-    "message": "Kunci WA (Ctrl+Shift+L)"
+    "message": "WA လော့ခ်ချရန် (Ctrl+Shift+L)"
   },
   "lockInactivity": {
-    "message": "Kunci Selepas Tidak Aktif"
+    "message": "မလှုပ်ရှားပါက လော့ခ်ချရန်"
   },
   "customTime": {
-    "message": "Masa Tersuai"
+    "message": "စိတ်ကြိုက်အချိန်"
   },
   "blurIntensityTitle": {
-    "message": "Intensiti Kabur"
+    "message": "ဝေဝါးမှု ပြင်းအား"
   },
   "profilePicBlurTitle": {
-    "message": "Kabur Gambar Profil"
+    "message": "ပရိုဖိုင်ပုံ ဝေဝါးရန်"
   },
   "userNameBlurTitle": {
-    "message": "Kabur Nama Pengguna/Kumpulan"
+    "message": "အမည်/အဖွဲ့အမည် ဝေဝါးရန်"
   },
   "blurLastMsgTitle": {
-    "message": "Kabur Mesej Terakhir"
+    "message": "နောက်ဆုံးစာ ဝေဝါးရန်"
   },
   "chatsBlurTitle": {
-    "message": "Kabur Chat"
+    "message": "ချတ်စာများ ဝေဝါးရန်"
   },
   "mediaPreviewBlurTitle": {
-    "message": "Kabur Pratonton Media"
+    "message": "မီဒီယာ ဝေဝါးရန်"
   },
   "blurWholeWaTitle": {
-    "message": "Kabur Seluruh WA Semasa Terbiar"
+    "message": "မသုံးချိန် WA တစ်ခုလုံး ဝေဝါးရန်"
   },
   "idleTimeText": {
-    "message": "Masa Terbiar (5s)"
+    "message": "စောင့်ဆိုင်းချိန် (5s)"
   },
   "textInputBlurTitle": {
-    "message": "Kabur Input Teks"
+    "message": "စာရိုက်ကွက် ဝေဝါးရန်"
   },
   "reviewBtn": {
-    "message": "Nilaikan Kami"
+    "message": "သုံးသပ်ချက်ပေးရန်"
   },
   "supportBtn": {
-    "message": "Sokong Pembangunan❤️"
+    "message": "ဖန်တီးမှုကို ပံ့ပိုးရန်❤️"
   },
   "promptCustomIdle": {
-    "message": "Sila masukkan masa terbiar yang dikehendaki (dalam minit):"
+    "message": "လိုချင်သော စောင့်ဆိုင်းချိန် (မိနစ်) ထည့်ပါ-"
   },
   "errorValidNumber": {
-    "message": "Sila masukkan nombor minit yang sah."
+    "message": "မှန်ကန်သော မိနစ်အရေအတွက် ထည့်ပါ။"
   },
   "lockInactivityBase": {
-    "message": "Kunci Selepas Tidak Aktif"
+    "message": "မလှုပ်ရှားပါက လော့ခ်ချရန်"
   },
   "promptCustomIdleSeconds": {
-    "message": "Masukkan masa terbiar dalam minit (cth., 0.5 untuk 30s, 1 untuk 1m):"
+    "message": "စောင့်ဆိုင်းချိန် မိနစ်ဖြင့်ထည့်ပါ (ဥပမာ 30s အတွက် 0.5)-"
   },
   "idleTimeBase": {
-    "message": "Masa Terbiar"
+    "message": "စောင့်ဆိုင်းချိန်"
   },
   "promptSetPass": {
-    "message": "Tetapkan kata laluan Kunci WhatsApp baharu anda:"
+    "message": "WhatsApp လော့ခ် စကားဝှက်အသစ် သတ်မှတ်ပါ-"
   },
   "promptConfirmPass": {
-    "message": "Sahkan kata laluan baharu anda:"
+    "message": "စကားဝှက်အသစ်ကို ထပ်မံအတည်ပြုပါ-"
   },
   "errorPassMismatch": {
-    "message": "Kata laluan tidak sepadan! Kunci tidak diaktifkan."
+    "message": "စကားဝှက်များ မတူညီပါ! လော့ခ်မဖွင့်နိုင်ပါ။"
   },
   "promptDisableLock": {
-    "message": "Masukkan kata laluan anda untuk nyahaktifkan Kunci WhatsApp:"
+    "message": "WhatsApp လော့ခ်ပိတ်ရန် စကားဝှက်ထည့်ပါ-"
   },
   "errorWrongPass": {
-    "message": "Kata laluan salah!"
+    "message": "စကားဝှက် မှားယွင်းနေပါသည်!"
   },
   "promptDisableExt": {
-    "message": "Masukkan kata laluan anda untuk nyahaktifkan sambungan:"
+    "message": "Extension ပိတ်ရန် စကားဝှက်ထည့်ပါ-"
   },
   "lockScreenTitle": {
-    "message": "WhatsApp Dikunci"
+    "message": "WhatsApp လော့ခ်ချထားသည်"
   },
   "lockScreenPlaceholder": {
-    "message": "Masukkan Kata Laluan"
+    "message": "စကားဝှက်ထည့်ပါ"
   },
   "lockScreenBtn": {
-    "message": "Nyahkunci"
+    "message": "လော့ခ်ဖွင့်ရန်"
   },
   "lockScreenError": {
-    "message": "Kata Laluan Salah!"
+    "message": "စကားဝှက် မှားနေပါသည်!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

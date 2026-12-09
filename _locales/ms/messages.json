@@ -3,7 +3,7 @@
     "message": "Kunci & Kabur WhatsApp Web: Privasi Sembang"
   },
   "extDesc": {
-    "message": "Alat privasi WhatsApp Web percuma, tanpa iklan. Kunci WhatsApp, kaburkan mesej & media, dedah dengan hover, sembunyi menaip. UI bersih."
+    "message": "Alat privasi WhatsApp Web percuma, tanpa iklan. Kunci WhatsApp, kaburkan mesej & media, dedah dengan hover. UI bersih."
   },
   "popupTitle": {
     "message": "Tetapan Privasi"
@@ -111,6 +111,6 @@
     "message": "Kata Laluan Salah!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

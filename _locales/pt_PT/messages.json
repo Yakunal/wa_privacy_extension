@@ -3,7 +3,7 @@
     "message": "WhatsApp Web: Bloqueio & Desfoque de Chats"
   },
   "extDesc": {
-    "message": "Grátis, sem anúncios. Privacidade para WhatsApp Web. Bloqueie, desfoque mensagens/media, revele ao passar o rato. Esconda 'a escrever'."
+    "message": "Grátis, sem anúncios. Privacidade para WhatsApp Web: bloqueie, desfoque mensagens e média, e revele ao passar o rato."
   },
   "popupTitle": {
     "message": "Definições de Privacidade"
@@ -111,6 +111,6 @@
     "message": "Palavra-passe Incorreta!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

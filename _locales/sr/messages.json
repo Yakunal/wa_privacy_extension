@@ -3,7 +3,7 @@
     "message": "WhatsApp Web Privatnost: Zaključaj, Zamuti Ćaskanje"
   },
   "extDesc": {
-    "message": "Besplatan alat za privatnost WhatsApp Weba, bez reklama. Zaključaj WhatsApp, zamuti poruke/medije, otkrij prelaskom miša, sakrij kucanje."
+    "message": "Besplatan alat za privatnost WhatsApp Weba, bez reklama. Zaključaj WhatsApp, zamuti poruke/medije i otkrij prelaskom miša."
   },
   "popupTitle": {
     "message": "Podešavanja privatnosti"
@@ -111,6 +111,6 @@
     "message": "Pogrešna lozinka!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

@@ -3,7 +3,7 @@
     "message": "Faragha WhatsApp Web: Ficha Gumzo, Funga WA"
   },
   "extDesc": {
-    "message": "Bure kabisa, hakuna matangazo. Zana ya faragha ya WhatsApp Web. Funga WhatsApp, ficha ujumbe na media, fichua kwa kupitisha, ficha unapoandika."
+    "message": "Zana ya faragha ya WhatsApp Web bila matangazo. Funga WhatsApp, tia ukungu ujumbe na media, fichua kwa kupitisha kipanya."
   },
   "popupTitle": {
     "message": "Mipangilio ya Faragha"
@@ -111,6 +111,6 @@
     "message": "Nenosiri Si Sahihi!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

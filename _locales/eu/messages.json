@@ -3,7 +3,7 @@
     "message": "WhatsApp Web Pribatutasuna: Blokeatu eta Lausotu"
   },
   "extDesc": {
-    "message": "WhatsApp Web-erako doako pribatutasun tresna. Blokeatu WhatsApp, lausotu mezuak eta multimedia, ezkutatu idazketa. Erraza eta iragarkirik gabe."
+    "message": "WhatsApp Web-erako pribatutasun tresna librea. Blokeatu WhatsApp, lausotu mezuak eta media, eta erakutsi kurtsorearekin."
   },
   "popupTitle": {
     "message": "Pribatutasun Ezarpenak"
@@ -111,6 +111,6 @@
     "message": "Pasahitz Okerra!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

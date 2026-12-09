@@ -75,8 +75,47 @@ body {
     font-size: 9px;
     color: #ffffff;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    height: 20px;
+    height: 22px;
     flex-shrink: 0;
+}
+
+.version {
+    color: rgba(255, 255, 255, 0.55);
+    font-weight: 500;
+    letter-spacing: 0.2px;
+}
+
+.github-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: #24292F;
+    border: 1px solid #444C56;
+    color: #FFFFFF;
+    font-size: 9px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    line-height: 1;
+}
+
+.github-pill .star-glyph {
+    color: #F5C451;
+    font-size: 9.5px;
+    transition: transform 0.2s ease, text-shadow 0.2s ease;
+}
+
+.github-pill:hover {
+    background: #30363D;
+    border-color: rgba(245, 196, 81, 0.6);
+    box-shadow: 0 0 8px rgba(245, 196, 81, 0.18);
+}
+
+.github-pill:hover .star-glyph {
+    transform: scale(1.15);
+    text-shadow: 0 0 6px rgba(245, 196, 81, 0.7);
 }
 
 .header {
@@ -144,7 +183,7 @@ body {
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-    height: 39px;
+    min-height: 39px;
     flex-shrink: 0;
 }
 

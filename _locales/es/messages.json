@@ -3,7 +3,7 @@
     "message": "Privacidad WhatsApp Web: Bloquear Chat, Difuminar Mensajes"
   },
   "extDesc": {
-    "message": "Herramienta de privacidad para WhatsApp Web. Bloquea WhatsApp, difumina mensajes y medios, revela al pasar el ratón. ¡Gratis y sin anuncios!"
+    "message": "Privacidad para WhatsApp Web gratis y sin anuncios. Bloquea WhatsApp, difumina mensajes y medios, revela al pasar el ratón."
   },
   "popupTitle": {
     "message": "Ajustes de Privacidad"
@@ -111,6 +111,6 @@
     "message": "¡Contraseña Incorrecta!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

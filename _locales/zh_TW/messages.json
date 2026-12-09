@@ -3,7 +3,7 @@
     "message": "WhatsApp Web 隱私：鎖定聊天、模糊訊息"
   },
   "extDesc": {
-    "message": "100% 免費、無廣告的 WhatsApp Web 隱私工具。鎖定 WhatsApp、模糊訊息與媒體，懸停解模糊並隱藏打字狀態，介面簡潔。"
+    "message": "100% 免費、無廣告的 WhatsApp Web 隱私工具。鎖定螢幕、模糊訊息與媒體、模糊輸入框，懸停即可查看，介面簡潔。"
   },
   "popupTitle": {
     "message": "隱私設定"
@@ -45,7 +45,7 @@
     "message": "模糊最後訊息"
   },
   "chatsBlurTitle": {
-    "message": "聊天列表模糊"
+    "message": "聊天訊息模糊"
   },
   "mediaPreviewBlurTitle": {
     "message": "媒體預覽模糊"
@@ -111,6 +111,6 @@
     "message": "密碼不正確！"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

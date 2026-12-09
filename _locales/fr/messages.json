@@ -3,7 +3,7 @@
     "message": "Confidentialité WhatsApp Web: Verrou, Flou Messages & Médias"
   },
   "extDesc": {
-    "message": "Outil gratuit et sans pub pour la confidentialité WhatsApp Web. Verrouillez WhatsApp, floutez messages/médias, défloutez au survol, masquez la saisie."
+    "message": "Outil gratuit et sans pub pour WhatsApp Web. Verrouillez WhatsApp, floutez messages et médias, défloutez au survol."
   },
   "popupTitle": {
     "message": "Paramètres de confidentialité"
@@ -111,6 +111,6 @@
     "message": "Mot de passe incorrect !"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

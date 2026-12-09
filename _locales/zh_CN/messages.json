@@ -3,7 +3,7 @@
     "message": "WhatsApp网页版隐私助手：聊天加锁、消息模糊、悬停显示"
   },
   "extDesc": {
-    "message": "100%免费无广告的WhatsApp网页版隐私工具。锁定WhatsApp，模糊消息和媒体，悬停显示，隐藏输入状态，界面简洁。"
+    "message": "100%免费无广告的WhatsApp网页版隐私工具。支持锁定屏幕、模糊消息与媒体、模糊输入框、悬停查看，界面简洁。"
   },
   "popupTitle": {
     "message": "隐私设置"
@@ -45,7 +45,7 @@
     "message": "模糊最后消息"
   },
   "chatsBlurTitle": {
-    "message": "聊天列表模糊"
+    "message": "聊天消息模糊"
   },
   "mediaPreviewBlurTitle": {
     "message": "媒体预览模糊"
@@ -111,6 +111,6 @@
     "message": "密码不正确！"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

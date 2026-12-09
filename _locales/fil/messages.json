@@ -3,7 +3,7 @@
     "message": "WhatsApp Web Privacy: Lock, Blur Chat, Media"
   },
   "extDesc": {
-    "message": "Libreng tool sa privacy para sa WhatsApp Web. I-lock ang WhatsApp, i-blur ang chat at media, i-unblur sa pag-hover, at itago ang pagta-type."
+    "message": "Libreng tool sa privacy para sa WhatsApp Web. I-lock ang WhatsApp, i-blur ang chat at media, at i-unblur sa pag-hover."
   },
   "popupTitle": {
     "message": "Mga Setting ng Privacy"
@@ -111,6 +111,6 @@
     "message": "Maling Password!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

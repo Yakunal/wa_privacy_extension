@@ -18,7 +18,7 @@
     "message": "Open WhatsApp Web om deze extensie te gebruiken en je privacy te beheren."
   },
   "openWaBtn": {
-    "message": "Open WhatsApp Web"
+    "message": "WhatsApp Web openen"
   },
   "mainTitle": {
     "message": "WA Privacy"
@@ -111,6 +111,6 @@
     "message": "Onjuist wachtwoord!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

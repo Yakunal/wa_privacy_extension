@@ -3,7 +3,7 @@
     "message": "WhatsApp Web Adatvédelem: Zárolás, Üzenet Elmosás"
   },
   "extDesc": {
-    "message": "Ingyenes WhatsApp Web adatvédelem. Zárold a WhatsAppot, homályosítsd az üzeneteket és médiát, lebegtetve felfedheted. Tiszta felület, reklámmentes."
+    "message": "Ingyenes, reklámmentes WhatsApp Web adatvédelem. Zárold a WhatsAppot, homályosítsd az üzeneteket és médiát, fedd fel rámutatással."
   },
   "popupTitle": {
     "message": "Adatvédelmi Beállítások"
@@ -111,6 +111,6 @@
     "message": "Helytelen jelszó!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

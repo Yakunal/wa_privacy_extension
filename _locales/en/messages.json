@@ -3,7 +3,7 @@
     "message": "Privacy Extension for WhatsApp Web: Chat Lock, Media Blur & Hover Unblur"
   },
   "extDesc": {
-    "message": "100% Free, No Ads WhatsApp Web privacy tool. Lock WhatsApp, Blur messages & media, hover to unblur & hide typing with clean UI."
+    "message": "100% Free, No Ads WhatsApp Web privacy tool. Lock WhatsApp, blur messages & media, hover to unblur & blur typing box. Clean UI."
   },
   "popupTitle": {
     "message": "Privacy Settings"
@@ -24,7 +24,7 @@
     "message": "WA Privacy"
   },
   "lockWaTitle": {
-    "message": "Lock Wa (Ctrl+Shift+L)"
+    "message": "Lock WA (Ctrl+Shift+L)"
   },
   "lockInactivity": {
     "message": "Lock After Inactivity"
@@ -51,7 +51,7 @@
     "message": "Media Preview Blur"
   },
   "blurWholeWaTitle": {
-    "message": "Blur Whole Wa On Idle"
+    "message": "Blur Whole WA On Idle"
   },
   "idleTimeText": {
     "message": "Idle Time (5s)"
@@ -111,6 +111,6 @@
     "message": "Incorrect Password!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

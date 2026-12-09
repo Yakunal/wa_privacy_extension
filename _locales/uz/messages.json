@@ -3,7 +3,7 @@
     "message": "WhatsApp Web Maxfiylik: Chat Qulfi, Xabarlarni Xiralashtirish"
   },
   "extDesc": {
-    "message": "100% bepul, reklamasiz WhatsApp Web maxfiylik vositasi. WhatsAppni qulflash, xabarlarni xiralashtirish, ustiga olib borish bilan aniqlash va yozishni yashirish."
+    "message": "Bepul, reklamasiz WhatsApp Web maxfiylik vositasi. WhatsAppni qulflash, xabar va mediani xiralashtirish hamda ustida ko'rish."
   },
   "popupTitle": {
     "message": "Maxfiylik Sozlamalari"
@@ -111,6 +111,6 @@
     "message": "Noto'g'ri parol!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

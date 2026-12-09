@@ -3,7 +3,7 @@
     "message": "WhatsApp Web Privacy: Lock, Blur & Hide Chat"
   },
   "extDesc": {
-    "message": "Free, no-ads WhatsApp Web privacy tool. Lock chats, blur messages & media, hover to reveal, and hide typing. Keep your WA private!"
+    "message": "Free, no-ads WhatsApp Web privacy tool. Lock chats, blur messages & media, hover to reveal, and blur typing box. Stay private!"
   },
   "popupTitle": {
     "message": "Privacy Settings"
@@ -111,6 +111,6 @@
     "message": "Incorrect Password!"
   },
   "versionText": {
-    "message": "version:1.6.0"
+    "message": "v2.0.0"
   }
 }

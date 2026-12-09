@@ -64,7 +64,7 @@ function injectBlurStyles() {
             img[src*="pps.whatsapp.net"]:not([data-wap-hov]),
             img[src*="whatsapp.net"]:not([data-wap-hov]):not(#main [data-testid="msg-container"] img:not([data-testid*="avatar"]):not([data-testid="avatar"])),
             img[src*="fbcdn.net"]:not([data-wap-hov]):not(#main [data-testid="msg-container"] img:not([data-testid*="avatar"]):not([data-testid="avatar"])),
-            img[src^="blob:"]:not([data-wap-hov]):not(#main [data-testid="msg-container"] img:not([data-testid*="avatar"]):not([data-testid="avatar"])),
+            img[src^="blob:"]:not([data-wap-hov]):not(#main [data-testid="msg-container"] img:not([data-testid*="avatar"]):not([data-testid="avatar"])):not([data-testid="media-image"] img):not([data-testid="media-zoomable"] img):not([data-testid="media-url-provider"] img),
             image[href*="whatsapp.net"]:not([data-wap-hov]),
             image[href*="fbcdn.net"]:not([data-wap-hov]),
             image[href^="blob:"]:not([data-wap-hov]),
@@ -152,7 +152,7 @@ function injectBlurStyles() {
             div[role="dialog"] img[src*="pps.whatsapp.net"]:not([data-wap-hov]),
             div[role="dialog"] img[src*="whatsapp.net"]:not([data-wap-hov]),
             div[role="dialog"] img[src*="fbcdn.net"]:not([data-wap-hov]),
-            div[role="dialog"] img[src^="blob:"]:not([data-wap-hov]),
+            div[role="dialog"] img[src^="blob:"]:not([data-wap-hov]):not([data-testid="media-image"] img):not([data-testid="media-zoomable"] img),
             div[role="dialog"] image:not([data-wap-hov]),
             div[data-testid="popover"] [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
             div[data-testid="popover"] [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
@@ -456,8 +456,9 @@ function injectBlurStyles() {
         #main [data-testid="ptt-waveform"],
         #main [data-testid="sticker"],
         #main img[src*="sticker"],
-        #main [data-testid="media-gallery"] img,
-        #main [data-testid="media-grid"] img {
+        [data-testid="media-canvas"] [data-testid^="media-canvas-img"]:not([data-testid^="media-canvas-img"] *):not([data-wap-hov]),
+        [data-testid="media-gallery"] img:not([data-wap-hov]),
+        [data-testid="media-grid"] img:not([data-wap-hov]) {
             filter: blur(${n}px) !important;
         }
 
@@ -472,7 +473,11 @@ function injectBlurStyles() {
         #main [data-testid="audio-player"]:hover,
         #main [data-testid="ptt-waveform"]:hover,
         #main [data-testid="sticker"]:hover,
-        #main video:hover {
+        #main video:hover,
+        [data-testid="media-canvas"]:hover [data-testid^="media-canvas-img"],
+        [data-testid="media-canvas"] [data-testid^="media-canvas-img"]:hover,
+        [data-testid="media-gallery"] img:hover,
+        [data-testid="media-grid"] img:hover {
             filter: blur(0px) !important;
             transition: filter 0.1s ease !important;
         }
@@ -490,9 +495,12 @@ function injectBlurStyles() {
         #main header div[title],
         #main header [data-testid="chat-title"],
         [data-testid*="drawer"] [data-testid="contact-info-title"],
+        [data-testid*="drawer"] [data-testid^="group-info-drawer-subject"],
+        [data-testid*="drawer"] [data-testid="cell-frame-title"],
         [data-testid*="drawer"] span[title],
         [data-testid="contact-info"] [data-testid="contact-info-title"],
         [data-testid="contact-info"] span[title],
+        [data-testid="media-viewer-modal"] [data-testid="cell-frame-title"],
         #main [data-testid="msg-container"] span[data-testid*="author"],
         #main [data-testid="msg-container"] [data-testid="author"],
         #main div[role="row"] span[data-testid*="author"] {
@@ -508,7 +516,10 @@ function injectBlurStyles() {
         #main header div[title]:hover,
         #main header [data-testid="chat-title"]:hover,
         [data-testid*="drawer"] [data-testid="contact-info-title"]:hover,
+        [data-testid*="drawer"] [data-testid^="group-info-drawer-subject"]:hover,
+        [data-testid*="drawer"] [data-testid="cell-frame-title"]:hover,
         [data-testid*="drawer"] span[title]:hover,
+        [data-testid="media-viewer-modal"] [data-testid="cell-frame-title"]:hover,
         #main [data-testid="msg-container"] span[data-testid*="author"]:hover,
         #main [data-testid="msg-container"]:hover span[data-testid*="author"] {
             filter: blur(0px) !important;
@@ -727,16 +738,21 @@ function checkAndToggleBlur() {
 // ============================================
 // HELPER: attach hover once per element
 // ============================================
-function attachHover(el, handledKey = 'privacyHandled') {
+function attachHover(el, handledKey = 'privacyHandled', targetEls = el) {
     if (el.dataset[handledKey]) return;
     el.dataset[handledKey] = 'true';
+    const targets = Array.isArray(targetEls) ? targetEls : [targetEls];
     el.addEventListener('mouseenter', () => {
-        el.setAttribute('data-wap-hov', '');
-        el.style.setProperty('filter', 'blur(0px)', 'important');
+        targets.forEach(t => {
+            t.setAttribute('data-wap-hov', '');
+            t.style.setProperty('filter', 'blur(0px)', 'important');
+        });
     });
     el.addEventListener('mouseleave', () => {
-        el.removeAttribute('data-wap-hov');
-        el.style.removeProperty('filter');
+        targets.forEach(t => {
+            t.removeAttribute('data-wap-hov');
+            t.style.removeProperty('filter');
+        });
     });
 }
 
@@ -858,6 +874,9 @@ function applyBlur() {
         const inHeader = img.closest('header');
         const inMain = img.closest('#main');
         const inMsg = inMain && !inHeader;
+
+        // Never treat the full-screen opened photo in the media viewer as a profile picture
+        if (img.closest('[data-testid="media-image"]') || img.closest('[data-testid="media-zoomable"]')) return;
 
         // Shared chat media photos should NOT be treated as DP
         if (inMsg) {
@@ -1071,8 +1090,8 @@ function applyNameBlur() {
         }
     }
 
-    // 3. Contact / Group Info Drawer
-    document.querySelectorAll('[data-testid*="drawer"] [data-testid="contact-info-title"], [data-testid*="drawer"] span[title], [data-testid="contact-info"] [data-testid="contact-info-title"], [data-testid="contact-info"] span[title]').forEach(el => {
+    // 3. Contact / Group Info Drawer & Media Viewer Header
+    document.querySelectorAll('[data-testid*="drawer"] [data-testid="contact-info-title"], [data-testid*="drawer"] [data-testid^="group-info-drawer-subject"], [data-testid*="drawer"] [data-testid="cell-frame-title"], [data-testid*="drawer"] span[title], [data-testid="contact-info"] [data-testid="contact-info-title"], [data-testid="contact-info"] span[title], [data-testid="media-viewer-modal"] [data-testid="cell-frame-title"]').forEach(el => {
         if (el.dataset.wapName) return;
         el.setAttribute('data-wap-blur', 'n');
         el.setAttribute('data-wap-name', '');
@@ -1177,33 +1196,55 @@ function applyMediaBlur() {
     if (!isExtensionEnabled || !isMediaBlurEnabled) { removeMediaBlur(); return; }
 
     const mainEl = document.getElementById('main');
-    if (!mainEl) return;
+    if (mainEl) {
+        mainEl.querySelectorAll('img[src^="blob:"], img[src^="data:image/"]').forEach(img => {
+            if (img.dataset.wapMedia || img.dataset.wapDp) return;
+            if (img.closest('footer')) return;
+            if (img.closest('[data-testid*="avatar"]') || (img.width > 0 && img.width < 50)) return;
+            img.setAttribute('data-wap-blur', 'n');
+            img.setAttribute('data-wap-media', '');
+            attachHover(img, 'mediaBlurHandled');
+        });
 
-    mainEl.querySelectorAll('img[src^="blob:"], img[src^="data:image/"]').forEach(img => {
+        mainEl.querySelectorAll('video, [data-testid="video-thumb"], [data-testid="media-canvas"]').forEach(video => {
+            if (video.dataset.wapMedia) return;
+            if (video.closest('footer')) return;
+            video.setAttribute('data-wap-blur', 'n');
+            video.setAttribute('data-wap-media', '');
+            attachHover(video, 'mediaVideoHandled');
+        });
+
+        mainEl.querySelectorAll('div[style*="background-image"]').forEach(div => {
+            if (div.dataset.wapMedia || div.dataset.wapDp) return;
+            if (div.closest('footer')) return;
+            // Avoid synchronous getBoundingClientRect reflow; use offsetWidth/offsetHeight
+            if (div.offsetWidth > 0 && (div.offsetWidth < 50 || div.offsetHeight < 50)) return;
+            div.setAttribute('data-wap-blur', 'n');
+            div.setAttribute('data-wap-media', '');
+            attachHover(div, 'mediaBgHandled');
+        });
+    }
+
+    // Full-screen media viewer thumbnail strip & Group/Contact Info media gallery drawer
+    document.querySelectorAll('[data-testid="media-canvas"]').forEach(canvas => {
+        const directThumbs = Array.from(canvas.querySelectorAll('[data-testid^="media-canvas-img"]'))
+            .filter(el => !el.parentElement?.closest('[data-testid^="media-canvas-img"]'));
+        const thumbs = directThumbs.length ? directThumbs : [canvas];
+        const unblursNeeded = thumbs.some(t => !t.dataset.wapMedia);
+        if (!unblursNeeded) return;
+        thumbs.forEach(t => {
+            t.setAttribute('data-wap-blur', 'n');
+            t.setAttribute('data-wap-media', '');
+        });
+        attachHover(canvas, 'mediaGalleryHandled', thumbs);
+    });
+
+    document.querySelectorAll('[data-testid="media-gallery"] img, [data-testid="media-grid"] img').forEach(img => {
         if (img.dataset.wapMedia || img.dataset.wapDp) return;
-        if (img.closest('footer')) return;
-        if (img.closest('[data-testid*="avatar"]') || (img.width > 0 && img.width < 50)) return;
+        if (img.closest('[data-testid*="avatar"]')) return;
         img.setAttribute('data-wap-blur', 'n');
         img.setAttribute('data-wap-media', '');
-        attachHover(img, 'mediaBlurHandled');
-    });
-
-    mainEl.querySelectorAll('video, [data-testid="video-thumb"], [data-testid="media-canvas"]').forEach(video => {
-        if (video.dataset.wapMedia) return;
-        if (video.closest('footer')) return;
-        video.setAttribute('data-wap-blur', 'n');
-        video.setAttribute('data-wap-media', '');
-        attachHover(video, 'mediaVideoHandled');
-    });
-
-    mainEl.querySelectorAll('div[style*="background-image"]').forEach(div => {
-        if (div.dataset.wapMedia || div.dataset.wapDp) return;
-        if (div.closest('footer')) return;
-        // Avoid synchronous getBoundingClientRect reflow; use offsetWidth/offsetHeight
-        if (div.offsetWidth > 0 && (div.offsetWidth < 50 || div.offsetHeight < 50)) return;
-        div.setAttribute('data-wap-blur', 'n');
-        div.setAttribute('data-wap-media', '');
-        attachHover(div, 'mediaBgHandled');
+        attachHover(img, 'mediaGalleryImgHandled');
     });
 }
 
@@ -1212,6 +1253,7 @@ function removeMediaBlur() {
         el.removeAttribute('data-wap-blur');
         el.removeAttribute('data-wap-hov');
         el.removeAttribute('data-wap-media');
+        el.style.removeProperty('filter');
     });
 }
 

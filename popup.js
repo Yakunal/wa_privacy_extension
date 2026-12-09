@@ -50,9 +50,8 @@ function localizeUI() {
 
     const versionEl = document.querySelector('.version');
     if (versionEl) {
-        const manifestVersion = chrome.runtime.getManifest()?.version || '1.6.0';
-        const translation = chrome.i18n.getMessage('versionText');
-        versionEl.textContent = translation || `version:${manifestVersion}`;
+        const manifestVersion = chrome.runtime.getManifest()?.version || '2.0.0';
+        versionEl.textContent = `v${manifestVersion}`;
     }
 }
 
@@ -243,6 +242,13 @@ function attachEventListeners() {
     if (blurIntensity) {
         blurIntensity.addEventListener('input', (e) => { handleSliderChange('blurIntensity', e.target.value); });
         blurIntensity.addEventListener('change', (e) => { handleSliderChange('blurIntensity', e.target.value); });
+    }
+
+    const githubBtn = document.getElementById('githubButton');
+    if (githubBtn) {
+        githubBtn.addEventListener('click', () => {
+            chrome.tabs.create({ url: 'https://github.com/Yakunal/wa_privacy_extension' });
+        });
     }
 
     const reviewBtn = document.getElementById('reviewButton');
