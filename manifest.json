@@ -28,12 +28,6 @@
       "matches": ["https://web.whatsapp.com/*"],
       "js": ["content.js"],
       "run_at": "document_start"
-    },
-    {
-      "matches": ["https://web.whatsapp.com/*"],
-      "js": ["stealth.js"],
-      "run_at": "document_start",
-      "world": "MAIN"
     }
   ]
 }

@@ -1,21 +1,4 @@
 console.log("✅ WA Privacy: Content Script Initializing");
-// ============================================
-// STEALTH MODE: WEBSOCKET INTERCEPTOR
-// ============================================
-
-
-// Helper to push settings to the injected script
-function syncStealthToPage() {
-    window.postMessage({
-        type: 'UPDATE_STEALTH_CONFIG',
-        config: {
-            extensionOn: isExtensionEnabled,
-            online: isStealthOnlineEnabled,
-            receipts: isStealthReceiptsEnabled,
-            typing: isStealthTypingEnabled
-        }
-    }, '*');
-}
 
 // ============================================
 // STATE VARIABLES
@@ -31,10 +14,6 @@ let isWholeWaBlurIdleEnabled = false;  // Whole WA Idle Blur          (storage: 
 let blurIntensityValue       = 5;
 let isWaLocked               = false;
 let observer                 = null;
-
-let isStealthOnlineEnabled   = false;
-let isStealthReceiptsEnabled = false;
-let isStealthTypingEnabled   = false;
 
 // Inactivity timer (Lock)
 let isAutoLockEnabled = false;
@@ -612,8 +591,7 @@ const loadSettings = () => {
         'extensionEnabled', 'profilePictureBlur',
         'blurIntensity', 'lockWaToggle', 'lockInactivityFeature', 'inactivityTime',
         'intenseProfileBlur', 'blurLastMessage', 'userNameBlur', 'chatsBlur', 'blurOnIdle', 
-        'mediaPreviewBlur', 'wholeWaIdleTime',
-        'stealthHideOnline', 'stealthHideReceipts', 'stealthHideTyping'
+        'mediaPreviewBlur', 'wholeWaIdleTime'
     ], (result) => {
         isExtensionEnabled       = result.extensionEnabled !== false;
         isDPBlurEnabled          = result.profilePictureBlur !== undefined ? result.profilePictureBlur === true : true;
@@ -626,11 +604,6 @@ const loadSettings = () => {
         blurIntensityValue       = result.blurIntensity !== undefined ? Number(result.blurIntensity) : 5;
         isWaLocked               = result.lockWaToggle === true;
         isAutoLockEnabled        = result.lockInactivityFeature === true;
-        isStealthOnlineEnabled   = result.stealthHideOnline === true;
-        isStealthReceiptsEnabled = result.stealthHideReceipts === true;
-        isStealthTypingEnabled   = result.stealthHideTyping === true;
-
-        syncStealthToPage();
         
         inactivityTimeMs = (result.inactivityTime || 1) * 60 * 1000;
         
@@ -666,21 +639,6 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
         }
         resetInactivityTimer();
         resetWholeWaIdleTimer();
-
-        // Inside action === 'toggleExtension', add:
-    syncStealthToPage();
-
-    // Add new else if blocks for Stealth:
-    } 
-     else if (action === 'stealthHideOnline') {
-        isStealthOnlineEnabled = enabled;
-        syncStealthToPage();
-    } else if (action === 'stealthHideReceipts') {
-        isStealthReceiptsEnabled = enabled;
-        syncStealthToPage();
-    } else if (action === 'stealthHideTyping') {
-        isStealthTypingEnabled = enabled;
-        syncStealthToPage();
     } else if (action === 'profilePictureBlur') {
         isDPBlurEnabled = enabled;
 

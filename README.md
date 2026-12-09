@@ -22,4 +22,10 @@ A privacy tool for WhatsApp Web that allows users to blur messages, contact name
 
 ## Chrome Web Store
 
-Based on the [Chrome Web Store release](https://chromewebstore.google.com/detail/privacy-extension-for-wha/mbbjlemibgmlklcjopkdoocegdgopigf).
+Official open-source repository for the [Chrome Web Store release](https://chromewebstore.google.com/detail/privacy-extension-for-wha/mbbjlemibgmlklcjopkdoocegdgopigf).
+
+- Website & Privacy Policy: https://yakunal.github.io/whatsapp-privacy-extension/
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

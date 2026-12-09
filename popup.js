@@ -79,21 +79,6 @@ function attachEventListeners() {
         });
     }
 
-    const stealthArrowBtn = document.getElementById('stealthArrowBtn');
-    const stealthMenu = document.getElementById('stealthMenu');
-    const stealthArrow = document.getElementById('stealthArrow');
-
-    if (stealthArrowBtn && stealthMenu) {
-        stealthArrowBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            if(inactivityMenu) { inactivityMenu.classList.remove('show'); inactivityArrow.classList.remove('open'); }
-            if(idleBlurMenu) { idleBlurMenu.classList.remove('show'); idleBlurArrow.classList.remove('open'); }
-
-            stealthMenu.classList.toggle('open');
-            stealthArrow.classList.toggle('open');
-        });
-    }
-
     const inactivityArrow = document.getElementById('inactivityArrow');
     const inactivityMenu = document.getElementById('inactivityMenu');
     const inactivityText = document.getElementById('inactivityText');
@@ -102,7 +87,6 @@ function attachEventListeners() {
         inactivityArrow.addEventListener('click', (e) => {
             e.stopPropagation(); 
             if(idleBlurMenu) { idleBlurMenu.classList.remove('show'); idleBlurArrow.classList.remove('open'); }
-            if(stealthMenu) { stealthMenu.classList.open = false; stealthArrow.classList.remove('open'); }
             
             inactivityMenu.classList.toggle('show');
             inactivityArrow.classList.toggle('open');
@@ -143,7 +127,6 @@ function attachEventListeners() {
         idleBlurArrow.addEventListener('click', (e) => {
             e.stopPropagation(); 
             if(inactivityMenu) { inactivityMenu.classList.remove('show'); inactivityArrow.classList.remove('open'); }
-            if(stealthMenu) { stealthMenu.classList.remove('open'); stealthArrow.classList.remove('open'); }
 
             idleBlurMenu.classList.toggle('show');
             idleBlurArrow.classList.toggle('open');
@@ -178,7 +161,6 @@ function attachEventListeners() {
         });
     }
 
-    if (stealthMenu) stealthMenu.addEventListener('click', e => e.stopPropagation());
     if (inactivityMenu) inactivityMenu.addEventListener('click', e => e.stopPropagation());
     if (idleBlurMenu) idleBlurMenu.addEventListener('click', e => e.stopPropagation());
 
@@ -187,8 +169,6 @@ function attachEventListeners() {
         if(inactivityArrow) inactivityArrow.classList.remove('open');
         if(idleBlurMenu) idleBlurMenu.classList.remove('show');
         if(idleBlurArrow) idleBlurArrow.classList.remove('open');
-        if(stealthMenu) stealthMenu.classList.remove('open');
-        if(stealthArrow) stealthArrow.classList.remove('open');
     });
 
     const lockWaCheckbox = document.getElementById('lockWaToggle');
@@ -243,7 +223,6 @@ function attachEventListeners() {
     }
 
     const otherCheckboxes = [
-        'stealthHideOnline', 'stealthHideReceipts', 'stealthHideTyping',
         'lockInactivityFeature',
         'intenseProfileBlur', 'userNameBlur', 'chatsBlur', 
         'mediaPreviewBlur', 'blurOnIdle' , 'blurLastMessage'
@@ -357,20 +336,6 @@ function updatePowerButtonUI(isEnabled) {
             powerIconLarge.classList.remove('active'); 
         }
     }
-    
-    const stealthSubIds = ['stealthHideOnline', 'stealthHideReceipts', 'stealthHideTyping'];
-    stealthSubIds.forEach(id => {
-        const checkbox = document.getElementById(id);
-        const container = checkbox?.closest('.wa-checkbox-container');
-        const textLabel = container?.previousElementSibling; 
-
-        if (checkbox && container && textLabel) {
-            checkbox.disabled = !isEnabled;
-            container.style.opacity = isEnabled ? '1' : '0.4';
-            container.style.cursor = isEnabled ? 'pointer' : 'not-allowed';
-            textLabel.style.opacity = isEnabled ? '1' : '0.4';
-        }
-    });
 }
 
 function loadSavedSettings() {
@@ -381,8 +346,7 @@ function loadSavedSettings() {
         const ids = [
             'profilePictureBlur', 'lockInactivityFeature',
             'lockWaToggle', 'intenseProfileBlur', 'userNameBlur', 
-            'chatsBlur', 'mediaPreviewBlur', 'blurOnIdle', 'blurLastMessage',
-            'stealthHideOnline', 'stealthHideReceipts', 'stealthHideTyping'
+            'chatsBlur', 'mediaPreviewBlur', 'blurOnIdle', 'blurLastMessage'
         ];
 
         const defaultTrueKeys = ['profilePictureBlur', 'userNameBlur', 'blurLastMessage', 'chatsBlur'];
