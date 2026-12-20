@@ -5,7 +5,9 @@
 Built for open offices, coworking spaces, libraries, classrooms, and live screen sharing.
 
 - **Install on Chrome Web Store:** [WA Privacy on Chrome Web Store](https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf)
-- **Website & Privacy Policy:** https://yakunal.github.io/whatsapp-privacy-extension/
+- **Official Website:** https://yakunal.github.io/whatsapp-privacy-extension/
+- **Privacy Policy:** https://yakunal.github.io/whatsapp-privacy-extension/privacy.html
+- **Help & FAQ:** https://yakunal.github.io/whatsapp-privacy-extension/help.html
 - **Report Bugs / Feature Requests:** [GitHub Issues](https://github.com/Yakunal/wa_privacy_extension/issues)
 - **Support Development (Donations):** https://yakunal.github.io/whatsapp-privacy-extension/support.html
 - **License:** [MIT License](LICENSE)
