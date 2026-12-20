@@ -118,6 +118,10 @@ function injectBlurStyles() {
             header img[src^="blob:"]:not([data-wap-hov]),
             div[data-testid="status-item"] [data-testid="cell-frame-icon"] img:not([data-wap-hov]),
             div[data-testid="status-item"] [data-testid="cell-frame-icon"] image:not([data-wap-hov]),
+            [data-testid="status-thumbnail"] img:not([data-wap-hov]),
+            [data-testid="status-thumbnail"] image:not([data-wap-hov]),
+            [data-testid="status-thumbnail"] canvas:not([data-wap-hov]),
+            [data-testid="status-thumbnail"] div[style*="background-image"]:not([data-wap-hov]),
             div[data-testid="channel-item"] img:not([data-wap-hov]),
             div[data-testid="channel-item"] image:not([data-wap-hov]),
             div[data-testid="community-item"] img:not([data-wap-hov]),
@@ -282,6 +286,15 @@ function injectBlurStyles() {
             header [data-testid*="avatar"]:hover image,
             div[data-testid="status-item"]:hover [data-testid="cell-frame-icon"] img,
             div[data-testid="status-item"]:hover [data-testid="cell-frame-icon"] image,
+            [data-testid="status-thumbnail"]:hover img,
+            [data-testid="status-thumbnail"]:hover image,
+            [data-testid="status-thumbnail"]:hover canvas,
+            [data-testid="status-thumbnail"]:hover div[style*="background-image"],
+            [data-testid="status-thumbnail"][data-wap-hov] img,
+            [data-testid="status-thumbnail"][data-wap-hov] image,
+            [data-testid="status-thumbnail"][data-wap-hov] canvas,
+            [data-testid="status-thumbnail"][data-wap-hov] div[style*="background-image"],
+            [data-testid="status-thumbnail"] div[style*="background-image"][data-wap-hov],
             div[data-testid="channel-item"]:hover img,
             div[data-testid="channel-item"]:hover image,
             div[data-testid="community-item"]:hover img,
@@ -824,6 +837,8 @@ function applyBlur() {
         'header [role="button"] image',
         'div[data-testid="status-item"] [data-testid="cell-frame-icon"] img',
         'div[data-testid="status-item"] [data-testid="cell-frame-icon"] image',
+        '[data-testid="status-thumbnail"] img',
+        '[data-testid="status-thumbnail"] image',
         'div[data-testid="channel-item"] img',
         'div[data-testid="channel-item"] image',
         'div[data-testid="community-item"] img',
@@ -896,6 +911,7 @@ function applyBlur() {
 
             // Also attach hover on avatar container so hovering the status ring or clock badge area unblurs the photo
             const avatarContainer = img.closest('[data-testid="cell-frame-icon"]') ||
+                                    img.closest('[data-testid="status-thumbnail"]') ||
                                     img.closest('[data-testid="status-v3-avatar"]') ||
                                     img.closest('button[aria-label*="status" i]') ||
                                     img.closest('div[role="button"][aria-label*="status" i]') ||
@@ -994,13 +1010,13 @@ function applyBlur() {
     });
 
     // 4. Avatar Canvases & Background-images
-    document.querySelectorAll('#pane-side canvas, header canvas, #pane-side [data-testid="cell-frame-icon"] canvas, [data-testid*="drawer"] canvas, #main [data-testid="msg-container"] [data-testid*="avatar"] canvas, #main .message-in [data-testid*="avatar"] canvas').forEach(canvas => {
+    document.querySelectorAll('#pane-side canvas, header canvas, #pane-side [data-testid="cell-frame-icon"] canvas, [data-testid*="drawer"] canvas, [data-testid="status-thumbnail"] canvas, #main [data-testid="msg-container"] [data-testid*="avatar"] canvas, #main .message-in [data-testid*="avatar"] canvas').forEach(canvas => {
         if (canvas.dataset.wapDp) return;
         if (canvas.width > 150 || canvas.height > 150) return;
         canvas.setAttribute('data-wap-blur', 'n');
         canvas.setAttribute('data-wap-dp', '');
         attachHover(canvas, 'canvasHoverHandled');
-        const container = canvas.closest('[data-testid="cell-frame-icon"]');
+        const container = canvas.closest('[data-testid="cell-frame-icon"]') || canvas.closest('[data-testid="status-thumbnail"]');
         if (container && !container.dataset.avatarHoverHandled) {
             container.dataset.avatarHoverHandled = 'true';
             container.addEventListener('mouseenter', () => {
@@ -1016,12 +1032,12 @@ function applyBlur() {
         }
     });
 
-    document.querySelectorAll('#pane-side [data-testid="cell-frame-icon"] div[style*="background-image"], header div[style*="background-image"], [data-testid*="drawer"] [data-testid="cell-frame-icon"] div[style*="background-image"], #main [data-testid="msg-container"] [data-testid*="avatar"] div[style*="background-image"], #main .message-in [data-testid*="avatar"] div[style*="background-image"]').forEach(div => {
+    document.querySelectorAll('#pane-side [data-testid="cell-frame-icon"] div[style*="background-image"], header div[style*="background-image"], [data-testid*="drawer"] [data-testid="cell-frame-icon"] div[style*="background-image"], [data-testid="status-thumbnail"] div[style*="background-image"], #main [data-testid="msg-container"] [data-testid*="avatar"] div[style*="background-image"], #main .message-in [data-testid*="avatar"] div[style*="background-image"]').forEach(div => {
         if (div.dataset.wapDp) return;
         div.setAttribute('data-wap-blur', 'n');
         div.setAttribute('data-wap-dp', '');
         attachHover(div, 'bgImgHoverHandled');
-        const container = div.closest('[data-testid="cell-frame-icon"]');
+        const container = div.closest('[data-testid="cell-frame-icon"]') || div.closest('[data-testid="status-thumbnail"]');
         if (container && !container.dataset.avatarHoverHandled) {
             container.dataset.avatarHoverHandled = 'true';
             container.addEventListener('mouseenter', () => {
