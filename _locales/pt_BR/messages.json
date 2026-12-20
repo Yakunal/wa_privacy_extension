@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "WhatsApp Web: Privacidade, Bloqueio, Desfoque"
+    "message": "WA Privacy: Bloqueio e Desfoque WhatsApp Web (Grátis, Open Source)"
   },
   "extDesc": {
-    "message": "Grátis, sem anúncios! Privacidade WhatsApp Web. Bloqueie, desfoque mensagens/mídias, revele ao passar o mouse. Oculte o digitando."
+    "message": "100% grátis, sem anúncios, open source. Desfoque conversas, fotos, mídias e digitação no WhatsApp Web. Passe o mouse e bloqueie."
   },
   "popupTitle": {
     "message": "Configurações de Privacidade"

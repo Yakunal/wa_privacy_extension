@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Privacy Extension for WhatsApp Web: Chat Lock, Media Blur & Hover Unblur"
+    "message": "WA Privacy: Blur & Chat Lock for WhatsApp Web (Free, Open Source)"
   },
   "extDesc": {
-    "message": "100% Free, No Ads WhatsApp Web privacy tool. Lock WhatsApp, blur messages & media, hover to unblur & blur typing box. Clean UI."
+    "message": "100% free, no ads, open source. Blur WhatsApp Web chats, photos, media & typing box. Hover to unblur, password lock, no tracking."
   },
   "popupTitle": {
     "message": "Privacy Settings"
