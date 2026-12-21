@@ -5,6 +5,7 @@
 Built for open offices, coworking spaces, libraries, classrooms, and live screen sharing.
 
 - **Install on Chrome Web Store:** [WA Privacy on Chrome Web Store](https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf)
+- **Install on Microsoft Edge Add-ons:** [WA Privacy on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/wa-privacy-blur-chat-l/efmbhheoghpjkainblbiebmhneamiilm)
 - **Official Website:** https://yakunal.github.io/whatsapp-privacy-extension/
 - **Privacy Policy:** https://yakunal.github.io/whatsapp-privacy-extension/privacy.html
 - **Help & FAQ:** https://yakunal.github.io/whatsapp-privacy-extension/help.html
@@ -64,6 +65,9 @@ No `tabs`, `activeTab`, `alarms`, or external network permissions are requested.
 
 ### From Chrome Web Store (Recommended)
 Install directly from the [Chrome Web Store](https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf).
+
+### From Microsoft Edge Add-ons
+Install directly from [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/wa-privacy-blur-chat-l/efmbhheoghpjkainblbiebmhneamiilm).
 
 ### Load Unpacked (Developer Mode)
 1. Clone or download this repository.
